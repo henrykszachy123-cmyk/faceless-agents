@@ -10,10 +10,10 @@ Every day at 05:20 Warsaw (GitHub Actions, free):
 1. Read each agent in `agents/`.
 2. Take stories from `agents/<agent>/queue/` that have not been posted yet.
 3. Download the photos from Wikimedia Commons.
-4. Make the voice with edge-tts (free) and the video with ffmpeg.
+4. Make the voice with Piper, a free local voice (no online service) and the video with ffmpeg.
 5. Upload the video to Buffer and schedule the posts at the agent's slots.
    - Instagram + TikTok: 12:30 and 18:00 Warsaw
-   - YouTube: 12:30 Warsaw, one post per day max
+   - YouTube: turned off for now (Buffer's free plan no longer allows automatic YouTube posts)
 6. Update the dashboard (`docs/index.html`) and save the state.
 
 State (what is scheduled, what is posted) is kept in `state/<agent>.json`.
@@ -68,7 +68,7 @@ agent 1". Without the token I give you the files, and you upload them.
 
 - GitHub Actions on a public repository: free (unlimited minutes).
 - GitHub Pages dashboard: free for public repositories.
-- edge-tts voice: free. Wikimedia Commons photos: free, licence noted in credits.
+- Piper voice: free and local (model downloaded on the runner). Wikimedia Commons photos: free, licence noted in credits.
 - Buffer free plan: 3 channels per account, about 10 scheduled posts per
   channel. The runner schedules 2–3 days ahead, so it stays under 10.
 - YouTube: one scheduled post per channel per day. That is why YouTube gets

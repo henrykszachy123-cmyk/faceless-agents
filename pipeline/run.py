@@ -113,6 +113,62 @@ def find_edge():
     raise RuntimeError("edge-tts not found (pip install edge-tts)")
 
 
+def find_piper():
+    cands = [os.environ.get("PIPER_BIN"), shutil.which("piper"), "/tmp/venv/bin/piper", "/tmp/pv/bin/piper"]
+    for c in cands:
+        if c and os.path.exists(c):
+            return c
+    raise RuntimeError("piper not found (pip install piper-tts)")
+
+
+PIPER_DIR = os.environ.get("PIPER_DIR") or "/tmp/piper"
+PIPER_URL = "https://huggingface.co/rhasspy/piper-voices/resolve/main/"
+
+
+def piper_model(voice):
+    """Local free voice (Piper). Downloads the model once per run. No online service,
+    so no IP blocks. voice id like en_US-ryan-high."""
+    lang, name, qual = voice.split("-")
+    os.makedirs(PIPER_DIR, exist_ok=True)
+    onnx = os.path.join(PIPER_DIR, voice + ".onnx")
+    cfgp = os.path.join(PIPER_DIR, voice + ".onnx.json")
+    rel = "%s/%s/%s/%s/%s" % (lang.split("_")[0], lang, name, qual, voice)
+    for src, dst in ((rel + ".onnx", onnx), (rel + ".onnx.json", cfgp)):
+        if os.path.exists(dst) and os.path.getsize(dst) > 1000:
+            continue
+        last = ""
+        for _ in range(4):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(PIPER_URL + src, headers=UA), timeout=300) as r, open(dst + ".part", "wb") as f:
+                    shutil.copyfileobj(r, f)
+                os.replace(dst + ".part", dst)
+                break
+            except Exception as e:
+                last = str(e)
+                print("piper model retry:", src, last, flush=True)
+                time.sleep(6)
+        else:
+            raise RuntimeError("piper model download failed: %s (%s)" % (src, last))
+    return onnx, cfgp
+
+
+def tts_piper(text, voice, rate, out_wav):
+    onnx, cfgp = piper_model(voice)
+    try:
+        speed = float(rate.replace("%", ""))
+    except Exception:
+        speed = -2.0
+    length_scale = 1.0 - speed / 100.0  # -2% -> 1.02 (slower)
+    cmd = [find_piper(), "-m", onnx, "-c", cfgp, "--length-scale", "%.3f" % length_scale, "-f", out_wav]
+    for attempt in range(3):
+        r = subprocess.run(cmd, input=text, capture_output=True, text=True, timeout=180)
+        if r.returncode == 0 and os.path.exists(out_wav) and os.path.getsize(out_wav) > 2000:
+            return
+        print("piper retry (%d): %s | %s" % (attempt + 1, text[:36], (r.stderr or "")[-120:]), flush=True)
+        time.sleep(3)
+    raise RuntimeError("local voice failed for sentence: " + text[:60])
+
+
 GAP = 0.18  # pause between sentences (seconds)
 
 
@@ -136,9 +192,10 @@ def tts_chunk(text, voice, rate, out_mp3):
     raise RuntimeError("voice failed for sentence: " + text[:60] + " | " + last)
 
 
-def make_voice(script, voice, rate, workdir):
+def make_voice(script, voice, rate, workdir, engine="edge"):
     """Make the voice sentence by sentence. Returns (wav path, [[start, end, text], ...]).
-    Decoding to PCM gives exact sentence times for the captions."""
+    Decoding to PCM gives exact sentence times for the captions.
+    engine: "piper" = local free voice (reliable), "edge" = online free voice."""
     FR = 48000
     out = os.path.join(workdir, "voice.wav")
     sents, silence = [], b"\x00\x00" * int(GAP * FR)
@@ -148,10 +205,14 @@ def make_voice(script, voice, rate, workdir):
         w.setframerate(FR)
         pos = 0
         for i, s in enumerate(script):
-            mp3 = os.path.join(workdir, "v%02d.mp3" % i)
+            src = os.path.join(workdir, "v%02d.mp3" % i)
             wav = os.path.join(workdir, "v%02d.wav" % i)
-            tts_chunk(s, voice, rate, mp3)
-            r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", mp3, "-ar", str(FR), "-ac", "1", wav],
+            if engine == "piper":
+                src = os.path.join(workdir, "v%02d_raw.wav" % i)
+                tts_piper(s, voice, rate, src)
+            else:
+                tts_chunk(s, voice, rate, src)
+            r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src, "-ar", str(FR), "-ac", "1", wav],
                                capture_output=True, text=True)
             if r.returncode != 0:
                 raise RuntimeError("voice decode failed: " + r.stderr[-200:])
@@ -210,7 +271,7 @@ def probe_duration(path):
 def build_story(story, vcfg, workdir, out_mp4):
     os.makedirs(workdir, exist_ok=True)
     photos = [download_photo(t, workdir, i) for i, t in enumerate(story["photos"])]
-    wav, sents = make_voice(story["script"], vcfg["voice"], vcfg.get("rate", "-2%"), workdir)
+    wav, sents = make_voice(story["script"], vcfg["voice"], vcfg.get("rate", "-2%"), workdir, vcfg.get("tts", "edge"))
     cfgp = make_cfg(story["id"], story, sents, photos, workdir, wav, out_mp4)
     env = dict(os.environ, BUILD_DIR=workdir)
     r = subprocess.run([sys.executable, os.path.join(ROOT, "pipeline", "build.py"), cfgp], env=env)
@@ -372,7 +433,8 @@ def main(argv):
         tmp = tempfile.mkdtemp(prefix="agent_test_")
         mp4 = out or os.path.join(tmp, st["id"] + ".mp4")
         vcfg = {"voice": os.environ.get("VOICE", "en-US-AndrewNeural"),
-                "rate": os.environ.get("RATE", "-2%")}
+                "rate": os.environ.get("RATE", "-2%"),
+                "tts": os.environ.get("TTS", "edge")}
         build_story(st, vcfg, os.path.join(tmp, "work"), mp4)
         print("DONE", mp4, round(probe_duration(mp4), 2), "s", flush=True)
         return 0
