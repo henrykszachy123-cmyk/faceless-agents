@@ -3,12 +3,22 @@
   "instagram": [
    "2026-12-29T11:30:00.000Z",
    "2026-12-29T17:00:00.000Z",
-   "2027-01-01T11:30:00.000Z"
+   "2027-01-01T11:30:00.000Z",
+   "2026-12-30T11:30:00.000Z",
+   "2026-12-30T17:00:00.000Z",
+   "2026-12-31T11:30:00.000Z",
+   "2026-12-31T17:00:00.000Z",
+   "2027-01-01T17:00:00.000Z"
   ],
   "tiktok": [
    "2026-12-29T11:30:00.000Z",
    "2026-12-29T17:00:00.000Z",
-   "2027-01-01T11:30:00.000Z"
+   "2027-01-01T11:30:00.000Z",
+   "2026-12-30T11:30:00.000Z",
+   "2026-12-30T17:00:00.000Z",
+   "2026-12-31T11:30:00.000Z",
+   "2026-12-31T17:00:00.000Z",
+   "2027-01-01T17:00:00.000Z"
   ],
   "youtube": [
    "2026-12-29T11:30:00.000Z",
@@ -18,16 +28,60 @@
  },
  "stories": {
   "005_andes_571": {
-   "posts": {}
+   "posts": {
+    "instagram": {
+     "id": "6b33cfccf825697b224ac347",
+     "dueAt": "2026-12-30T11:30:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33cfcd816c717eb7294a29",
+     "dueAt": "2026-12-30T11:30:00.000Z"
+    }
+   },
+   "asset": "6b33cfcb18d990040cb1e0e6",
+   "built_at": "2026-12-29 15:20Z"
   },
   "006_ada_blackjack": {
-   "posts": {}
+   "posts": {
+    "instagram": {
+     "id": "6b33d06eee76f8b08e008c34",
+     "dueAt": "2026-12-30T17:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33d06f2a68e87cc661d44f",
+     "dueAt": "2026-12-30T17:00:00.000Z"
+    }
+   },
+   "asset": "6b33d06daefc9099d1cf40ef",
+   "built_at": "2026-12-29 15:23Z"
   },
   "007_zamperini": {
-   "posts": {}
+   "posts": {
+    "instagram": {
+     "id": "6b33d1048c7ad6599fcf26b2",
+     "dueAt": "2026-12-31T11:30:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33d1042a68e87cc6621910",
+     "dueAt": "2026-12-31T11:30:00.000Z"
+    }
+   },
+   "asset": "6b33d10387c7f094fe863839",
+   "built_at": "2026-12-29 15:25Z"
   },
   "008_uss_indianapolis": {
-   "posts": {}
+   "posts": {
+    "instagram": {
+     "id": "6b33d1b9ee76f8b08e0114c3",
+     "dueAt": "2026-12-31T17:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33d1b92a68e87cc6624e23",
+     "dueAt": "2026-12-31T17:00:00.000Z"
+    }
+   },
+   "asset": "6b33d1b787c7f094fe8639c0",
+   "built_at": "2026-12-29 15:28Z"
   },
   "009_vesna_vulovic": {
    "posts": {
@@ -44,7 +98,18 @@
    "built_at": "2026-12-29 14:14Z"
   },
   "010_poon_lim": {
-   "posts": {}
+   "posts": {
+    "instagram": {
+     "id": "6b33d23fee76f8b08e0166be",
+     "dueAt": "2027-01-01T17:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33d240131484acae06f9d6",
+     "dueAt": "2027-01-01T17:00:00.000Z"
+    }
+   },
+   "asset": "6b33d23db7bc0dfc3102bbf0",
+   "built_at": "2026-12-29 15:31Z"
   }
  },
  "log": [
@@ -75,8 +140,29 @@
   "2026-12-29 15:00Z ERROR 009_vesna_vulovic youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
   "2026-12-29 15:00Z build 010_poon_lim",
   "2026-12-29 15:08Z ERROR 010_poon_lim: RuntimeError: voice failed for sentence: He caught fish with a hook made from a nail. | ting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md ",
-  "2026-12-29 15:08Z run done, errors=6"
+  "2026-12-29 15:08Z run done, errors=6",
+  "2026-12-29 15:17Z build 005_andes_571",
+  "2026-12-29 15:20Z video ok 005_andes_571 55.6s 8075 KB",
+  "2026-12-29 15:20Z scheduled 005_andes_571 instagram at 2026-12-30T11:30:00.000Z -> 6b33cfccf825697b224ac347",
+  "2026-12-29 15:20Z scheduled 005_andes_571 tiktok at 2026-12-30T11:30:00.000Z -> 6b33cfcd816c717eb7294a29",
+  "2026-12-29 15:20Z build 006_ada_blackjack",
+  "2026-12-29 15:23Z video ok 006_ada_blackjack 56.6s 24744 KB",
+  "2026-12-29 15:23Z scheduled 006_ada_blackjack instagram at 2026-12-30T17:00:00.000Z -> 6b33d06eee76f8b08e008c34",
+  "2026-12-29 15:23Z scheduled 006_ada_blackjack tiktok at 2026-12-30T17:00:00.000Z -> 6b33d06f2a68e87cc661d44f",
+  "2026-12-29 15:23Z build 007_zamperini",
+  "2026-12-29 15:25Z video ok 007_zamperini 52.3s 17292 KB",
+  "2026-12-29 15:25Z scheduled 007_zamperini instagram at 2026-12-31T11:30:00.000Z -> 6b33d1048c7ad6599fcf26b2",
+  "2026-12-29 15:25Z scheduled 007_zamperini tiktok at 2026-12-31T11:30:00.000Z -> 6b33d1042a68e87cc6621910",
+  "2026-12-29 15:25Z build 008_uss_indianapolis",
+  "2026-12-29 15:28Z video ok 008_uss_indianapolis 58.4s 7174 KB",
+  "2026-12-29 15:28Z scheduled 008_uss_indianapolis instagram at 2026-12-31T17:00:00.000Z -> 6b33d1b9ee76f8b08e0114c3",
+  "2026-12-29 15:28Z scheduled 008_uss_indianapolis tiktok at 2026-12-31T17:00:00.000Z -> 6b33d1b92a68e87cc6624e23",
+  "2026-12-29 15:28Z build 010_poon_lim",
+  "2026-12-29 15:31Z video ok 010_poon_lim 49.7s 5332 KB",
+  "2026-12-29 15:31Z scheduled 010_poon_lim instagram at 2027-01-01T17:00:00.000Z -> 6b33d23fee76f8b08e0166be",
+  "2026-12-29 15:31Z scheduled 010_poon_lim tiktok at 2027-01-01T17:00:00.000Z -> 6b33d240131484acae06f9d6",
+  "2026-12-29 15:31Z run done, errors=0"
  ],
- "last_run": "2026-12-29 14:26Z",
- "last_errors": 6
+ "last_run": "2026-12-29 15:17Z",
+ "last_errors": 0
 }
