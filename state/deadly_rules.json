@@ -150,8 +150,11 @@
   "2026-12-29 23:24Z video ok 007_us_airways_1549 54.7s 14257 KB",
   "2026-12-29 23:24Z scheduled 007_us_airways_1549 instagram at 2027-01-02T11:30:00.000Z -> 6b344134929979eff77f27aa",
   "2026-12-29 23:24Z scheduled 007_us_airways_1549 tiktok at 2027-01-02T11:30:00.000Z -> 6b344135ee76f8b08e32a843",
-  "2026-12-29 23:24Z run done, errors=0"
+  "2026-12-29 23:24Z run done, errors=0",
+  "2026-12-29 23:30Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_DEADLY_RULES to turn it on",
+  "2026-12-29 23:30Z nothing to schedule (queue empty or all slots full)",
+  "2026-12-29 23:30Z run done, errors=0"
  ],
- "last_run": "2026-12-29 23:22Z",
+ "last_run": "2026-12-29 23:30Z",
  "last_errors": 0
 }
