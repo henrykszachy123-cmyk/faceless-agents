@@ -16,10 +16,7 @@
  },
  "stories": {},
  "log": [
-  "state started 29 Dec 2026; slots 29-31 Dec already used by Pack 1-2 posts",
-  "2026-12-29 13:13Z nothing to schedule (queue empty or all slots full)",
-  "2026-12-29 13:13Z run done, errors=0"
+  "state started 29 Dec 2026; slots 29-31 Dec already used by Pack 1-2 posts"
  ],
- "last_run": "2026-12-29 13:13Z",
- "last_errors": 0
+ "last_run": ""
 }

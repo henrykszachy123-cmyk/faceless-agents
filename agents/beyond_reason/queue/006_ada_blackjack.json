@@ -1,0 +1,50 @@
+{
+  "id": "006_ada_blackjack",
+  "title": "She Was Left Alone on an Arctic Island — And Survived",
+  "hook": "LEFT ALONE|ON AN ARCTIC ISLAND",
+  "chip": "TRUE STORY · 1923",
+  "endcard": ["SHE SURVIVED.", "Real archive photos · AI voice · Sources in description"],
+  "script": [
+    "In 1921, a ship left Alaska for a frozen island north of Siberia.",
+    "On board was Ada Blackjack, a young Iñupiaq mother.",
+    "She was hired to cook and sew for four explorers.",
+    "Their plan was to claim Wrangel Island for Canada.",
+    "But the island was frozen, empty, and far from help.",
+    "After a year, the food ran out.",
+    "Three men walked across the sea ice to find help. They were never seen again.",
+    "The fourth man, Lorne Knight, was sick with scurvy.",
+    "Ada cared for him for months. But in June 1923, he died.",
+    "Now Ada was alone, with only the camp cat, Victoria.",
+    "For seven months, she hunted foxes and birds to stay alive.",
+    "She learned to build a boat and sew warm parkas from reindeer skin.",
+    "Each day, she watched the sea and waited for a ship.",
+    "On the nineteenth of August, 1923, a ship finally came.",
+    "The rescuers found her alive. She lived to be eighty-five."
+  ],
+  "photos": [
+    "1921 Wrangel Island Expedition team.jpg",
+    "Ada Blackjack in winter costume.jpg",
+    "Adventureofwrang00stef 0209 1.jpg",
+    "Ada Blackjack removing blubber from a sealskin.jpg",
+    "Adventureofwrang00stef 0210.jpg",
+    "Ada Blackjack and Vic on Donaldson.jpg",
+    "Ada Blackjack with her son Bennett, 1923.jpg",
+    "Adventureofwrang00stef 0143.jpg"
+  ],
+  "scenes": [
+    [0, 1, 1],
+    [1, 2, 3],
+    [2, 4, 5],
+    [3, 6, 6],
+    [4, 7, 7],
+    [1, 8, 9],
+    [5, 10, 10],
+    [7, 11, 11],
+    [3, 12, 12],
+    [2, 13, 13],
+    [5, 14, 14],
+    [6, 15, 15]
+  ],
+  "caption": "In 1921, Ada Blackjack sailed to a frozen Arctic island with four men. 🧊\nTwo years later, rescuers found her alive and alone — with the camp cat.\n#truestories #arctic #survival #history #shorts #storytime",
+  "description": "1921: Ada Blackjack, a 23-year-old Iñupiaq woman from Alaska, joined the Wrangel Island expedition led by Allan Crawford, with Lorne Knight, Milton Galle and Fred Maurer. She was hired as a seamstress and cook. The plan was to claim the uninhabited island, north of Siberia, for Canada. The first year went well, then the food ran out. On 28 January 1923, Crawford, Galle and Maurer walked across the frozen Chukchi Sea towards Siberia to find help; they were never seen again. Knight was sick with scurvy, and Ada Blackjack cared for him until he died on 23 June 1923. She was alone on the island with the expedition's cat, Victoria. She learned to hunt foxes, build boats and sew parkas from reindeer skin. On 19 August 1923 she was rescued by Harold Noice aboard the schooner Donaldson. She later lived in Alaska and died in 1983, at the age of 85.\n\nSources: Wikipedia (Ada Blackjack); Vilhjalmur Stefansson, \"The Adventure of Wrangel Island\" (1925); Alaska history archives; Smithsonian Magazine.\n\nPhotos: public domain (Vilhjalmur Stefansson; Internet Archive; unknown photographers, 1921–1923). Reconstruction, AI voice. Music: generated.\n\n#shorts #survival #history #truestories"
+}

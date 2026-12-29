@@ -9,7 +9,7 @@ work: script, photo list (Wikimedia Commons titles), scene plan, hook, title,
 caption and description. The runner only does mechanical work:
 download photos -> edge-tts voice -> subtitles -> ffmpeg video -> Buffer schedule.
 """
-import datetime, json, os, shutil, subprocess, sys, tempfile, time, urllib.parse, urllib.request, wave
+import datetime, json, os, shutil, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request, wave
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -18,6 +18,7 @@ import buffer_api  # noqa: E402
 
 UA = {"User-Agent": "FacelessAgentBot/1.0 (video build)"}
 PLATFORMS = ["instagram", "tiktok", "youtube"]
+_last_dl = 0.0  # time of the last Wikimedia request (keep a slow, polite pace)
 
 
 def now_utc():
@@ -69,19 +70,36 @@ def download_photo(title, workdir, idx):
     url = ("https://commons.wikimedia.org/wiki/Special:FilePath/"
            + urllib.parse.quote(base) + "?width=1800")
     last = ""
-    for _ in range(4):
+    global _last_dl
+    for attempt in range(6):
+        wait = 4.0 - (time.time() - _last_dl)
+        if wait > 0:
+            time.sleep(wait)
         try:
+            _last_dl = time.time()
             data = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read()
             if len(data) > 5000:
                 with open(dst, "wb") as f:
                     f.write(data)
-                time.sleep(2.5)
+                time.sleep(4.0)
                 return dst
             last = "file too small (%d bytes)" % len(data)
+        except urllib.error.HTTPError as e:
+            last = str(e)
+            if e.code == 429:
+                # Wikimedia throttles bursts: wait longer before the next try
+                pause = 20.0 + attempt * 15.0
+                try:
+                    pause = max(pause, float(e.headers.get("Retry-After") or 0))
+                except Exception:
+                    pass
+                print("photo 429, wait %.0fs: %s" % (pause, title), flush=True)
+                time.sleep(pause)
+                continue
         except Exception as e:
             last = str(e)
         print("photo retry:", title, last, flush=True)
-        time.sleep(6)
+        time.sleep(8 + attempt * 8)
     raise RuntimeError("photo download failed: %s (%s)" % (title, last))
 
 
