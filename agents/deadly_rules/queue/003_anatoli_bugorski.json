@@ -1,0 +1,43 @@
+{
+  "id": "003_anatoli_bugorski",
+  "title": "A Particle Beam Went Through His Head — And He Lived",
+  "hook": "HEAD IN A PARTICLE BEAM|HE SURVIVED",
+  "chip": "TRUE STORY · 1978",
+  "endcard": ["HE SURVIVED.", "Real archive photos · AI voice · Sources in description"],
+  "script": [
+    "The rule is simple: never put your head in a particle beam.",
+    "On 3 June 1978, Anatoli Bugorski broke it.",
+    "He was a physicist at a particle accelerator in Protvino, Russia.",
+    "He was leaning over a machine to fix a fault.",
+    "The safety systems failed, and the beam switched on.",
+    "A beam of protons went through the back of his head.",
+    "It passed through his brain, his left ear, and out of his nose.",
+    "He saw a flash brighter than a thousand suns, and felt no pain.",
+    "The dose was about 2,000 to 3,000 sieverts, far above a deadly level.",
+    "Doctors expected him to die.",
+    "They sent him to a clinic in Moscow.",
+    "But Anatoli Bugorski lived.",
+    "The left side of his face was paralysed, and he lost hearing in one ear.",
+    "His mind was intact.",
+    "He finished his PhD, and kept working.",
+    "He later became coordinator for the very same accelerator."
+  ],
+  "photos": [
+    "RIAN archive 105514 U-70 atom smasher control panel.jpg",
+    "RIAN archive 501537 Protvino town.jpg",
+    "Administration of Protvino.jpg",
+    "House of Culture Proton in Protvino.jpg"
+  ],
+  "scenes": [
+    [0, 1, 1],
+    [1, 2, 3],
+    [2, 4, 5],
+    [0, 6, 8],
+    [3, 9, 11],
+    [1, 12, 13],
+    [2, 14, 15],
+    [0, 16, 16]
+  ],
+  "caption": "In 1978, a physicist leaned into the path of a proton beam. ⚡\nThe beam went through his head. He lived, finished his PhD, and kept working.\n#truestories #science #facts #history #shorts #storytime",
+  "description": "On 3 June 1978, Anatoli Bugorski, a physicist at the Institute for High Energy Physics in Protvino, was checking a faulty machine at the U-70 synchrotron when the safety systems failed. A 76 GeV proton beam passed through the back of his head, through his brain and left ear, and out of his nose. He saw a flash \"brighter than a thousand suns\" and felt no pain. The exposed parts of his head received an estimated 2,000 to 3,000 sieverts, far above a fatal dose. Doctors expected him to die, but he survived. The left side of his face was paralysed and he lost hearing in that ear. He completed his PhD, continued as a particle physicist, and later became coordinator for the same accelerator.\n\nSources: Wired (1997); Discover Magazine; Gizmodo; Izvestiya (1998); Wikipedia (Anatoli Bugorski).\n\nPhotos: CC BY-SA 3.0: A. Solomonov / RIAN, Vsevolod Tarasevich / RIAN; CC BY-SA 4.0: Florstein. Reconstruction, AI voice. Music: generated.\n\n#shorts #science #history #truestories #facts"
+}

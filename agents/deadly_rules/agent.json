@@ -1,0 +1,23 @@
+{
+  "id": "deadly_rules",
+  "name": "Deadly Rules",
+  "tts": "piper",
+  "voice": "en_US-ryan-high",
+  "rate": "-2%",
+  "timezone": "Europe/Warsaw",
+  "days_ahead": 2,
+  "tail": 3.0,
+  "slots": {
+    "instagram": ["12:30", "18:00"],
+    "tiktok": ["12:30", "18:00"],
+    "youtube": []
+  },
+  "youtube": {"privacy": "public", "categoryId": "24"},
+  "buffer": {
+    "maxScheduled": 10,
+    "organizationId": "6b32713dbc8ac70dc15d43a2",
+    "instagram": "6b327341ff36e1dda2128a50",
+    "tiktok": "6b3274f7ff36e1dda2129fd4",
+    "youtube": ""
+  }
+}

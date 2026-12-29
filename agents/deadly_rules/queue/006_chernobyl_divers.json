@@ -1,0 +1,51 @@
+{
+  "id": "006_chernobyl_divers",
+  "title": "They Walked Into a Flooded Reactor — And All Three Lived",
+  "hook": "INTO THE FLOODED REACTOR|THEY VOLUNTEERED",
+  "chip": "TRUE STORY · 1986",
+  "endcard": ["ALL THREE LIVED.", "Real archive photos · AI voice · Sources in description"],
+  "script": [
+    "The rule in Chernobyl was simple: never enter the flooded basement.",
+    "On 7 May 1986, three men did.",
+    "Reactor 4 had exploded, and the core was still burning.",
+    "Officials feared the fuel would melt into water under the reactor.",
+    "They believed it could cause a second, stronger explosion.",
+    "The water could only be drained through valves in a flooded tunnel.",
+    "The tunnel was dark, and the water was knee-deep in places.",
+    "Engineer Alexei Ananenko volunteered, and two colleagues went with him.",
+    "They wore diving suits and carried flashlights and dosimeters.",
+    "They found the valves, and opened the gates.",
+    "Twenty thousand tonnes of water were pumped out by the next day.",
+    "People called them the suicide squad.",
+    "News reports later said they died, but that was not true.",
+    "All three survived the mission.",
+    "Baranov died in 2005, at the age of 64.",
+    "Ananenko and Bespalov were still alive years later."
+  ],
+  "photos": [
+    "Chernobyl - power plant - reactor 4 02.jpg",
+    "Reactor 4 and Sarcophagus (15186962197).jpg",
+    "Chernobyl Reactor 4 model inside.jpg",
+    "Chernobyl Sarcophagus model.jpg",
+    "Distant view of Reactor 4 at Chernobyl - panoramio.jpg",
+    "Reactor 4 at Chernobyl - panoramio.jpg",
+    "Dosimeter in Chernobyl.jpg",
+    "Dosimeter measuring radiation in the Chernobyl Exclusion Zone.jpg",
+    "IAEA 02790015 (5613115146).jpg"
+  ],
+  "scenes": [
+    [0, 1, 1],
+    [4, 2, 2],
+    [1, 3, 4],
+    [2, 5, 5],
+    [3, 6, 6],
+    [2, 7, 7],
+    [8, 8, 9],
+    [6, 10, 11],
+    [1, 12, 12],
+    [7, 13, 14],
+    [5, 15, 16]
+  ],
+  "caption": "In 1986, three men walked into a flooded tunnel under Chernobyl's Reactor 4. ☢️\nPeople said they died. The truth is, all three survived the mission.\n#truestories #history #facts #chernobyl #shorts #storytime",
+  "description": "After the explosion at Chernobyl's Reactor 4 on 26 April 1986, officials feared that the melting core would reach the water in the steam suppression pools under the reactor building and cause a second explosion. On 7 May 1986, three volunteers entered the flooded tunnels: engineers Oleksiy (Alexei) Ananenko and Valeri Bespalov, who knew where the valves were, and shift supervisor Boris Baranov. They wore diving suits with respirators and carried flashlights and dosimeters. They found the valves and opened the gates, and about 20,000 tonnes of water were pumped out by the next day. Contrary to later reports that they died soon after, all three survived the mission. Baranov died in 2005, aged 64; Ananenko and Bespalov were still alive years later.\n\nSources: BBC News; Business Insider; History.co.uk; Radio Svoboda; AP Archive; Wikipedia (Boris Baranov, Valery Bespalov, Oleksiy Ananenko).\n\nPhotos: CC BY-SA 2.0: Clay Gilliland, IAEA Imagebank; CC BY-SA 3.0: Paweł 'pbm' Szubert, krisisdnb-djmx; CC BY-SA 4.0: ArticCynda, Gabriella Clare Marino; CC BY 2.0: Jennifer Boyer. Reconstruction, AI voice. Music: generated.\n\n#shorts #history #facts #chernobyl #truestories"
+}
