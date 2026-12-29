@@ -207,8 +207,6 @@
   }
  },
  "log": [
-  "2026-12-29 13:58Z ERROR 007_zamperini: RuntimeError: voice failed for sentence: He and two others climbed onto a small life raft.",
-  "2026-12-29 13:58Z build 008_uss_indianapolis",
   "2026-12-29 14:04Z ERROR 008_uss_indianapolis: RuntimeError: voice failed for sentence: Of the one thousand one hundred and ninety-five men on board",
   "2026-12-29 14:04Z build 009_vesna_vulovic",
   "2026-12-29 14:14Z video ok 009_vesna_vulovic 63.8s 25479 KB",
@@ -266,8 +264,10 @@
   "2026-12-29 17:30Z video ok 014_onoda 58.7s 12832 KB",
   "2026-12-29 17:30Z scheduled 014_onoda instagram at 2027-01-03T17:00:00.000Z -> 6b33ee1e816c717eb73733ff",
   "2026-12-29 17:30Z scheduled 014_onoda tiktok at 2027-01-03T17:00:00.000Z -> 6b33ee222a68e87cc66f203c",
-  "2026-12-29 17:30Z run done, errors=0"
+  "2026-12-29 17:30Z run done, errors=0",
+  "2026-12-29 22:47Z nothing to schedule (queue empty or all slots full)",
+  "2026-12-29 22:47Z run done, errors=0"
  ],
- "last_run": "2026-12-29 17:19Z",
+ "last_run": "2026-12-29 22:47Z",
  "last_errors": 0
 }
