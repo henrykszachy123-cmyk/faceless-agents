@@ -117,18 +117,23 @@ GAP = 0.18  # pause between sentences (seconds)
 
 
 def tts_chunk(text, voice, rate, out_mp3):
-    """One short edge-tts request. Short text does not drop the connection."""
+    """One short edge-tts request. Short text does not drop the connection.
+    The free voice service sometimes closes the socket (1006), so try again with backoff."""
     cmd = [find_edge(), "--voice", voice, "--rate=" + rate, "--text", text, "--write-media", out_mp3]
-    for attempt in range(5):
+    last = ""
+    for attempt in range(9):
         if os.path.exists(out_mp3):
             os.remove(out_mp3)
-        r = subprocess.run(cmd, capture_output=True, text=True)
-        if r.returncode == 0 and os.path.exists(out_mp3) and os.path.getsize(out_mp3) > 2000:
-            return
-        msg = (r.stderr or r.stdout)[-160:].replace("\n", " ")
-        print("voice retry (%d): %s | %s" % (attempt + 1, text[:36], msg), flush=True)
-        time.sleep(3 + attempt * 4)
-    raise RuntimeError("voice failed for sentence: " + text[:60])
+        try:
+            r = subprocess.run(cmd, capture_output=True, text=True, timeout=90)
+            if r.returncode == 0 and os.path.exists(out_mp3) and os.path.getsize(out_mp3) > 2000:
+                return
+            last = (r.stderr or r.stdout)[-160:].replace("\n", " ")
+        except subprocess.TimeoutExpired:
+            last = "timeout"
+        print("voice retry (%d): %s | %s" % (attempt + 1, text[:36], last), flush=True)
+        time.sleep(5 + attempt * 5)
+    raise RuntimeError("voice failed for sentence: " + text[:60] + " | " + last)
 
 
 def make_voice(script, voice, rate, workdir):
@@ -159,7 +164,7 @@ def make_voice(script, voice, rate, workdir):
             w.writeframes(frames)
             w.writeframes(silence)
             pos += n + int(GAP * FR)
-            time.sleep(0.4)
+            time.sleep(0.7)
     return out, sents
 
 
@@ -270,31 +275,31 @@ def run_agent(agent_id):
     now = now_utc()
     errors = 0
     queue = load_queue(cfg)
-    order = [s["id"] for s in queue]
-
-    plan = {}
+    # Free slots per channel, used in order. A slot is only taken when a post is
+    # really created, so a story that fails to build does not leave a hole.
+    free = {}
     for ch in PLATFORMS:
-        if not cfg.get("buffer", {}).get(ch):
-            continue
-        used = set(state["slots"].get(ch, []))
-        slots = upcoming_slots(cfg, ch, used, now)
-        todo = [sid for sid in order if ch not in state["stories"].get(sid, {}).get("posts", {})]
-        for (_dt, iso), sid in zip(slots, todo):
-            plan.setdefault(sid, []).append((ch, iso))
+        if cfg.get("buffer", {}).get(ch):
+            used = set(state["slots"].get(ch, []))
+            free[ch] = [iso for _dt, iso in upcoming_slots(cfg, ch, used, now)]
 
-    if not plan:
-        log(state, "nothing to schedule (queue empty or all slots full)")
-    elif not key:
-        log(state, "ERROR: secret BUFFER_KEY_%s is not set" % agent_id.upper())
-        errors += 1
-        plan = {}
-
+    any_work = False
+    key_error = False
     for st in queue:
         sid = st["id"]
-        if sid not in plan:
-            continue
         entry = state["stories"].setdefault(sid, {})
         entry.setdefault("posts", {})
+        wanted = [(ch, free[ch][0]) for ch in PLATFORMS
+                  if ch in free and ch not in entry["posts"] and free[ch]]
+        if not wanted:
+            continue
+        any_work = True
+        if not key:
+            if not key_error:
+                log(state, "ERROR: secret BUFFER_KEY_%s is not set" % agent_id.upper())
+                key_error = True
+            errors += 1
+            break
         tmp = None
         try:
             asset = entry.get("asset")
@@ -312,7 +317,7 @@ def run_agent(agent_id):
                 save_state(agent_id, state)
                 shutil.rmtree(tmp, ignore_errors=True)
                 tmp = None
-            for ch, iso in plan[sid]:
+            for ch, iso in wanted:
                 if ch in entry["posts"]:
                     continue
                 text = st["caption"] if ch in ("instagram", "tiktok") else st["description"]
@@ -327,6 +332,8 @@ def run_agent(agent_id):
                     used = state["slots"].setdefault(ch, [])
                     if iso not in used:
                         used.append(iso)
+                    if free[ch] and free[ch][0] == iso:
+                        free[ch].pop(0)
                     log(state, "scheduled %s %s at %s -> %s" % (sid, ch, iso, post["id"]))
                     save_state(agent_id, state)
                 else:
@@ -344,6 +351,8 @@ def run_agent(agent_id):
             if tmp:
                 shutil.rmtree(tmp, ignore_errors=True)
 
+    if not any_work:
+        log(state, "nothing to schedule (queue empty or all slots full)")
     state["last_run"] = now.strftime("%Y-%m-%d %H:%MZ")
     state["last_errors"] = errors
     log(state, "run done, errors=%d" % errors)
