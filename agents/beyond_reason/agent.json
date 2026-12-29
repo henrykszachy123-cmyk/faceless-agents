@@ -12,7 +12,7 @@
     "tiktok": ["12:30", "18:00"],
     "youtube": ["12:30"]
   },
-  "youtube": {"privacy": "public", "categoryId": "24"},
+  "youtube": {"privacy": "public", "categoryId": "24", "direct": true, "synthetic": true},
   "buffer": {
     "maxScheduled": 10,
     "organizationId": "6b31a216bd49fedec06f35af",

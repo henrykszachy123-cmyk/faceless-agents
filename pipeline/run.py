@@ -15,6 +15,7 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import buffer_api  # noqa: E402
+import youtube_api  # noqa: E402
 
 UA = {"User-Agent": "FacelessAgentBot/1.0 (video build)"}
 PLATFORMS = ["instagram", "tiktok", "youtube"]
@@ -340,20 +341,30 @@ def run_agent(agent_id):
     # really created, so a story that fails to build does not leave a hole.
     free = {}
     bcfg = cfg.get("buffer", {})
+    # YouTube direct upload (YouTube Data API) replaces Buffer for YouTube.
+    # It starts only when all 3 secrets are set, so the code can be merged first.
+    yt_cfg = cfg.get("youtube", {})
+    direct_yt = bool(yt_cfg.get("direct")) and youtube_api.configured()
+    channels = [ch for ch in PLATFORMS if bcfg.get(ch)]
+    if "youtube" not in channels and cfg.get("slots", {}).get("youtube"):
+        if direct_yt:
+            channels.append("youtube")
+        elif yt_cfg.get("direct"):
+            log(state, "youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and "
+                       "YT_REFRESH_TOKEN_%s to turn it on" % agent_id.upper())
     max_scheduled = int(bcfg.get("maxScheduled", 10))  # Buffer free plan: ~10 scheduled posts per channel
-    for ch in PLATFORMS:
-        if bcfg.get(ch):
-            used = set(state["slots"].get(ch, []))
-            future = 0
-            for iso in used:
-                try:
-                    dt = datetime.datetime.strptime(iso, "%Y-%m-%dT%H:%M:%S.000Z").replace(tzinfo=datetime.timezone.utc)
-                except ValueError:
-                    continue
-                if dt > now + datetime.timedelta(minutes=15):
-                    future += 1
-            room = max(0, max_scheduled - future)  # leave the rest of the queue for later daily runs
-            free[ch] = [iso for _dt, iso in upcoming_slots(cfg, ch, used, now)][:room]
+    for ch in channels:
+        used = set(state["slots"].get(ch, []))
+        future = 0
+        for iso in used:
+            try:
+                dt = datetime.datetime.strptime(iso, "%Y-%m-%dT%H:%M:%S.000Z").replace(tzinfo=datetime.timezone.utc)
+            except ValueError:
+                continue
+            if dt > now + datetime.timedelta(minutes=15):
+                future += 1
+        room = max(0, max_scheduled - future)  # leave the rest of the queue for later daily runs
+        free[ch] = [iso for _dt, iso in upcoming_slots(cfg, ch, used, now)][:room]
 
     any_work = False
     key_error = False
@@ -374,8 +385,10 @@ def run_agent(agent_id):
             break
         tmp = None
         try:
-            asset = entry.get("asset")
-            if not asset:
+            buf_wanted = [(ch, iso) for ch, iso in wanted if not (ch == "youtube" and direct_yt)]
+            yt_due = next((iso for ch, iso in wanted if ch == "youtube" and direct_yt), None)
+            mp4 = None
+            if yt_due or (buf_wanted and not entry.get("asset")):
                 tmp = tempfile.mkdtemp(prefix="agent_%s_" % agent_id)
                 mp4 = os.path.join(tmp, sid + ".mp4")
                 log(state, "build %s" % sid)
@@ -383,14 +396,28 @@ def run_agent(agent_id):
                 build_story(st, cfg, os.path.join(tmp, "work"), mp4)
                 dur = probe_duration(mp4)
                 log(state, "video ok %s %.1fs %d KB" % (sid, dur, os.path.getsize(mp4) // 1024))
+            asset = entry.get("asset")
+            if buf_wanted and not asset:
                 asset = buffer_api.upload_video(key, mp4, cfg["buffer"]["organizationId"])
                 entry["asset"] = asset
                 entry["built_at"] = now_utc().strftime("%Y-%m-%d %H:%MZ")
                 save_state(agent_id, state)
-                shutil.rmtree(tmp, ignore_errors=True)
-                tmp = None
+            token = None
             for ch, iso in wanted:
                 if ch in entry["posts"]:
+                    continue
+                if ch == "youtube" and direct_yt:
+                    if token is None:
+                        token = youtube_api.access_token()
+                    vid = youtube_api.upload(token, mp4, st, cfg, iso)
+                    entry["posts"][ch] = {"id": vid, "dueAt": iso, "via": "youtube"}
+                    used = state["slots"].setdefault(ch, [])
+                    if iso not in used:
+                        used.append(iso)
+                    if free[ch] and free[ch][0] == iso:
+                        free[ch].pop(0)
+                    log(state, "scheduled %s youtube at %s -> %s" % (sid, iso, vid))
+                    save_state(agent_id, state)
                     continue
                 text = st["caption"] if ch in ("instagram", "tiktok") else st["description"]
                 if not text:

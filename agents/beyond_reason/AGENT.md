@@ -21,8 +21,10 @@ Faceless short-video agent. True stories that sound impossible.
 - 12:30 Warsaw: video 1 -> Instagram + TikTok
 - 18:00 Warsaw: video 2 -> Instagram + TikTok
 - Voice: Piper local voice `en_US-ryan-high`, rate `-2%` (free, runs on the runner).
-- YouTube is off in `agent.json` for now: Buffer's free plan stopped allowing automatic YouTube posts. Old YouTube posts stay scheduled.
-- Caption is used for IG/TikTok; description is ready for YouTube if it is turned on again.
+- YouTube: direct upload with the YouTube Data API at 12:30 Warsaw (1 Short per day).
+  It is off until the secrets `YT_CLIENT_ID`, `YT_CLIENT_SECRET` and
+  `YT_REFRESH_TOKEN_BEYOND_REASON` are set (Buffer's free plan blocks YouTube).
+- Caption is used for IG/TikTok; description is used for YouTube.
 
 ## How to add stories
 

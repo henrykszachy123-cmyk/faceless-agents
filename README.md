@@ -56,6 +56,46 @@ State (what is scheduled, what is posted) is kept in `state/<agent>.json`.
    when you send me the channel ids.
 5. Add story files to `agents/<agent_id>/queue/`.
 
+## YouTube direct upload (free, automatic)
+
+Buffer's free plan blocks YouTube. So YouTube uses the free YouTube Data API
+from the same daily run instead of Buffer.
+
+It turns on by itself when these GitHub secrets exist:
+
+- `YT_CLIENT_ID` — from your Google Cloud project (one project serves all agents).
+- `YT_CLIENT_SECRET` — same project.
+- `YT_REFRESH_TOKEN_<AGENT_ID_UPPER>` — one per YouTube channel, for example
+  `YT_REFRESH_TOKEN_BEYOND_REASON` and `YT_REFRESH_TOKEN_DEADLY_RULES`.
+
+Without them the run skips YouTube and logs one line. Nothing else breaks.
+
+Setup, once per Google account (channel):
+
+1. Google Cloud Console: make a project (free).
+2. APIs and Services -> Library -> enable **YouTube Data API v3**.
+3. OAuth consent screen: External, add your Google account as a test user.
+4. Credentials -> Create credentials -> OAuth client ID -> Desktop app.
+   Copy the client ID and client secret.
+5. Open https://developers.google.com/oauthplayground -> gear icon ->
+   tick "Use your own OAuth credentials" -> paste client ID and secret.
+6. Scope: `https://www.googleapis.com/auth/youtube.upload` -> Authorize with
+   the Google account that owns the YouTube channel -> Exchange authorization
+   code for tokens -> copy the refresh token.
+7. Save the 3 secrets in GitHub (and the client id/secret once per repo).
+8. Repeat steps 5-7 with the other channel's Google account to get its own
+   refresh token.
+
+Each agent uploads one Short per day at the `youtube` slot (12:30 Warsaw).
+A future slot is uploaded as private with a publish time, so YouTube makes it
+public by itself. The video is marked as AI-made content (`synthetic` in
+`agent.json`).
+
+Limit: Google keeps uploads from new apps private until the app passes the
+free **YouTube API Services audit**. Until then set `"direct": false` in
+`agent.json` or leave the secrets out. Default quota is 10,000 units per day;
+one upload costs 1,600 units (2 agents = 3,200 units/day).
+
 ## Letting me push for you
 
 If you save a GitHub token as a project secret in Freebuff

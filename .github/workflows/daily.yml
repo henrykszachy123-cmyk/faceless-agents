@@ -48,6 +48,9 @@ jobs:
       - name: Run agent ${{ matrix.agent.id }}
         env:
           BUFFER_API_KEY: ${{ secrets[format('BUFFER_KEY_{0}', matrix.agent.key)] }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets[format('YT_REFRESH_TOKEN_{0}', matrix.agent.key)] }}
         run: python3 pipeline/run.py ${{ matrix.agent.id }}
       - name: Save state
         if: always()
