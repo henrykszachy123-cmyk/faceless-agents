@@ -1,0 +1,51 @@
+{
+  "id": "012_endurance",
+  "title": "Their Ship Was Crushed by Antarctic Ice — And All 28 Men Came Home",
+  "hook": "CRUSHED BY THE ICE|28 MEN STILL LIVED",
+  "chip": "TRUE STORY · 1914",
+  "endcard": ["ALL 28 CAME HOME.", "Real archive photos · AI voice · Sources in description"],
+  "script": [
+    "In 1914, Ernest Shackleton sailed south to cross Antarctica.",
+    "His ship was called Endurance.",
+    "In January 1915, the ice trapped the ship in the Weddell Sea.",
+    "The men drifted on the ice for months, as the ship moved with it.",
+    "In October, the ice crushed the hull.",
+    "The crew saved three small boats, and camped on the ice.",
+    "In April 1916, the ice broke apart.",
+    "They rowed to lonely Elephant Island, and camped on its beach.",
+    "Shackleton knew that no rescue ship would find them there.",
+    "So he chose five men, and one small boat, the James Caird.",
+    "They sailed eight hundred miles across the stormy Southern Ocean.",
+    "After sixteen days, they reached South Georgia.",
+    "Shackleton then crossed the island on foot, and found help.",
+    "On 30 August 1916, the ship Yelcho rescued the men on Elephant Island.",
+    "All 28 men of the Endurance came home alive."
+  ],
+  "photos": [
+    "Endurance under full sail Frank Hurley State Library NSW a090012h.jpg",
+    "Endurance night 1915 SLNSW.jpg",
+    "WildAndShackletonInTheHeavyPressure.jpg",
+    "TryingToCutAWayForTheShip.jpg",
+    "Endurance Final Sinking.jpg",
+    "LaunchingTheJamesCaird2.jpg",
+    "Elephant island party (cropped).jpg",
+    "PanoramaOfSouthGeorgia.jpg",
+    "Ernest Shackleton before 1909.jpg",
+    "19160602 Sir E. Shackleton Safe - The Times (London).jpg"
+  ],
+  "scenes": [
+    [0, 1, 2],
+    [2, 3, 3],
+    [1, 4, 4],
+    [3, 5, 5],
+    [4, 6, 6],
+    [6, 7, 8],
+    [8, 9, 9],
+    [5, 10, 11],
+    [7, 12, 13],
+    [6, 14, 14],
+    [9, 15, 15]
+  ],
+  "caption": "Their ship was crushed by Antarctic ice. Shackleton and five men sailed 800 miles in a small boat. 🧊\nTwo years later, all 28 men came home alive.\n#truestories #shackleton #survival #history #antarctica #shorts",
+  "description": "In 1914 Ernest Shackleton and 27 men sailed south on the Endurance to cross Antarctica. In January 1915 the ship was trapped in the ice of the Weddell Sea and drifted for months. In October 1915 the ice crushed the hull and the ship sank. The crew saved three lifeboats, camped on the ice, and in April 1916 rowed to Elephant Island. Shackleton took five men — Frank Worsley, Tom Crean, John Vincent, Timothy McCarthy and Harry McNish — and sailed the 6.9 m James Caird about 800 miles (1,300 km) across the Southern Ocean. After 16 days they reached South Georgia, and Shackleton, Worsley and Crean crossed the island on foot to Stromness whaling station for help. On 30 August 1916 the Chilean ship Yelcho rescued the men waiting on Elephant Island. All 28 men of the expedition came home alive.\n\nSources: Ernest Shackleton, \"South\" (1919); Frank Worsley, \"Endurance\" (1931); Endurance22 expedition reports; Royal Museums Greenwich; Britannica; Wikipedia (Imperial Trans-Antarctic Expedition).\n\nPhotos: public domain (Frank Hurley; George Charles Beresford; The Times, 1916). Reconstruction, AI voice. Music: generated.\n\n#shorts #shackleton #endurance #history #truestories"
+}

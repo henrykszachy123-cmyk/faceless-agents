@@ -70,7 +70,9 @@ agent 1". Without the token I give you the files, and you upload them.
 - GitHub Pages dashboard: free for public repositories.
 - Piper voice: free and local (model downloaded on the runner). Wikimedia Commons photos: free, licence noted in credits.
 - Buffer free plan: 3 channels per account, about 10 scheduled posts per
-  channel. The runner schedules 2–3 days ahead, so it stays under 10.
+  channel. The runner keeps at most `buffer.maxScheduled` (10) scheduled
+  posts per channel; extra queue stories are scheduled by later daily runs
+  as slots free up.
 - YouTube: one scheduled post per channel per day. That is why YouTube gets
   1 video per day while Instagram and TikTok get 2.
 - GitHub disables a scheduled workflow after ~60 days without repository

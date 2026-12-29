@@ -1,0 +1,47 @@
+{
+  "id": "015_violet_jessop",
+  "title": "She Survived Three Ship Disasters — Including the Titanic",
+  "hook": "THE TITANIC SANK|SHE SURVIVED ALL THREE",
+  "chip": "TRUE STORY · 1912",
+  "endcard": ["MISS UNSINKABLE.", "Real archive photos · AI voice · Sources in description"],
+  "script": [
+    "Violet Jessop was a ship's stewardess from Argentina.",
+    "In 1911, she was working on the huge new liner Olympic.",
+    "A warship hit the Olympic, but the ship stayed afloat.",
+    "The next year, Violet got a job on the Titanic.",
+    "On 14 April 1912, the Titanic hit an iceberg.",
+    "As the ship sank, a crewman handed her a baby to hold.",
+    "Violet climbed into lifeboat 16, and held the baby all night.",
+    "In the morning, another ship, the Carpathia, saved them.",
+    "Four years later, Violet was a nurse on a hospital ship, the Britannic.",
+    "On 21 November 1916, a mine exploded under the Britannic.",
+    "The ship sank in 55 minutes. Thirty people died.",
+    "Violet jumped out of a lifeboat to escape the turning propellers.",
+    "She hit her head, but she lived.",
+    "She died in 1971, at the age of 83.",
+    "People called her Miss Unsinkable."
+  ],
+  "photos": [
+    "Violet Jessop in Voluntary Aid Detachment Uniform.jpg",
+    "Hawke - Olympic collision.JPG",
+    "RMS Titanic 3 (cropped to ship).jpg",
+    "Titanic lifeboat.jpg",
+    "Olympic and Titanic.jpg",
+    "HMHS Britannic.jpg",
+    "Britannic's survivors.jpg",
+    "HMHS Britannic at Moudros, October 1916.jpg"
+  ],
+  "scenes": [
+    [0, 1, 1],
+    [1, 2, 3],
+    [4, 4, 4],
+    [2, 5, 5],
+    [3, 6, 8],
+    [5, 9, 10],
+    [7, 11, 11],
+    [6, 12, 14],
+    [0, 15, 15]
+  ],
+  "caption": "Violet Jessop survived the Olympic crash, the Titanic, and the Britannic. 🚢\nPeople called her Miss Unsinkable.\n#truestories #titanic #history #survival #shorts #storytime",
+  "description": "Violet Constance Jessop (1887–1971) was an ocean liner stewardess and nurse. In 1911 she was aboard RMS Olympic when the warship HMS Hawke collided with it; the ship stayed afloat. On 10 April 1912 she boarded RMS Titanic as a stewardess. After the ship struck an iceberg on 14 April, she was ordered into lifeboat 16; as the boat was lowered, an officer handed her a baby to hold. They were rescued by RMS Carpathia the next morning. On 21 November 1916, during World War I, she was serving as a nurse on the hospital ship HMHS Britannic when it struck a mine in the Aegean Sea. The ship sank in 55 minutes and 30 people died. Jessop jumped from a lifeboat to escape the propellers and hit her head, but she survived. She died in 1971 at the age of 83 and is remembered as \"Miss Unsinkable\".\n\nSources: Violet Jessop, \"Titanic Survivor\" (memoirs); Britannica; Royal Museums Greenwich; BBC History; Wikipedia (Violet Jessop).\n\nPhotos: public domain (Violet Jessop; Francis Godolphin Osbourne Stuart; Louis Ogden; Allan C. Green; Royal Navy; unknown photographers). Reconstruction, AI voice. Music: generated.\n\n#shorts #titanic #history #survival #truestories"
+}

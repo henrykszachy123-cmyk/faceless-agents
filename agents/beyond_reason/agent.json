@@ -14,6 +14,7 @@
   },
   "youtube": {"privacy": "public", "categoryId": "24"},
   "buffer": {
+    "maxScheduled": 10,
     "organizationId": "6b31a216bd49fedec06f35af",
     "instagram": "6b3267a7ff36e1dda211bf65",
     "tiktok": "6b326773ff36e1dda211bd22",

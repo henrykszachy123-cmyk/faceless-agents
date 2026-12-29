@@ -1,0 +1,48 @@
+{
+  "id": "017_pilecki",
+  "title": "He Broke Into Auschwitz on Purpose — To Tell the World",
+  "hook": "HE VOLUNTEERED|TO ENTER AUSCHWITZ",
+  "chip": "TRUE STORY · 1940",
+  "endcard": ["HE ESCAPED TO WARN THE WORLD.", "Real archive photos · AI voice · Sources in description"],
+  "script": [
+    "In 1940, the Nazis opened a new camp in Poland: Auschwitz.",
+    "Almost nobody outside the camp knew what really happened inside.",
+    "A Polish cavalry officer named Witold Pilecki had an idea.",
+    "He asked to be arrested and sent into the camp.",
+    "He used a false name, and became prisoner number 4859.",
+    "Inside, he built a secret resistance network among the prisoners.",
+    "He sent reports to the Polish underground in Warsaw.",
+    "His messages told the world what the Nazis were doing.",
+    "In 1943, he escaped from the camp.",
+    "Later, he fought in the Warsaw Uprising.",
+    "After the war, Poland was ruled by communists.",
+    "They arrested him, and put him on trial.",
+    "In 1948, they executed him.",
+    "For decades, his story was hidden.",
+    "In 1990, a Polish court cleared his name, after many years.",
+    "Today, Witold Pilecki is remembered as a hero."
+  ],
+  "photos": [
+    "Witold Pilecki ppor.jpg",
+    "Witold Pilecki in b&w.jpg",
+    "Witold Pilecki KL Auschwitz.jpg",
+    "Pilecki photo 1947.jpg",
+    "Pilecki trial 1948.jpg",
+    "Proces Pileckiego 1948-2.jpg",
+    "W. Pilecki Cela.jpg",
+    "Memorial to Witold Pilecki, Auschwitz, Poland, June 2024.jpg"
+  ],
+  "scenes": [
+    [7, 1, 2],
+    [0, 3, 5],
+    [2, 6, 8],
+    [1, 9, 10],
+    [3, 11, 12],
+    [4, 13, 13],
+    [5, 14, 14],
+    [6, 15, 15],
+    [0, 16, 16]
+  ],
+  "caption": "Witold Pilecki asked to be sent to Auschwitz, to report what the Nazis were doing. 🕯️\nHe escaped in 1943. His story is now known around the world.\n#truestories #history #ww2 #poland #shorts #storytime",
+  "description": "In 1940, after Nazi Germany opened the Auschwitz concentration camp in occupied Poland, Polish cavalry officer Witold Pilecki volunteered to be arrested and sent inside. Using the false name Tomasz Serafiński, he became prisoner number 4859. He organised a secret resistance network and sent reports to the Polish underground in Warsaw, giving the Allies some of the first eyewitness information about the camp. He escaped in April 1943, and later fought in the 1944 Warsaw Uprising. After the war, the communist government of Poland arrested him; in 1948 he was sentenced to death and executed on 25 May 1948. His story was hidden for decades. In 1990 a Polish court annulled the sentence, and today Pilecki is remembered as a hero.\n\nSources: Witold Pilecki, \"The Auschwitz Volunteer: Beyond Bravery\" (trans. 2012); Auschwitz-Birkenau State Museum; Institute of National Remembrance (IPN); BBC History; Wikipedia (Witold Pilecki).\n\nPhotos: public domain (unknown authors; official 1947 photographs; trial press photos); CC BY-SA 4.0: Oeleau; Steven1991. Reconstruction, AI voice. Music: generated.\n\n#shorts #history #ww2 #poland #truestories"
+}

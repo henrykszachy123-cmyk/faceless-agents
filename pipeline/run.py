@@ -339,10 +339,21 @@ def run_agent(agent_id):
     # Free slots per channel, used in order. A slot is only taken when a post is
     # really created, so a story that fails to build does not leave a hole.
     free = {}
+    bcfg = cfg.get("buffer", {})
+    max_scheduled = int(bcfg.get("maxScheduled", 10))  # Buffer free plan: ~10 scheduled posts per channel
     for ch in PLATFORMS:
-        if cfg.get("buffer", {}).get(ch):
+        if bcfg.get(ch):
             used = set(state["slots"].get(ch, []))
-            free[ch] = [iso for _dt, iso in upcoming_slots(cfg, ch, used, now)]
+            future = 0
+            for iso in used:
+                try:
+                    dt = datetime.datetime.strptime(iso, "%Y-%m-%dT%H:%M:%S.000Z").replace(tzinfo=datetime.timezone.utc)
+                except ValueError:
+                    continue
+                if dt > now + datetime.timedelta(minutes=15):
+                    future += 1
+            room = max(0, max_scheduled - future)  # leave the rest of the queue for later daily runs
+            free[ch] = [iso for _dt, iso in upcoming_slots(cfg, ch, used, now)][:room]
 
     any_work = False
     key_error = False

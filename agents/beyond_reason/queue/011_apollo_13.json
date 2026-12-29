@@ -1,0 +1,50 @@
+{
+  "id": "011_apollo_13",
+  "title": "An Oxygen Tank Exploded on the Way to the Moon — And All 3 Men Came Home",
+  "hook": "AN OXYGEN TANK EXPLODED|3 MEN HEADED TO THE MOON",
+  "chip": "TRUE STORY · 1970",
+  "endcard": ["THEY CAME HOME.", "Real archive photos · AI voice · Sources in description"],
+  "script": [
+    "On 11 April 1970, three men flew to the Moon.",
+    "Two days later, an oxygen tank exploded behind them.",
+    "The astronauts heard a loud bang. Then the power started to fail.",
+    "Jack Swigert told Houston: 'We've had a problem here.'",
+    "Their spacecraft was slowly dying, and they were very far from Earth.",
+    "The Moon landing was cancelled at once.",
+    "Jim Lovell, Jack Swigert and Fred Haise moved into the small lunar lander.",
+    "They used it as a lifeboat.",
+    "It had air and an engine, but very little water and no heat.",
+    "Carbon dioxide started to poison the air inside the small cabin.",
+    "The square filters did not fit the round holes.",
+    "Engineers on Earth built a fix from plastic bags, cardboard and tape.",
+    "The crew looped around the far side of the Moon, and came home.",
+    "On 17 April 1970, their capsule splashed down in the Pacific Ocean.",
+    "All three men lived. NASA called the whole mission a successful failure."
+  ],
+  "photos": [
+    "Apollo 13 launch (S70-34852).jpg",
+    "Apollo 13 Prime Crew.jpg",
+    "Apollo 13 Service Module (lossless crop).jpg",
+    "Apollo13 tank2.jpg",
+    "Apollo 13 crew inside lunar module.jpg",
+    "Apollo 13 Mailbox at Mission Control.jpg",
+    "Apollo13 apparatus.jpg",
+    "Mare Moscoviense AS13-60-8648.jpg",
+    "Apollo13 splashdown.jpg",
+    "Apollo 13 Astronauts on the U.S.S. Iwo Jima - GPN-2002-000054.jpg"
+  ],
+  "scenes": [
+    [0, 1, 1],
+    [2, 2, 2],
+    [1, 3, 4],
+    [3, 5, 6],
+    [4, 7, 8],
+    [6, 9, 9],
+    [5, 10, 12],
+    [7, 13, 13],
+    [8, 14, 14],
+    [9, 15, 15]
+  ],
+  "caption": "An oxygen tank exploded on the way to the Moon. NASA called it a \"successful failure\". 🚀\nThree men used a lunar lander as a lifeboat, and all three came home.\n#truestories #apollo13 #nasa #space #history #shorts",
+  "description": "11 April 1970: Apollo 13 launched from Kennedy Space Center with commander Jim Lovell, command module pilot Jack Swigert and lunar module pilot Fred Haise. About 56 hours into the mission, a routine stir of an oxygen tank caused an explosion. The service module lost its oxygen and power, so the Moon landing was cancelled. The crew moved into the lunar module Aquarius and used it as a lifeboat. When carbon dioxide rose, engineers on Earth showed them how to fit the square command module filters into the round lunar module openings with plastic bags, cardboard and tape — a device nicknamed \"the mailbox\". The crew looped around the Moon and splashed down in the Pacific Ocean on 17 April 1970. All three men survived. NASA called the mission a \"successful failure\".\n\nSources: NASA (Apollo 13 Mission Report, Apollo 13 press kit, NASA History: \"Apollo 13\"); Apollo 13 Review Board report; Britannica; Wikipedia (Apollo 13).\n\nPhotos: NASA (public domain). Reconstruction, AI voice. Music: generated.\n\n#shorts #apollo13 #space #history #truestories"
+}
