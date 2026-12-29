@@ -8,7 +8,11 @@
    "2026-12-30T17:00:00.000Z",
    "2026-12-31T11:30:00.000Z",
    "2026-12-31T17:00:00.000Z",
-   "2027-01-01T17:00:00.000Z"
+   "2027-01-01T17:00:00.000Z",
+   "2027-01-02T11:30:00.000Z",
+   "2027-01-02T17:00:00.000Z",
+   "2027-01-03T11:30:00.000Z",
+   "2027-01-03T17:00:00.000Z"
   ],
   "tiktok": [
    "2026-12-29T11:30:00.000Z",
@@ -18,7 +22,11 @@
    "2026-12-30T17:00:00.000Z",
    "2026-12-31T11:30:00.000Z",
    "2026-12-31T17:00:00.000Z",
-   "2027-01-01T17:00:00.000Z"
+   "2027-01-01T17:00:00.000Z",
+   "2027-01-02T11:30:00.000Z",
+   "2027-01-02T17:00:00.000Z",
+   "2027-01-03T11:30:00.000Z",
+   "2027-01-03T17:00:00.000Z"
   ],
   "youtube": [
    "2026-12-29T11:30:00.000Z",
@@ -110,15 +118,95 @@
    },
    "asset": "6b33d23db7bc0dfc3102bbf0",
    "built_at": "2026-12-29 15:31Z"
+  },
+  "011_apollo_13": {
+   "posts": {
+    "instagram": {
+     "id": "6b33ec3d816c717eb7367780",
+     "dueAt": "2027-01-02T11:30:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33ec3eee76f8b08e0d8630",
+     "dueAt": "2027-01-02T11:30:00.000Z"
+    }
+   },
+   "asset": "6b33ec3bc0386f9d132d2b53",
+   "built_at": "2026-12-29 17:22Z"
+  },
+  "012_endurance": {
+   "posts": {
+    "instagram": {
+     "id": "6b33ece983506ddaddd61d2f",
+     "dueAt": "2027-01-02T17:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33ecea83506ddaddd61d30",
+     "dueAt": "2027-01-02T17:00:00.000Z"
+    }
+   },
+   "asset": "6b33ece72a84d7a2711d28a2",
+   "built_at": "2026-12-29 17:24Z"
+  },
+  "013_pt109": {
+   "posts": {
+    "instagram": {
+     "id": "6b33ed82f825697b22584afe",
+     "dueAt": "2027-01-03T11:30:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33ed832a68e87cc66ed73a",
+     "dueAt": "2027-01-03T11:30:00.000Z"
+    }
+   },
+   "asset": "6b33ed8118d990040cb2268f",
+   "built_at": "2026-12-29 17:27Z"
+  },
+  "014_onoda": {
+   "posts": {
+    "instagram": {
+     "id": "6b33ee1e816c717eb73733ff",
+     "dueAt": "2027-01-03T17:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33ee222a68e87cc66f203c",
+     "dueAt": "2027-01-03T17:00:00.000Z"
+    }
+   },
+   "asset": "6b33ee1aaefc9099d1cf85d0",
+   "built_at": "2026-12-29 17:30Z"
+  },
+  "015_violet_jessop": {
+   "posts": {}
+  },
+  "016_yamaguchi": {
+   "posts": {}
+  },
+  "017_pilecki": {
+   "posts": {}
+  },
+  "018_mawson": {
+   "posts": {}
+  },
+  "019_bligh": {
+   "posts": {}
+  },
+  "020_roy_sullivan": {
+   "posts": {}
+  },
+  "021_aron_ralston": {
+   "posts": {}
+  },
+  "022_chilean_miners": {
+   "posts": {}
+  },
+  "023_kontiki": {
+   "posts": {}
+  },
+  "024_thamluang": {
+   "posts": {}
   }
  },
  "log": [
-  "state started 29 Dec 2026; slots 29-31 Dec already used by Pack 1-2 posts",
-  "2026-12-29 13:44Z build 005_andes_571",
-  "2026-12-29 13:50Z ERROR 005_andes_571: RuntimeError: voice failed for sentence: The survivors melted snow for water, and huddled in the brok",
-  "2026-12-29 13:50Z build 006_ada_blackjack",
-  "2026-12-29 13:54Z ERROR 006_ada_blackjack: RuntimeError: voice failed for sentence: Their plan was to claim Wrangel Island for Canada.",
-  "2026-12-29 13:54Z build 007_zamperini",
   "2026-12-29 13:58Z ERROR 007_zamperini: RuntimeError: voice failed for sentence: He and two others climbed onto a small life raft.",
   "2026-12-29 13:58Z build 008_uss_indianapolis",
   "2026-12-29 14:04Z ERROR 008_uss_indianapolis: RuntimeError: voice failed for sentence: Of the one thousand one hundred and ninety-five men on board",
@@ -161,8 +249,25 @@
   "2026-12-29 15:31Z video ok 010_poon_lim 49.7s 5332 KB",
   "2026-12-29 15:31Z scheduled 010_poon_lim instagram at 2027-01-01T17:00:00.000Z -> 6b33d23fee76f8b08e0166be",
   "2026-12-29 15:31Z scheduled 010_poon_lim tiktok at 2027-01-01T17:00:00.000Z -> 6b33d240131484acae06f9d6",
-  "2026-12-29 15:31Z run done, errors=0"
+  "2026-12-29 15:31Z run done, errors=0",
+  "2026-12-29 17:19Z build 011_apollo_13",
+  "2026-12-29 17:22Z video ok 011_apollo_13 55.9s 10663 KB",
+  "2026-12-29 17:22Z scheduled 011_apollo_13 instagram at 2027-01-02T11:30:00.000Z -> 6b33ec3d816c717eb7367780",
+  "2026-12-29 17:22Z scheduled 011_apollo_13 tiktok at 2027-01-02T11:30:00.000Z -> 6b33ec3eee76f8b08e0d8630",
+  "2026-12-29 17:22Z build 012_endurance",
+  "2026-12-29 17:24Z video ok 012_endurance 55.0s 23528 KB",
+  "2026-12-29 17:24Z scheduled 012_endurance instagram at 2027-01-02T17:00:00.000Z -> 6b33ece983506ddaddd61d2f",
+  "2026-12-29 17:24Z scheduled 012_endurance tiktok at 2027-01-02T17:00:00.000Z -> 6b33ecea83506ddaddd61d30",
+  "2026-12-29 17:24Z build 013_pt109",
+  "2026-12-29 17:27Z video ok 013_pt109 53.7s 7984 KB",
+  "2026-12-29 17:27Z scheduled 013_pt109 instagram at 2027-01-03T11:30:00.000Z -> 6b33ed82f825697b22584afe",
+  "2026-12-29 17:27Z scheduled 013_pt109 tiktok at 2027-01-03T11:30:00.000Z -> 6b33ed832a68e87cc66ed73a",
+  "2026-12-29 17:27Z build 014_onoda",
+  "2026-12-29 17:30Z video ok 014_onoda 58.7s 12832 KB",
+  "2026-12-29 17:30Z scheduled 014_onoda instagram at 2027-01-03T17:00:00.000Z -> 6b33ee1e816c717eb73733ff",
+  "2026-12-29 17:30Z scheduled 014_onoda tiktok at 2027-01-03T17:00:00.000Z -> 6b33ee222a68e87cc66f203c",
+  "2026-12-29 17:30Z run done, errors=0"
  ],
- "last_run": "2026-12-29 15:17Z",
+ "last_run": "2026-12-29 17:19Z",
  "last_errors": 0
 }
