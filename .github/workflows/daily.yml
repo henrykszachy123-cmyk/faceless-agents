@@ -1,0 +1,83 @@
+name: Daily posts
+
+# Runs by itself every day on GitHub's free servers.
+# 04:20 UTC = 05:20 Warsaw (winter) / 06:20 Warsaw (summer), before the 12:30 slot.
+on:
+  schedule:
+    - cron: "20 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-posts
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.list.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: list
+        name: Find agents
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import glob, json, os
+          ids = sorted(os.path.basename(p) for p in glob.glob("agents/*") if os.path.isfile(os.path.join(p, "agent.json")))
+          print("matrix=" + json.dumps({"agent": [{"id": a, "key": a.upper()} for a in ids]}))
+          EOF
+
+  run:
+    needs: plan
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: |
+          pip install edge-tts
+          ffmpeg -version > /dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Run agent ${{ matrix.agent.id }}
+        env:
+          BUFFER_API_KEY: ${{ secrets[format('BUFFER_KEY_{0}', matrix.agent.key)] }}
+        run: python3 pipeline/run.py ${{ matrix.agent.id }}
+      - name: Save state
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: state-${{ matrix.agent.id }}
+          path: state/
+          if-no-files-found: ignore
+
+  finish:
+    needs: [run]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: state-*
+          path: state-in
+          merge-multiple: true
+      - name: Update dashboard
+        run: |
+          mkdir -p state
+          cp -f state-in/*.json state/ 2>/dev/null || true
+          python3 pipeline/dashboard.py
+      - name: Save dashboard and state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state docs
+          git diff --cached --quiet || git commit -m "Daily update [skip ci]"
+          git pull --rebase --autostash || true
+          git push

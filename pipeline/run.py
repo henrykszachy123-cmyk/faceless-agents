@@ -1,0 +1,359 @@
+#!/usr/bin/env python3
+"""Daily runner for one content agent.
+
+  python3 pipeline/run.py <agent_id>          build + schedule posts (used by GitHub Actions)
+  python3 pipeline/run.py --test <story.json> [--out file.mp4]   build one video, no posting
+
+A story is one JSON file in agents/<agent>/queue/. It holds the whole creative
+work: script, photo list (Wikimedia Commons titles), scene plan, hook, title,
+caption and description. The runner only does mechanical work:
+download photos -> edge-tts voice -> subtitles -> ffmpeg video -> Buffer schedule.
+"""
+import datetime, json, os, shutil, subprocess, sys, tempfile, time, urllib.parse, urllib.request, wave
+from zoneinfo import ZoneInfo
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import buffer_api  # noqa: E402
+
+UA = {"User-Agent": "FacelessAgentBot/1.0 (video build)"}
+PLATFORMS = ["instagram", "tiktok", "youtube"]
+
+
+def now_utc():
+    return datetime.datetime.now(datetime.timezone.utc)
+
+
+def log(state, msg):
+    line = now_utc().strftime("%Y-%m-%d %H:%MZ ") + msg
+    print(line, flush=True)
+    state.setdefault("log", []).append(line)
+    state["log"] = state["log"][-60:]
+
+
+def state_path(agent_id):
+    return os.path.join(ROOT, "state", agent_id + ".json")
+
+
+def save_state(agent_id, state):
+    os.makedirs(os.path.join(ROOT, "state"), exist_ok=True)
+    p = state_path(agent_id)
+    tmp = p + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(state, f, indent=1, ensure_ascii=False)
+    os.replace(tmp, p)
+
+
+def load_state(agent_id):
+    p = state_path(agent_id)
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as f:
+            st = json.load(f)
+        st.setdefault("slots", {})
+        st.setdefault("stories", {})
+        st.setdefault("log", [])
+        return st
+    return {"slots": {}, "stories": {}, "log": [], "last_run": ""}
+
+
+# ---------------------------------------------------------------- photos
+
+def download_photo(title, workdir, idx):
+    base = title[5:] if title.lower().startswith("file:") else title
+    ext = os.path.splitext(base)[1].lower()
+    if ext not in (".jpg", ".jpeg", ".png", ".webp"):
+        ext = ".jpg"
+    dst = os.path.join(workdir, "p%02d%s" % (idx, ext))
+    if os.path.exists(dst) and os.path.getsize(dst) > 5000:
+        return dst
+    url = ("https://commons.wikimedia.org/wiki/Special:FilePath/"
+           + urllib.parse.quote(base) + "?width=1800")
+    last = ""
+    for _ in range(4):
+        try:
+            data = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read()
+            if len(data) > 5000:
+                with open(dst, "wb") as f:
+                    f.write(data)
+                time.sleep(2.5)
+                return dst
+            last = "file too small (%d bytes)" % len(data)
+        except Exception as e:
+            last = str(e)
+        print("photo retry:", title, last, flush=True)
+        time.sleep(6)
+    raise RuntimeError("photo download failed: %s (%s)" % (title, last))
+
+
+# ---------------------------------------------------------------- voice + subs
+
+def find_edge():
+    cands = [os.environ.get("EDGE_TTS_BIN"), shutil.which("edge-tts"), "/tmp/venv/bin/edge-tts"]
+    for c in cands:
+        if c and os.path.exists(c):
+            return c
+    raise RuntimeError("edge-tts not found (pip install edge-tts)")
+
+
+GAP = 0.18  # pause between sentences (seconds)
+
+
+def tts_chunk(text, voice, rate, out_mp3):
+    """One short edge-tts request. Short text does not drop the connection."""
+    cmd = [find_edge(), "--voice", voice, "--rate=" + rate, "--text", text, "--write-media", out_mp3]
+    for attempt in range(5):
+        if os.path.exists(out_mp3):
+            os.remove(out_mp3)
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        if r.returncode == 0 and os.path.exists(out_mp3) and os.path.getsize(out_mp3) > 2000:
+            return
+        msg = (r.stderr or r.stdout)[-160:].replace("\n", " ")
+        print("voice retry (%d): %s | %s" % (attempt + 1, text[:36], msg), flush=True)
+        time.sleep(3 + attempt * 4)
+    raise RuntimeError("voice failed for sentence: " + text[:60])
+
+
+def make_voice(script, voice, rate, workdir):
+    """Make the voice sentence by sentence. Returns (wav path, [[start, end, text], ...]).
+    Decoding to PCM gives exact sentence times for the captions."""
+    FR = 48000
+    out = os.path.join(workdir, "voice.wav")
+    sents, silence = [], b"\x00\x00" * int(GAP * FR)
+    with wave.open(out, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(FR)
+        pos = 0
+        for i, s in enumerate(script):
+            mp3 = os.path.join(workdir, "v%02d.mp3" % i)
+            wav = os.path.join(workdir, "v%02d.wav" % i)
+            tts_chunk(s, voice, rate, mp3)
+            r = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", mp3, "-ar", str(FR), "-ac", "1", wav],
+                               capture_output=True, text=True)
+            if r.returncode != 0:
+                raise RuntimeError("voice decode failed: " + r.stderr[-200:])
+            with wave.open(wav, "rb") as v:
+                frames = v.readframes(v.getnframes())
+                n = len(frames) // 2
+            a = pos / FR
+            b = (pos + n) / FR
+            sents.append([a, b, s])
+            w.writeframes(frames)
+            w.writeframes(silence)
+            pos += n + int(GAP * FR)
+            time.sleep(0.4)
+    return out, sents
+
+
+# ---------------------------------------------------------------- video
+
+def make_cfg(name, story, sents, photo_paths, workdir, voice_mp3, out_mp4):
+    sents[0][0] = max(0.10, sents[0][0])
+    for i in range(1, len(sents)):
+        if sents[i][0] < sents[i - 1][1]:
+            sents[i][0] = sents[i - 1][1]
+    voice_end = sents[-1][1] + 0.06
+    tail = story.get("tail", 3.0)
+    sc = []
+    for ph, a, b in story["scenes"]:
+        t0 = sents[a - 1][0]
+        t1 = sents[b - 1][1] if b < len(sents) else voice_end
+        sc.append([photo_paths[ph], round(t0, 3), round(t1, 3)])
+    cfg = {
+        "name": name, "out": out_mp4, "voice": voice_mp3,
+        "music": os.path.join(ROOT, "assets", "bed.mp3"),
+        "duration": round(voice_end + tail, 2), "voice_end": round(voice_end, 3),
+        "music_vol": 0.15, "hook": [0.0, 4.0, story["hook"]] if story.get("hook") else None,
+        "chip": story.get("chip"),
+        "endcard": story.get("endcard"), "scenes": sc,
+        "sentences": [[round(a, 2), round(b, 2), t] for a, b, t in sents],
+        "force": False,
+    }
+    p = os.path.join(workdir, "cfg.json")
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(cfg, f, indent=1)
+    return p
+
+
+def probe_duration(path):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                        "-of", "csv=p=0", path], capture_output=True, text=True)
+    try:
+        return float(r.stdout.strip())
+    except Exception:
+        return 0.0
+
+
+def build_story(story, vcfg, workdir, out_mp4):
+    os.makedirs(workdir, exist_ok=True)
+    photos = [download_photo(t, workdir, i) for i, t in enumerate(story["photos"])]
+    wav, sents = make_voice(story["script"], vcfg["voice"], vcfg.get("rate", "-2%"), workdir)
+    cfgp = make_cfg(story["id"], story, sents, photos, workdir, wav, out_mp4)
+    env = dict(os.environ, BUILD_DIR=workdir)
+    r = subprocess.run([sys.executable, os.path.join(ROOT, "pipeline", "build.py"), cfgp], env=env)
+    if r.returncode != 0 or not os.path.exists(out_mp4) or probe_duration(out_mp4) < 5:
+        raise RuntimeError("video build failed")
+    return out_mp4
+
+
+# ---------------------------------------------------------------- agent run
+
+def load_agent(agent_id):
+    d = os.path.join(ROOT, "agents", agent_id)
+    cfgp = os.path.join(d, "agent.json")
+    if not os.path.exists(cfgp):
+        raise SystemExit("unknown agent: " + agent_id)
+    with open(cfgp, encoding="utf-8") as f:
+        cfg = json.load(f)
+    cfg["dir"] = d
+    return cfg
+
+
+def load_queue(cfg):
+    qdir = os.path.join(cfg["dir"], "queue")
+    out = []
+    for fn in (sorted(os.listdir(qdir)) if os.path.isdir(qdir) else []):
+        if fn.endswith(".json"):
+            with open(os.path.join(qdir, fn), encoding="utf-8") as f:
+                st = json.load(f)
+            st.setdefault("id", os.path.splitext(fn)[0])
+            out.append(st)
+    return out
+
+
+def upcoming_slots(cfg, channel, used, now):
+    tz = ZoneInfo(cfg.get("timezone", "Europe/Warsaw"))
+    times = cfg["slots"].get(channel, [])
+    days_ahead = int(cfg.get("days_ahead", 2))
+    # keep about days_ahead+1 days of free slots per channel (YouTube has 1 slot/day,
+    # so look further ahead if near days are already taken)
+    limit = len(times) * (days_ahead + 1)
+    res = []
+    for day in range(0, days_ahead + 15):
+        d = (now.astimezone(tz) + datetime.timedelta(days=day)).date()
+        for hm in times:
+            hh, mm = [int(x) for x in hm.split(":")]
+            dt = datetime.datetime(d.year, d.month, d.day, hh, mm, tzinfo=tz).astimezone(datetime.timezone.utc)
+            iso = dt.strftime("%Y-%m-%dT%H:%M:%S.000Z")
+            if dt <= now + datetime.timedelta(minutes=15) or iso in used:
+                continue
+            res.append((dt, iso))
+            if len(res) >= limit:
+                res.sort()
+                return res
+    res.sort()
+    return res
+
+
+def run_agent(agent_id):
+    cfg = load_agent(agent_id)
+    state = load_state(agent_id)
+    key = os.environ.get("BUFFER_API_KEY", "").strip()
+    now = now_utc()
+    errors = 0
+    queue = load_queue(cfg)
+    order = [s["id"] for s in queue]
+
+    plan = {}
+    for ch in PLATFORMS:
+        if not cfg.get("buffer", {}).get(ch):
+            continue
+        used = set(state["slots"].get(ch, []))
+        slots = upcoming_slots(cfg, ch, used, now)
+        todo = [sid for sid in order if ch not in state["stories"].get(sid, {}).get("posts", {})]
+        for (_dt, iso), sid in zip(slots, todo):
+            plan.setdefault(sid, []).append((ch, iso))
+
+    if not plan:
+        log(state, "nothing to schedule (queue empty or all slots full)")
+    elif not key:
+        log(state, "ERROR: secret BUFFER_KEY_%s is not set" % agent_id.upper())
+        errors += 1
+        plan = {}
+
+    for st in queue:
+        sid = st["id"]
+        if sid not in plan:
+            continue
+        entry = state["stories"].setdefault(sid, {})
+        entry.setdefault("posts", {})
+        tmp = None
+        try:
+            asset = entry.get("asset")
+            if not asset:
+                tmp = tempfile.mkdtemp(prefix="agent_%s_" % agent_id)
+                mp4 = os.path.join(tmp, sid + ".mp4")
+                log(state, "build %s" % sid)
+                save_state(agent_id, state)
+                build_story(st, cfg, os.path.join(tmp, "work"), mp4)
+                dur = probe_duration(mp4)
+                log(state, "video ok %s %.1fs %d KB" % (sid, dur, os.path.getsize(mp4) // 1024))
+                asset = buffer_api.upload_video(key, mp4, cfg["buffer"]["organizationId"])
+                entry["asset"] = asset
+                entry["built_at"] = now_utc().strftime("%Y-%m-%d %H:%MZ")
+                save_state(agent_id, state)
+                shutil.rmtree(tmp, ignore_errors=True)
+                tmp = None
+            for ch, iso in plan[sid]:
+                if ch in entry["posts"]:
+                    continue
+                text = st["caption"] if ch in ("instagram", "tiktok") else st["description"]
+                if not text:
+                    raise RuntimeError("story %s has no text for %s" % (sid, ch))
+                inp = buffer_api.post_input(cfg["buffer"][ch], asset, iso, text, ch, st, cfg.get("youtube", {}))
+                res = buffer_api.gql(key, buffer_api.CREATE, {"input": inp})
+                out = res.get("data", {}).get("createPost") if isinstance(res.get("data"), dict) else None
+                if isinstance(out, dict) and out.get("__typename") == "PostActionSuccess":
+                    post = out["post"]
+                    entry["posts"][ch] = {"id": post["id"], "dueAt": post["dueAt"]}
+                    used = state["slots"].setdefault(ch, [])
+                    if iso not in used:
+                        used.append(iso)
+                    log(state, "scheduled %s %s at %s -> %s" % (sid, ch, iso, post["id"]))
+                    save_state(agent_id, state)
+                else:
+                    msg = (out or {}).get("message") if isinstance(out, dict) else None
+                    if not msg and isinstance(res.get("errors"), list) and res["errors"]:
+                        msg = res["errors"][0].get("message")
+                    log(state, "ERROR %s %s: %s" % (sid, ch, msg or json.dumps(res)[:300]))
+                    save_state(agent_id, state)
+                    errors += 1
+        except Exception as e:
+            log(state, "ERROR %s: %s: %s" % (sid, type(e).__name__, e))
+            save_state(agent_id, state)
+            errors += 1
+        finally:
+            if tmp:
+                shutil.rmtree(tmp, ignore_errors=True)
+
+    state["last_run"] = now.strftime("%Y-%m-%d %H:%MZ")
+    state["last_errors"] = errors
+    log(state, "run done, errors=%d" % errors)
+    save_state(agent_id, state)
+    return 0 if errors == 0 else 1
+
+
+def main(argv):
+    if len(argv) >= 3 and argv[1] == "--test":
+        story_path = argv[2]
+        out = None
+        if "--out" in argv:
+            out = os.path.abspath(argv[argv.index("--out") + 1])
+        with open(story_path, encoding="utf-8") as f:
+            st = json.load(f)
+        st.setdefault("id", os.path.splitext(os.path.basename(story_path))[0])
+        tmp = tempfile.mkdtemp(prefix="agent_test_")
+        mp4 = out or os.path.join(tmp, st["id"] + ".mp4")
+        vcfg = {"voice": os.environ.get("VOICE", "en-US-AndrewNeural"),
+                "rate": os.environ.get("RATE", "-2%")}
+        build_story(st, vcfg, os.path.join(tmp, "work"), mp4)
+        print("DONE", mp4, round(probe_duration(mp4), 2), "s", flush=True)
+        return 0
+    if len(argv) != 2:
+        print(__doc__)
+        return 2
+    return run_agent(argv[1])
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))

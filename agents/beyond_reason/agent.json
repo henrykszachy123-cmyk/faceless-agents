@@ -1,0 +1,21 @@
+{
+  "id": "beyond_reason",
+  "name": "Beyond Reason",
+  "voice": "en-US-AndrewNeural",
+  "rate": "-2%",
+  "timezone": "Europe/Warsaw",
+  "days_ahead": 2,
+  "tail": 3.0,
+  "slots": {
+    "instagram": ["12:30", "18:00"],
+    "tiktok": ["12:30", "18:00"],
+    "youtube": ["12:30"]
+  },
+  "youtube": {"privacy": "public", "categoryId": "24"},
+  "buffer": {
+    "organizationId": "6b31a216bd49fedec06f35af",
+    "instagram": "6b3267a7ff36e1dda211bf65",
+    "tiktok": "6b326773ff36e1dda211bd22",
+    "youtube": "6b31a23eff36e1dda205ede7"
+  }
+}

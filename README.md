@@ -1,1 +1,91 @@
-# faceless-agents
+# Faceless agents — free daily system
+
+This folder is one small repository. GitHub runs it every day for free.
+No server, no paid API, no Claude plan, no computer left on.
+
+## What runs by itself
+
+Every day at 05:20 Warsaw (GitHub Actions, free):
+
+1. Read each agent in `agents/`.
+2. Take stories from `agents/<agent>/queue/` that have not been posted yet.
+3. Download the photos from Wikimedia Commons.
+4. Make the voice with edge-tts (free) and the video with ffmpeg.
+5. Upload the video to Buffer and schedule the posts at the agent's slots.
+   - Instagram + TikTok: 12:30 and 18:00 Warsaw
+   - YouTube: 12:30 Warsaw, one post per day max
+6. Update the dashboard (`docs/index.html`) and save the state.
+
+State (what is scheduled, what is posted) is kept in `state/<agent>.json`.
+
+## What is NOT automatic
+
+- **The stories.** I write them in our chat and add them to the queue.
+  Text, photo choice, credits, captions are a creative job, so a human-style
+  assistant does it. The cloud only builds and posts.
+- **The accounts.** You must create each social account (phone/email check)
+  and connect it to Buffer.
+
+## Setup (one time, about 15 minutes)
+
+1. Make a free GitHub account: https://github.com/signup
+2. Make a new **public** repository, for example `faceless-agents`.
+   Public = free Actions minutes and free dashboard hosting.
+3. On the repository page: **Add file -> Upload files**. Drag the contents
+   of this folder (`agents`, `pipeline`, `assets`, `fonts`, `.github`,
+   `docs`, `state`, `examples`, `README.md`). Commit.
+   (Or upload the ZIP / let me push it for you, see below.)
+4. **Settings -> Secrets and variables -> Actions -> New repository secret**:
+   - Name: `BUFFER_KEY_BEYOND_REASON`
+   - Value: the Buffer API key of that agent's Buffer account.
+   For another agent `my_agent` the secret name is `BUFFER_KEY_MY_AGENT`.
+5. **Settings -> Pages**: Source = `Deploy from a branch`, Branch = `main`,
+   folder = `/docs`. Save.
+   Dashboard address: `https://<your-name>.github.io/faceless-agents/`
+6. **Actions** tab -> enable workflows -> `Daily posts` -> **Run workflow**.
+   It runs the same steps as the daily run, and the dashboard updates.
+
+## Adding an agent
+
+1. New social accounts for the agent: Instagram, TikTok, YouTube.
+   One agent = 3 channels = one free Buffer account (free plan limit).
+2. Connect the 3 channels in that Buffer account. Copy the Buffer API key.
+3. Add the secret `BUFFER_KEY_<AGENT_ID_UPPER>` in GitHub.
+4. New folder `agents/<agent_id>/` with `agent.json` (channel ids, voice,
+   slots) and `AGENT.md` (content rules). I can add this folder for you
+   when you send me the channel ids.
+5. Add story files to `agents/<agent_id>/queue/`.
+
+## Letting me push for you
+
+If you save a GitHub token as a project secret in Freebuff
+(Settings -> Project settings -> Secrets, name `GITHUB_TOKEN`, fine-grained
+token with Contents read/write on the repository), I can push new stories,
+new agents and fixes directly. You then only write: "add 7 new stories for
+agent 1". Without the token I give you the files, and you upload them.
+
+## Costs and limits
+
+- GitHub Actions on a public repository: free (unlimited minutes).
+- GitHub Pages dashboard: free for public repositories.
+- edge-tts voice: free. Wikimedia Commons photos: free, licence noted in credits.
+- Buffer free plan: 3 channels per account, about 10 scheduled posts per
+  channel. The runner schedules 2–3 days ahead, so it stays under 10.
+- YouTube: one scheduled post per channel per day. That is why YouTube gets
+  1 video per day while Instagram and TikTok get 2.
+- GitHub disables a scheduled workflow after ~60 days without repository
+  activity. The daily dashboard commit keeps it active; a new story batch
+  also resets the counter.
+
+## Files
+
+- `pipeline/run.py` — daily runner (build + schedule) and `--test` mode.
+- `pipeline/build.py` — ffmpeg video builder.
+- `pipeline/buffer_api.py` — Buffer upload + schedule.
+- `pipeline/dashboard.py` — writes `docs/index.html`.
+- `agents/<id>/agent.json` — voice, slots, Buffer channel ids.
+- `agents/<id>/AGENT.md` — content rules for that agent.
+- `agents/<id>/queue/*.json` — ready stories.
+- `examples/story_example.json` — a full story file to copy.
+- `assets/bed.mp3` — background music bed (generated).
+- `fonts/` — Anton (captions, hook).
