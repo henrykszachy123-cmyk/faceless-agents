@@ -2,11 +2,13 @@
  "slots": {
   "instagram": [
    "2026-12-29T11:30:00.000Z",
-   "2026-12-29T17:00:00.000Z"
+   "2026-12-29T17:00:00.000Z",
+   "2027-01-01T11:30:00.000Z"
   ],
   "tiktok": [
    "2026-12-29T11:30:00.000Z",
-   "2026-12-29T17:00:00.000Z"
+   "2026-12-29T17:00:00.000Z",
+   "2027-01-01T11:30:00.000Z"
   ],
   "youtube": [
    "2026-12-29T11:30:00.000Z",
@@ -14,9 +16,55 @@
    "2026-12-31T11:30:00.000Z"
   ]
  },
- "stories": {},
+ "stories": {
+  "005_andes_571": {
+   "posts": {}
+  },
+  "006_ada_blackjack": {
+   "posts": {}
+  },
+  "007_zamperini": {
+   "posts": {}
+  },
+  "008_uss_indianapolis": {
+   "posts": {}
+  },
+  "009_vesna_vulovic": {
+   "posts": {
+    "instagram": {
+     "id": "6b33c02c816c717eb721edb8",
+     "dueAt": "2027-01-01T11:30:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33c02cee76f8b08ef94019",
+     "dueAt": "2027-01-01T11:30:00.000Z"
+    }
+   },
+   "asset": "6b33c02a18d990040cb1bc0e",
+   "built_at": "2026-12-29 14:14Z"
+  },
+  "010_poon_lim": {
+   "posts": {}
+  }
+ },
  "log": [
-  "state started 29 Dec 2026; slots 29-31 Dec already used by Pack 1-2 posts"
+  "state started 29 Dec 2026; slots 29-31 Dec already used by Pack 1-2 posts",
+  "2026-12-29 13:44Z build 005_andes_571",
+  "2026-12-29 13:50Z ERROR 005_andes_571: RuntimeError: voice failed for sentence: The survivors melted snow for water, and huddled in the brok",
+  "2026-12-29 13:50Z build 006_ada_blackjack",
+  "2026-12-29 13:54Z ERROR 006_ada_blackjack: RuntimeError: voice failed for sentence: Their plan was to claim Wrangel Island for Canada.",
+  "2026-12-29 13:54Z build 007_zamperini",
+  "2026-12-29 13:58Z ERROR 007_zamperini: RuntimeError: voice failed for sentence: He and two others climbed onto a small life raft.",
+  "2026-12-29 13:58Z build 008_uss_indianapolis",
+  "2026-12-29 14:04Z ERROR 008_uss_indianapolis: RuntimeError: voice failed for sentence: Of the one thousand one hundred and ninety-five men on board",
+  "2026-12-29 14:04Z build 009_vesna_vulovic",
+  "2026-12-29 14:14Z video ok 009_vesna_vulovic 63.8s 25479 KB",
+  "2026-12-29 14:14Z scheduled 009_vesna_vulovic instagram at 2027-01-01T11:30:00.000Z -> 6b33c02c816c717eb721edb8",
+  "2026-12-29 14:14Z scheduled 009_vesna_vulovic tiktok at 2027-01-01T11:30:00.000Z -> 6b33c02cee76f8b08ef94019",
+  "2026-12-29 14:14Z build 010_poon_lim",
+  "2026-12-29 14:17Z ERROR 010_poon_lim: RuntimeError: voice failed for sentence: Poon Lim was pulled under the water. When he came up, he had",
+  "2026-12-29 14:17Z run done, errors=5"
  ],
- "last_run": ""
+ "last_run": "2026-12-29 13:44Z",
+ "last_errors": 5
 }
