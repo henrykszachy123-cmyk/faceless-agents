@@ -79,7 +79,19 @@ th{color:#8b93a7;font-weight:600;font-size:12px;text-transform:uppercase;letter-
 .ig{background:#3b2350;color:#e2b8ff}.tt{background:#20323a;color:#8fe3ff}.yt{background:#3a2323;color:#ffb0b0}
 pre{white-space:pre-wrap;font:12px/1.4 ui-monospace,Consolas,monospace;color:#9aa3b7;margin:10px 0 0;max-height:160px;overflow:auto}
 .muted{color:#8b93a7}
+.topbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
+.brand .yt{display:inline-flex;align-items:center;gap:6px;background:#000;border:1px solid #333;border-radius:8px;padding:4px 10px}
+.brand .yt span{color:#fff;font-weight:700;letter-spacing:-.3px}
+nav a{color:#8fc2ff;text-decoration:none;margin-left:16px;font-size:14px}
+nav a:hover{text-decoration:underline}
+footer{margin-top:26px;padding-top:16px;border-top:1px solid #262b38;color:#8b93a7;font-size:13px}
+footer a{color:#8fc2ff;text-decoration:none}
 </style></head><body><div class="wrap">
+<div class="topbar">
+<span class="brand"><span class="yt"><svg width="30" height="21" viewBox="0 0 30 21" aria-label="YouTube"><rect width="30" height="21" rx="5" fill="#ff0000"/><path d="M12 6.2v8.6l7.4-4.3z" fill="#fff"/></svg><span>YouTube</span></span><span class="muted" style="font-weight:400">+ Instagram + TikTok</span></span>
+<nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</div>
 <h1>Agent dashboard</h1>""",
              '<div class="sub">Updated %s UTC. This page is static. Refresh it after the daily run.</div>'
              % now.strftime("%Y-%m-%d %H:%M")]
@@ -124,6 +136,7 @@ pre{white-space:pre-wrap;font:12px/1.4 ui-monospace,Consolas,monospace;color:#9a
             parts.append("<pre>%s</pre>" % html.escape("\n".join(state["log"][-8:])))
         parts.append("</div>")
 
+    parts.append('<footer>Faceless Agents Uploader uses YouTube API Services. By using this tool you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="https://myaccount.google.com/permissions">Remove Google access</a></footer>')
     parts.append("</div></body></html>")
     os.makedirs(os.path.join(ROOT, "docs"), exist_ok=True)
     with open(os.path.join(ROOT, "docs", "index.html"), "w", encoding="utf-8") as f:
