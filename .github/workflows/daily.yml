@@ -45,6 +45,11 @@ jobs:
         run: |
           pip install edge-tts piper-tts
           ffmpeg -version > /dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Trend watcher
+        continue-on-error: true
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: python3 pipeline/trends.py
       - name: Run agent ${{ matrix.agent.id }}
         env:
           BUFFER_API_KEY: ${{ secrets[format('BUFFER_KEY_{0}', matrix.agent.key)] }}
@@ -57,7 +62,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: state-${{ matrix.agent.id }}
-          path: state/${{ matrix.agent.id }}.json
+          path: |
+            state/${{ matrix.agent.id }}.json
+            state/trends.json
           if-no-files-found: ignore
 
   finish:

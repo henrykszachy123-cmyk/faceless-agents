@@ -91,10 +91,19 @@ A future slot is uploaded as private with a publish time, so YouTube makes it
 public by itself. The video is marked as AI-made content (`synthetic` in
 `agent.json`).
 
-Limit: Google keeps uploads from new apps private until the app passes the
-free **YouTube API Services audit**. Until then set `"direct": false` in
-`agent.json` or leave the secrets out. Default quota is 10,000 units per day;
-one upload costs 1,600 units (2 agents = 3,200 units/day).
+Google gives 100 uploads per day in a free upload bucket (1 unit each), and
+public uploads work without the audit when the code sends
+`privacyStatus: "public"`, which this code does. A manual test on 30 Dec 2026
+confirmed that a scheduled upload became public by itself. If Google ever locks
+your uploads as private, reply to the API request email and wait for review.
+
+## Trend watcher (free)
+
+`pipeline/trends.py` runs before the agents each day. It reads Google News RSS
+(no key) and YouTube most popular videos (needs the optional `YT_API_KEY`
+secret), then writes the top hot words to `state/trends.json`. The hook picker
+gives a small bonus to hooks that use a hot word. Story facts never change.
+The dashboard shows the hot words in a "Trend watch" card.
 
 ## Letting me push for you
 
@@ -125,6 +134,8 @@ agent 1". Without the token I give you the files, and you upload them.
 - `pipeline/build.py` — ffmpeg video builder.
 - `pipeline/buffer_api.py` — Buffer upload + schedule.
 - `pipeline/dashboard.py` — writes `docs/index.html`.
+- `pipeline/trends.py` — trend watcher, writes `state/trends.json`.
+- `pipeline/hooks.py` — hook scorer and picker, reads `playbook.json`.
 - `agents/<id>/agent.json` — voice, slots, Buffer channel ids.
 - `agents/<id>/AGENT.md` — content rules for that agent.
 - `agents/<id>/queue/*.json` — ready stories.

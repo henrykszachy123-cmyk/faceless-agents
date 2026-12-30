@@ -99,6 +99,15 @@ footer a{color:#8fc2ff;text-decoration:none}
     if not agents:
         parts.append('<div class="card">No agents yet.</div>')
 
+    tr = read_json(os.path.join(ROOT, "state", "trends.json"), {}) or {}
+    if tr.get("hot_words"):
+        src = tr.get("sources", {})
+        parts.append('<div class="card"><div class="row"><h2>Trend watch <span class="muted" style="font-weight:400">(hot words today)</span></h2>'
+                     '<span class="sub">updated %s &middot; news: %d &middot; YouTube: %d</span></div>'
+                     % (html.escape(str(tr.get("updated", "?"))), int(src.get("google_news_items", 0)), int(src.get("youtube_items", 0))))
+        parts.append('<div class="stats">' + "".join('<div class="stat"><b>%s</b>%d</div>' % (html.escape(w), int(tr.get("scores", {}).get(w, 0))) for w in tr["hot_words"][:18]) + '</div>')
+        parts.append('<div class="sub">Hooks that use a hot word get a small score bonus. No story fact changes.</div></div>')
+
     for a in agents:
         cfg, state = a["cfg"], a["state"]
         upcoming = [p for p in a["posts"] if not p["past"]]
