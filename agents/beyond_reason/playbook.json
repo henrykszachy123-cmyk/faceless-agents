@@ -1,0 +1,76 @@
+{
+  "agent": "beyond_reason",
+  "version": 1,
+  "goal": "Win the first 3 seconds. Make a scroll stop. Promise a true story that sounds impossible, and tell enough to make it believable.",
+  "rules": [
+    "A fact, not a question.",
+    "One concrete number in every hook (distance, height, time, count of people).",
+    "Show the stakes AND the impossible outcome in the same hook.",
+    "Only 2 lines. Each line 2-5 words. Maximum 30 characters per line.",
+    "Use simple, spoken words. Mean word length 5.5 letters or less.",
+    "Use a human anchor: HE, SHE, THEY, or a name.",
+    "Use a strong past-tense action verb: FELL, SAILED, WALKED, LANDED, CUT.",
+    "No clickbait: no SHOCKING, INSANE, YOU WON'T BELIEVE, GONE WRONG.",
+    "Every word must be true and supported by the story script."
+  ],
+  "formulas": [
+    {
+      "name": "fate_flip",
+      "pattern": "<ordinary action with a number> AND <impossible outcome>",
+      "example": "SHE FELL 3,000 m AND WALKED OUT",
+      "best_for": "one person, sudden accident, survival"
+    },
+    {
+      "name": "two_line_trap",
+      "pattern": "<situation, 2-4 words> | <distance/time to safety>",
+      "example": "SET ADRIFT IN A SMALL BOAT|6,700 KM TO SAFETY",
+      "best_for": "escape, journey, rescue at sea"
+    },
+    {
+      "name": "countdown",
+      "pattern": "<danger + number> | <time limit or twist>",
+      "example": "TRAPPED BY A BOULDER|127 HOURS ALONE",
+      "best_for": "trapped, time limit, endurance"
+    },
+    {
+      "name": "people_vs_odds",
+      "pattern": "<number of people> <situation> | <time or outcome>",
+      "example": "33 MEN TRAPPED 700 M BELOW|69 DAYS IN THE DARK",
+      "best_for": "group survival, rescue"
+    },
+    {
+      "name": "withheld_reason",
+      "pattern": "<person> <unexpected act> | <reason that makes no sense>",
+      "example": "HE VOLUNTEERED|TO ENTER AUSCHWITZ",
+      "best_for": "heroism, sacrifice, moral twist"
+    },
+    {
+      "name": "single_fact",
+      "pattern": "<person> <fact with a number> WITHOUT <expected thing>",
+      "example": "HE FELL 5,500 m WITHOUT A PARACHUTE",
+      "best_for": "one shocking fact, no second line needed"
+    }
+  ],
+  "weights": {
+    "number": 10,
+    "survival": 8,
+    "danger": 8,
+    "unit": 6,
+    "contrast": 6,
+    "curiosity": 6,
+    "person": 5,
+    "verb": 5,
+    "line_shape": 4,
+    "length": 8,
+    "no_question": 5,
+    "readable": 4,
+    "trend": 4,
+    "clickbait": -20,
+    "filler": -5,
+    "question": -12,
+    "too_long": -10,
+    "too_short": -6,
+    "line_overflow": -4,
+    "hard_word": -5
+  }
+}

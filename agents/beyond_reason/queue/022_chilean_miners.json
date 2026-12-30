@@ -1,48 +1,92 @@
 {
-  "id": "022_chilean_miners",
-  "title": "33 Miners Were Buried Alive for 69 Days — And All Came Up",
-  "hook": "33 MEN TRAPPED 700 M BELOW|69 DAYS IN THE DARK",
-  "chip": "TRUE STORY · 2010",
-  "endcard": ["ALL 33 CAME HOME.", "Real archive photos · AI voice · Sources in description"],
-  "script": [
-    "On 5 August 2010, a mine collapsed in northern Chile.",
-    "Thirty-three men were working deep inside the San José mine.",
-    "The rock fell behind them, and closed the only way out.",
-    "They were seven hundred metres underground.",
-    "The men hid in a small safety room, and shared tiny amounts of food.",
-    "Above ground, rescuers drilled hole after hole.",
-    "For seventeen days, nobody knew if the miners were alive.",
-    "Then a drill bit came back with a note tied to it.",
-    "The note said: 'We are well in the refuge, the 33.'",
-    "Rescuers sent food, water and medicine down a narrow pipe.",
-    "They also sent a camera, so the world could see the men.",
-    "Finally, they drilled a rescue tunnel.",
-    "On 12 October, the first miner rode up in a small metal capsule called Fénix 2.",
-    "The capsule went down and up thirty-three times.",
-    "On 13 October 2010, the last man came to the surface. All 33 had survived.",
-    "Millions of people watched the rescue live on television."
+ "id": "022_chilean_miners",
+ "title": "33 Miners Were Buried Alive for 69 Days — And All Came Up",
+ "hook": "33 MEN TRAPPED 700 M BELOW|69 DAYS IN THE DARK",
+ "hooks": [
+  "33 MEN TRAPPED 700 M BELOW|69 DAYS IN THE DARK",
+  "33 MEN BURIED 700 M DOWN|69 DAYS LATER, ALL LIVED",
+  "33 MEN BURIED ALIVE|69 DAYS LATER ALL CAME UP"
+ ],
+ "chip": "TRUE STORY · 2010",
+ "endcard": [
+  "ALL 33 CAME HOME.",
+  "Real archive photos · AI voice · Sources in description"
+ ],
+ "script": [
+  "On 5 August 2010, a mine collapsed in northern Chile.",
+  "Thirty-three men were working deep inside the San José mine.",
+  "The rock fell behind them, and closed the only way out.",
+  "They were seven hundred metres underground.",
+  "The men hid in a small safety room, and shared tiny amounts of food.",
+  "Above ground, rescuers drilled hole after hole.",
+  "For seventeen days, nobody knew if the miners were alive.",
+  "Then a drill bit came back with a note tied to it.",
+  "The note said: 'We are well in the refuge, the 33.'",
+  "Rescuers sent food, water and medicine down a narrow pipe.",
+  "They also sent a camera, so the world could see the men.",
+  "Finally, they drilled a rescue tunnel.",
+  "On 12 October, the first miner rode up in a small metal capsule called Fénix 2.",
+  "The capsule went down and up thirty-three times.",
+  "On 13 October 2010, the last man came to the surface. All 33 had survived.",
+  "Millions of people watched the rescue live on television."
+ ],
+ "photos": [
+  "Mina San José de Copiapó en 2010.jpg",
+  "San Jose Mine, Chile.jpg",
+  "Mina San José -Piñera con mensaje de mineros atrapados.jpg",
+  "Chile Miners Rescue (5076021344).jpg",
+  "Chilean Mine Rescue (5073632240).jpg",
+  "Chilean Mine Rescue (5072919981).jpg",
+  "President Piñera and miners in Copiapó Hospital.jpg",
+  "Mina San José - Los 33 at Moneda Ceremony - Gobierno de Chile.jpg"
+ ],
+ "scenes": [
+  [
+   0,
+   1,
+   3
   ],
-  "photos": [
-    "Mina San José de Copiapó en 2010.jpg",
-    "San Jose Mine, Chile.jpg",
-    "Mina San José -Piñera con mensaje de mineros atrapados.jpg",
-    "Chile Miners Rescue (5076021344).jpg",
-    "Chilean Mine Rescue (5073632240).jpg",
-    "Chilean Mine Rescue (5072919981).jpg",
-    "President Piñera and miners in Copiapó Hospital.jpg",
-    "Mina San José - Los 33 at Moneda Ceremony - Gobierno de Chile.jpg"
+  [
+   1,
+   4,
+   5
   ],
-  "scenes": [
-    [0, 1, 3],
-    [1, 4, 5],
-    [5, 6, 7],
-    [2, 8, 9],
-    [4, 10, 11],
-    [3, 12, 13],
-    [4, 14, 14],
-    [6, 15, 15],
-    [7, 16, 16]
+  [
+   5,
+   6,
+   7
   ],
-  "caption": "33 miners were trapped 700 metres underground in Chile. ⛏️\nAfter 69 days, every single one came back up.\n#truestories #history #survival #chile #shorts #storytime",
-  "description": "On 5 August 2010, the San José copper-gold mine near Copiapó in northern Chile collapsed. Thirty-three miners were trapped about 700 m (2,300 ft) underground and 5 km from the mine entrance. They took refuge in a small safety shelter and shared limited food. On 22 August, after 17 days without contact, a drill reached them; the miners sent up a note reading \"Estamos bien en el refugio los 33\" (\"We are well in the refuge, the 33\"). Rescuers sent food, water, medicine and a camera down a narrow borehole, and drilled an escape shaft. On 12 October 2010 the first miner, Florencio Ávalos, was brought to the surface in a capsule called Fénix 2. On 13 October the last miner, shift supervisor Luis Urzúa, came up — 69 days after the collapse. All 33 survived, and millions watched the rescue live on television.\n\nSources: BBC News; The Guardian; Reuters; NASA (support to the rescue); Gobierno de Chile; Wikipedia (2010 Copiapó mining accident).\n\nPhotos: CC BY-SA 2.0: desierto_atacama; public domain: NASA; CC BY 2.0: Gobierno de Chile / José Manuel de la Maza, Secretaría de Comunicaciones de Chile. Reconstruction, AI voice. Music: generated.\n\n#shorts #history #survival #chile #truestories"
+  [
+   2,
+   8,
+   9
+  ],
+  [
+   4,
+   10,
+   11
+  ],
+  [
+   3,
+   12,
+   13
+  ],
+  [
+   4,
+   14,
+   14
+  ],
+  [
+   6,
+   15,
+   15
+  ],
+  [
+   7,
+   16,
+   16
+  ]
+ ],
+ "caption": "33 miners were trapped 700 metres underground in Chile. ⛏️\nAfter 69 days, every single one came back up.\n#truestories #history #survival #chile #shorts #storytime",
+ "description": "On 5 August 2010, the San José copper-gold mine near Copiapó in northern Chile collapsed. Thirty-three miners were trapped about 700 m (2,300 ft) underground and 5 km from the mine entrance. They took refuge in a small safety shelter and shared limited food. On 22 August, after 17 days without contact, a drill reached them; the miners sent up a note reading \"Estamos bien en el refugio los 33\" (\"We are well in the refuge, the 33\"). Rescuers sent food, water, medicine and a camera down a narrow borehole, and drilled an escape shaft. On 12 October 2010 the first miner, Florencio Ávalos, was brought to the surface in a capsule called Fénix 2. On 13 October the last miner, shift supervisor Luis Urzúa, came up — 69 days after the collapse. All 33 survived, and millions watched the rescue live on television.\n\nSources: BBC News; The Guardian; Reuters; NASA (support to the rescue); Gobierno de Chile; Wikipedia (2010 Copiapó mining accident).\n\nPhotos: CC BY-SA 2.0: desierto_atacama; public domain: NASA; CC BY 2.0: Gobierno de Chile / José Manuel de la Maza, Secretaría de Comunicaciones de Chile. Reconstruction, AI voice. Music: generated.\n\n#shorts #history #survival #chile #truestories"
 }

@@ -1,49 +1,97 @@
 {
-  "id": "020_roy_sullivan",
-  "title": "He Was Struck by Lightning Seven Times — And Lived",
-  "hook": "STRUCK BY LIGHTNING|SEVEN TIMES",
-  "chip": "TRUE STORY · 1942",
-  "endcard": ["HE SURVIVED ALL SEVEN.", "Real archive photos · AI voice · Sources in description"],
-  "script": [
-    "Roy Sullivan was a park ranger in Shenandoah National Park, Virginia.",
-    "Between 1942 and 1977, lightning struck him seven times.",
-    "The first strike hit him in a fire lookout tower.",
-    "It burned a line down his leg and blew a hole in his shoe.",
-    "In 1969, lightning came through the window of his truck.",
-    "It knocked him out, and set his hair on fire.",
-    "In 1970, a strike jumped from a power box to his shoulder.",
-    "In 1972, lightning hit him inside his ranger station.",
-    "In 1973, he stepped out of his truck, and was struck again.",
-    "In 1976, a strike hurt his ankle and burned his hair.",
-    "In 1977, he was fishing when lightning hit the top of his head.",
-    "A bear came for his fish. He hit the bear with a branch.",
-    "Each time, he lived.",
-    "Guinness World Records lists him as the person struck by lightning more times than anyone else.",
-    "Roy Sullivan died in 1983, at the age of 71."
+ "id": "020_roy_sullivan",
+ "title": "He Was Struck by Lightning Seven Times — And Lived",
+ "hook": "STRUCK BY LIGHTNING|SEVEN TIMES",
+ "hooks": [
+  "STRUCK BY LIGHTNING 7 TIMES|AND LIVED",
+  "STRUCK BY LIGHTNING|SEVEN TIMES",
+  "SAME MAN, 7 LIGHTNING STRIKES|HE LIVED"
+ ],
+ "chip": "TRUE STORY · 1942",
+ "endcard": [
+  "HE SURVIVED ALL SEVEN.",
+  "Real archive photos · AI voice · Sources in description"
+ ],
+ "script": [
+  "Roy Sullivan was a park ranger in Shenandoah National Park, Virginia.",
+  "Between 1942 and 1977, lightning struck him seven times.",
+  "The first strike hit him in a fire lookout tower.",
+  "It burned a line down his leg and blew a hole in his shoe.",
+  "In 1969, lightning came through the window of his truck.",
+  "It knocked him out, and set his hair on fire.",
+  "In 1970, a strike jumped from a power box to his shoulder.",
+  "In 1972, lightning hit him inside his ranger station.",
+  "In 1973, he stepped out of his truck, and was struck again.",
+  "In 1976, a strike hurt his ankle and burned his hair.",
+  "In 1977, he was fishing when lightning hit the top of his head.",
+  "A bear came for his fish. He hit the bear with a branch.",
+  "Each time, he lived.",
+  "Guinness World Records lists him as the person struck by lightning more times than anyone else.",
+  "Roy Sullivan died in 1983, at the age of 71."
+ ],
+ "photos": [
+  "Ranger Roy Sullivan, Lightning Struck (51861133692).jpg",
+  "Lightning striking the Eiffel Tower - NOAA.jpg",
+  "Rural nightime lightning strike.png",
+  "LightningStruckTreeTorontoIslands1991.jpg",
+  "Lightning struck tree 2.jpg",
+  "Skyline Drive in the Fall (21852619608).jpg",
+  "Hawksbill Mountain view 6.jpg",
+  "Whiteoak Canyon Shenandoah NP 2005.jpg",
+  "Shenandoah in Winter.jpg"
+ ],
+ "scenes": [
+  [
+   5,
+   1,
+   1
   ],
-  "photos": [
-    "Ranger Roy Sullivan, Lightning Struck (51861133692).jpg",
-    "Lightning striking the Eiffel Tower - NOAA.jpg",
-    "Rural nightime lightning strike.png",
-    "LightningStruckTreeTorontoIslands1991.jpg",
-    "Lightning struck tree 2.jpg",
-    "Skyline Drive in the Fall (21852619608).jpg",
-    "Hawksbill Mountain view 6.jpg",
-    "Whiteoak Canyon Shenandoah NP 2005.jpg",
-    "Shenandoah in Winter.jpg"
+  [
+   0,
+   2,
+   2
   ],
-  "scenes": [
-    [5, 1, 1],
-    [0, 2, 2],
-    [1, 3, 4],
-    [4, 5, 6],
-    [3, 7, 8],
-    [7, 9, 9],
-    [6, 10, 10],
-    [2, 11, 12],
-    [8, 13, 13],
-    [0, 14, 15]
+  [
+   1,
+   3,
+   4
   ],
-  "caption": "Roy Sullivan was a park ranger who survived seven lightning strikes. ⚡\nGuinness World Records lists him as the most struck person in history.\n#truestories #facts #survival #lightning #shorts #storytime",
-  "description": "Roy Cleveland Sullivan (1912–1983) worked as a park ranger in Shenandoah National Park, Virginia. Between 1942 and 1977 he was struck by lightning seven times and survived every strike. The first came in April 1942 in a fire lookout tower, burning a line down his leg and leaving a hole in his shoe. Further strikes happened in 1969 (through his truck window), 1970 (from a power transformer), 1972 (inside a ranger station), 1973 (after he stepped out of his truck), 1976 (injuring his ankle) and 1977 (while fishing, when a bear also tried to take his fish and he hit it with a branch). Guinness World Records recognises him as the person struck by lightning more recorded times than anyone else. He died in 1983 at the age of 71.\n\nSources: Guinness World Records; National Park Service (Shenandoah National Park); The New York Times; The Washington Post; Wikipedia (Roy Sullivan).\n\nPhotos: public domain (Shenandoah National Park / NPS; Gabriel Loppé; NPS); CC BY-SA 4.0: Kelisi, AgnosticPreachersKid; CC BY-SA 3.0: Bidgee, Gspatter, Djlayton4; CC BY 3.0: Bidgee. Reconstruction, AI voice. Music: generated.\n\n#shorts #facts #survival #lightning #truestories"
+  [
+   4,
+   5,
+   6
+  ],
+  [
+   3,
+   7,
+   8
+  ],
+  [
+   7,
+   9,
+   9
+  ],
+  [
+   6,
+   10,
+   10
+  ],
+  [
+   2,
+   11,
+   12
+  ],
+  [
+   8,
+   13,
+   13
+  ],
+  [
+   0,
+   14,
+   15
+  ]
+ ],
+ "caption": "Roy Sullivan was a park ranger who survived seven lightning strikes. ⚡\nGuinness World Records lists him as the most struck person in history.\n#truestories #facts #survival #lightning #shorts #storytime",
+ "description": "Roy Cleveland Sullivan (1912–1983) worked as a park ranger in Shenandoah National Park, Virginia. Between 1942 and 1977 he was struck by lightning seven times and survived every strike. The first came in April 1942 in a fire lookout tower, burning a line down his leg and leaving a hole in his shoe. Further strikes happened in 1969 (through his truck window), 1970 (from a power transformer), 1972 (inside a ranger station), 1973 (after he stepped out of his truck), 1976 (injuring his ankle) and 1977 (while fishing, when a bear also tried to take his fish and he hit it with a branch). Guinness World Records recognises him as the person struck by lightning more recorded times than anyone else. He died in 1983 at the age of 71.\n\nSources: Guinness World Records; National Park Service (Shenandoah National Park); The New York Times; The Washington Post; Wikipedia (Roy Sullivan).\n\nPhotos: public domain (Shenandoah National Park / NPS; Gabriel Loppé; NPS); CC BY-SA 4.0: Kelisi, AgnosticPreachersKid; CC BY-SA 3.0: Bidgee, Gspatter, Djlayton4; CC BY 3.0: Bidgee. Reconstruction, AI voice. Music: generated.\n\n#shorts #facts #survival #lightning #truestories"
 }

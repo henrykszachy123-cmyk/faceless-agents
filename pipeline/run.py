@@ -16,6 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import buffer_api  # noqa: E402
 import youtube_api  # noqa: E402
+import hooks  # noqa: E402
 
 UA = {"User-Agent": "FacelessAgentBot/1.0 (video build)"}
 PLATFORMS = ["instagram", "tiktok", "youtube"]
@@ -337,6 +338,8 @@ def run_agent(agent_id):
     now = now_utc()
     errors = 0
     queue = load_queue(cfg)
+    playbook = hooks.load_playbook(agent_id)
+    trends = hooks.trend_words()
     # Free slots per channel, used in order. A slot is only taken when a post is
     # really created, so a story that fails to build does not leave a hole.
     free = {}
@@ -389,6 +392,10 @@ def run_agent(agent_id):
             yt_due = next((iso for ch, iso in wanted if ch == "youtube" and direct_yt), None)
             mp4 = None
             if yt_due or (buf_wanted and not entry.get("asset")):
+                chosen, table = hooks.pick_hook(st, playbook, trends)
+                if chosen and chosen != hooks.normalize(st.get("hook", "")):
+                    st = dict(st, hook=chosen)
+                    log(state, "hook pick %s: %s (%.1f)" % (sid, chosen, table[0]["score"]))
                 tmp = tempfile.mkdtemp(prefix="agent_%s_" % agent_id)
                 mp4 = os.path.join(tmp, sid + ".mp4")
                 log(state, "build %s" % sid)

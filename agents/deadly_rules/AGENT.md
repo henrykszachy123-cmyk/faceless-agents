@@ -32,6 +32,7 @@ and the people who broke it or followed it and lived.
 Put a JSON file in `queue/` (I write these). Fields:
 
 - `id`, `title` (YouTube title), `hook` (use `|` for a line break), `chip`, `endcard` [big line, small line]
+- `hooks` (optional): other hook variants for the same story. The runner scores them with `playbook.json` and uses the best one (see `pipeline/hooks.py`).
 - `script`: list of sentences, in spoken order
 - `photos`: list of Wikimedia Commons file titles (without `File:`)
 - `scenes`: list of `[photo index (0-based), first sentence (1-based), last sentence (1-based)]`

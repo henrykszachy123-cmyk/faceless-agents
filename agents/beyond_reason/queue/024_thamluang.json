@@ -1,49 +1,97 @@
 {
-  "id": "024_thamluang",
-  "title": "13 People Were Trapped in a Flooded Cave for 18 Days — All Got Out",
-  "hook": "TRAPPED IN A FLOODED CAVE|18 DAYS IN THE DARK",
-  "chip": "TRUE STORY · 2018",
-  "endcard": ["ALL 13 WERE RESCUED.", "Real archive photos · AI voice · Sources in description"],
-  "script": [
-    "On 23 June 2018, twelve boys and their football coach went into a cave in Thailand.",
-    "The boys were between eleven and sixteen years old.",
-    "While they were inside, heavy rain started to fall.",
-    "Water rushed into the Tham Luang cave, and blocked the way out.",
-    "The group climbed onto a dry rock, far inside the cave.",
-    "They had no food, and only a little water.",
-    "Rescue teams came from many countries.",
-    "For nine days, divers searched the dark tunnels.",
-    "On 2 July, two British divers found the boys and the coach alive.",
-    "The boys asked, 'What day is it?'",
-    "The rescue was very dangerous. One Thai diver, Saman Kunan, died while helping.",
-    "Rescuers decided to bring the boys out through the flooded tunnels.",
-    "Each boy wore a diving mask, and was pulled by two divers.",
-    "On 8 July, the first four boys came out.",
-    "By 10 July, all twelve boys and their coach were safe.",
-    "The whole world had watched and waited for eighteen days."
+ "id": "024_thamluang",
+ "title": "13 People Were Trapped in a Flooded Cave for 18 Days — All Got Out",
+ "hook": "TRAPPED IN A FLOODED CAVE|18 DAYS IN THE DARK",
+ "hooks": [
+  "TRAPPED IN A FLOODED CAVE|18 DAYS IN THE DARK",
+  "13 TRAPPED IN A CAVE|18 DAYS. ALL 13 LIVED.",
+  "TRAPPED IN A FLOODED CAVE|18 DAYS. ALL 13 GOT OUT."
+ ],
+ "chip": "TRUE STORY · 2018",
+ "endcard": [
+  "ALL 13 WERE RESCUED.",
+  "Real archive photos · AI voice · Sources in description"
+ ],
+ "script": [
+  "On 23 June 2018, twelve boys and their football coach went into a cave in Thailand.",
+  "The boys were between eleven and sixteen years old.",
+  "While they were inside, heavy rain started to fall.",
+  "Water rushed into the Tham Luang cave, and blocked the way out.",
+  "The group climbed onto a dry rock, far inside the cave.",
+  "They had no food, and only a little water.",
+  "Rescue teams came from many countries.",
+  "For nine days, divers searched the dark tunnels.",
+  "On 2 July, two British divers found the boys and the coach alive.",
+  "The boys asked, 'What day is it?'",
+  "The rescue was very dangerous. One Thai diver, Saman Kunan, died while helping.",
+  "Rescuers decided to bring the boys out through the flooded tunnels.",
+  "Each boy wore a diving mask, and was pulled by two divers.",
+  "On 8 July, the first four boys came out.",
+  "By 10 July, all twelve boys and their coach were safe.",
+  "The whole world had watched and waited for eighteen days."
+ ],
+ "photos": [
+  "4547274 Thai rescue workers positioning a pipe for the pumping operation in the Tham Luang cave.jpg",
+  "4547292 Cave rescue divers prepare dive equipment at Tham Luang cave.jpg",
+  "Doi Nang Non.JPG",
+  "Rescue equipment in Tham Luang entrance chamber (cropped).jpg",
+  "Thai cave.png",
+  "Tham Luang - monument.jpg",
+  "Water pumping near Tham Luang cave.jpg",
+  "Wild Boars at the 2018 Summer Youth Olympics 01.jpg"
+ ],
+ "scenes": [
+  [
+   2,
+   1,
+   2
   ],
-  "photos": [
-    "4547274 Thai rescue workers positioning a pipe for the pumping operation in the Tham Luang cave.jpg",
-    "4547292 Cave rescue divers prepare dive equipment at Tham Luang cave.jpg",
-    "Doi Nang Non.JPG",
-    "Rescue equipment in Tham Luang entrance chamber (cropped).jpg",
-    "Thai cave.png",
-    "Tham Luang - monument.jpg",
-    "Water pumping near Tham Luang cave.jpg",
-    "Wild Boars at the 2018 Summer Youth Olympics 01.jpg"
+  [
+   6,
+   3,
+   4
   ],
-  "scenes": [
-    [2, 1, 2],
-    [6, 3, 4],
-    [3, 5, 6],
-    [0, 7, 8],
-    [1, 9, 10],
-    [5, 11, 11],
-    [4, 12, 13],
-    [4, 14, 14],
-    [7, 15, 15],
-    [5, 16, 16]
+  [
+   3,
+   5,
+   6
   ],
-  "caption": "Twelve boys and their coach were trapped in a flooded cave in Thailand. 🌧️\n18 days later, all 13 were out alive.\n#truestories #history #survival #thailand #shorts #storytime",
-  "description": "On 23 June 2018, twelve boys aged 11 to 16 from the Wild Boars football team and their 25-year-old assistant coach, Ekkaphon Kanthawong, entered the Tham Luang cave in Chiang Rai, Thailand. Heavy rain flooded the tunnels and trapped them inside. They had no food and little water. Divers and rescue teams from around the world joined the search. On 2 July, after nine days, British divers John Volanthen and Rick Stanton found the group alive on a ledge about 2 km from the cave entrance. A former Thai Navy SEAL, Saman Kunan, died on 6 July while placing air tanks for the rescue. Between 8 and 10 July, divers brought all 12 boys and their coach out through the flooded tunnels — four boys on 8 July, four on 9 July, and the last four plus the coach on 10 July. All 13 survived.\n\nSources: BBC News; The Guardian; Reuters; Thai Navy SEALs; Chiang Rai provincial government; Wikipedia (Tham Luang cave rescue).\n\nPhotos: public domain: U.S. Air Force / Capt. Jessica Tait; CC BY 3.0: NBT; CC BY-SA 3.0: mtspeth; CC BY-SA 4.0: Kicior99, Taweetham, BugWarp. Reconstruction, AI voice. Music: generated.\n\n#shorts #history #survival #thailand #truestories"
+  [
+   0,
+   7,
+   8
+  ],
+  [
+   1,
+   9,
+   10
+  ],
+  [
+   5,
+   11,
+   11
+  ],
+  [
+   4,
+   12,
+   13
+  ],
+  [
+   4,
+   14,
+   14
+  ],
+  [
+   7,
+   15,
+   15
+  ],
+  [
+   5,
+   16,
+   16
+  ]
+ ],
+ "caption": "Twelve boys and their coach were trapped in a flooded cave in Thailand. 🌧️\n18 days later, all 13 were out alive.\n#truestories #history #survival #thailand #shorts #storytime",
+ "description": "On 23 June 2018, twelve boys aged 11 to 16 from the Wild Boars football team and their 25-year-old assistant coach, Ekkaphon Kanthawong, entered the Tham Luang cave in Chiang Rai, Thailand. Heavy rain flooded the tunnels and trapped them inside. They had no food and little water. Divers and rescue teams from around the world joined the search. On 2 July, after nine days, British divers John Volanthen and Rick Stanton found the group alive on a ledge about 2 km from the cave entrance. A former Thai Navy SEAL, Saman Kunan, died on 6 July while placing air tanks for the rescue. Between 8 and 10 July, divers brought all 12 boys and their coach out through the flooded tunnels — four boys on 8 July, four on 9 July, and the last four plus the coach on 10 July. All 13 survived.\n\nSources: BBC News; The Guardian; Reuters; Thai Navy SEALs; Chiang Rai provincial government; Wikipedia (Tham Luang cave rescue).\n\nPhotos: public domain: U.S. Air Force / Capt. Jessica Tait; CC BY 3.0: NBT; CC BY-SA 3.0: mtspeth; CC BY-SA 4.0: Kicior99, Taweetham, BugWarp. Reconstruction, AI voice. Music: generated.\n\n#shorts #history #survival #thailand #truestories"
 }

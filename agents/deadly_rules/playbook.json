@@ -1,0 +1,75 @@
+{
+  "agent": "deadly_rules",
+  "version": 1,
+  "goal": "Win the first 3 seconds with a rule and a rule-breaker. The viewer must feel: this rule exists because people die.",
+  "rules": [
+    "A fact, not a question.",
+    "Name the danger or the rule in line 1. Show the person beat it in line 2.",
+    "One concrete number in every hook (height, speed, count, time).",
+    "Only 2 lines. Each line 2-5 words. Maximum 30 characters per line.",
+    "Use simple, spoken words. Mean word length 5.5 letters or less.",
+    "Use a human anchor: HE, SHE, THEY, or a name.",
+    "No clickbait: no SHOCKING, INSANE, YOU WON'T BELIEVE, GONE WRONG.",
+    "Every word must be true and supported by the story script."
+  ],
+  "formulas": [
+    {
+      "name": "deadly_math",
+      "pattern": "<deadly thing + number> | <person + impossible result>",
+      "example": "NO ENGINES|155 LIVES",
+      "best_for": "accident, crash, disaster"
+    },
+    {
+      "name": "rule_break",
+      "pattern": "<the rule or danger, short> | <person broke it / survived it>",
+      "example": "LEFT FOR DEAD|ON EVEREST",
+      "best_for": "rule broken and lived"
+    },
+    {
+      "name": "fate_flip",
+      "pattern": "<action with a number> AND <impossible outcome>",
+      "example": "A PARTICLE BEAM WENT THROUGH HIS HEAD",
+      "best_for": "one person, one shocking fact"
+    },
+    {
+      "name": "two_line_trap",
+      "pattern": "<situation, 2-4 words> | <outcome or twist>",
+      "example": "OVER NIAGARA FALLS|IN A BARREL",
+      "best_for": "famous dangerous place"
+    },
+    {
+      "name": "people_vs_odds",
+      "pattern": "<number of people> <danger> | <all lived / count saved>",
+      "example": "INTO THE FLOODED REACTOR|THEY VOLUNTEERED",
+      "best_for": "crew, group survival"
+    },
+    {
+      "name": "withheld_reason",
+      "pattern": "<odd action> | <reason>",
+      "example": "THE SEA FOAMED|SHE RAN",
+      "best_for": "quick thinking, warning sign"
+    }
+  ],
+  "weights": {
+    "number": 10,
+    "survival": 8,
+    "danger": 8,
+    "unit": 6,
+    "contrast": 6,
+    "curiosity": 6,
+    "person": 5,
+    "verb": 5,
+    "line_shape": 4,
+    "length": 8,
+    "no_question": 5,
+    "readable": 4,
+    "trend": 4,
+    "clickbait": -20,
+    "filler": -5,
+    "question": -12,
+    "too_long": -10,
+    "too_short": -6,
+    "line_overflow": -4,
+    "hard_word": -5
+  }
+}
