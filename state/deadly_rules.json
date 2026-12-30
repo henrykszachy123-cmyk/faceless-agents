@@ -17,6 +17,11 @@
    "2027-01-01T11:30:00.000Z",
    "2027-01-01T17:00:00.000Z",
    "2027-01-02T11:30:00.000Z"
+  ],
+  "youtube": [
+   "2026-12-31T11:30:00.000Z",
+   "2027-01-01T11:30:00.000Z",
+   "2027-01-02T11:30:00.000Z"
   ]
  },
  "stories": {
@@ -29,6 +34,11 @@
     "tiktok": {
      "id": "6b3438e2816c717eb7592e13",
      "dueAt": "2026-12-30T11:30:00.000Z"
+    },
+    "youtube": {
+     "id": "0_bYsR-m_lY",
+     "dueAt": "2026-12-31T11:30:00.000Z",
+     "via": "youtube"
     }
    },
    "asset": "6b3438e0c0386f9d132dcf38",
@@ -43,6 +53,11 @@
     "tiktok": {
      "id": "6b34396e131484acae35eb05",
      "dueAt": "2026-12-30T17:00:00.000Z"
+    },
+    "youtube": {
+     "id": "LY8rR0vwbzc",
+     "dueAt": "2027-01-01T11:30:00.000Z",
+     "via": "youtube"
     }
    },
    "asset": "6b34396ca2a17f8d0a809cd9",
@@ -57,6 +72,11 @@
     "tiktok": {
      "id": "6b3439e4929979eff77be987",
      "dueAt": "2026-12-31T11:30:00.000Z"
+    },
+    "youtube": {
+     "id": "eJ_sUglaHtg",
+     "dueAt": "2027-01-02T11:30:00.000Z",
+     "via": "youtube"
     }
    },
    "asset": "6b3439e3a2a17f8d0a809da6",
@@ -162,8 +182,18 @@
   "2026-12-30 11:21Z run done, errors=0",
   "2026-12-30 11:51Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_DEADLY_RULES to turn it on",
   "2026-12-30 11:51Z nothing to schedule (queue empty or all slots full)",
-  "2026-12-30 11:51Z run done, errors=0"
+  "2026-12-30 11:51Z run done, errors=0",
+  "2026-12-30 18:16Z build 001_nicholas_alkemade",
+  "2026-12-30 18:18Z video ok 001_nicholas_alkemade 52.5s 5588 KB",
+  "2026-12-30 18:18Z scheduled 001_nicholas_alkemade youtube at 2026-12-31T11:30:00.000Z -> 0_bYsR-m_lY",
+  "2026-12-30 18:18Z build 002_annie_taylor",
+  "2026-12-30 18:21Z video ok 002_annie_taylor 52.1s 12906 KB",
+  "2026-12-30 18:21Z scheduled 002_annie_taylor youtube at 2027-01-01T11:30:00.000Z -> LY8rR0vwbzc",
+  "2026-12-30 18:21Z build 003_anatoli_bugorski",
+  "2026-12-30 18:22Z video ok 003_anatoli_bugorski 51.2s 6259 KB",
+  "2026-12-30 18:22Z scheduled 003_anatoli_bugorski youtube at 2027-01-02T11:30:00.000Z -> eJ_sUglaHtg",
+  "2026-12-30 18:22Z run done, errors=0"
  ],
- "last_run": "2026-12-30 11:51Z",
+ "last_run": "2026-12-30 18:16Z",
  "last_errors": 0
 }

@@ -13,7 +13,8 @@
    "2027-01-02T17:00:00.000Z",
    "2027-01-03T11:30:00.000Z",
    "2027-01-03T17:00:00.000Z",
-   "2027-01-04T11:30:00.000Z"
+   "2027-01-04T11:30:00.000Z",
+   "2027-01-04T17:00:00.000Z"
   ],
   "tiktok": [
    "2026-12-29T11:30:00.000Z",
@@ -28,9 +29,14 @@
    "2027-01-02T17:00:00.000Z",
    "2027-01-03T11:30:00.000Z",
    "2027-01-03T17:00:00.000Z",
-   "2027-01-04T11:30:00.000Z"
+   "2027-01-04T11:30:00.000Z",
+   "2027-01-04T17:00:00.000Z"
   ],
-  "youtube": []
+  "youtube": [
+   "2026-12-31T11:30:00.000Z",
+   "2027-01-01T11:30:00.000Z",
+   "2027-01-02T11:30:00.000Z"
+  ]
  },
  "stories": {
   "005_andes_571": {
@@ -42,6 +48,11 @@
     "tiktok": {
      "id": "6b33cfcd816c717eb7294a29",
      "dueAt": "2026-12-30T11:30:00.000Z"
+    },
+    "youtube": {
+     "id": "-WXfI1XKCUA",
+     "dueAt": "2026-12-31T11:30:00.000Z",
+     "via": "youtube"
     }
    },
    "asset": "6b33cfcb18d990040cb1e0e6",
@@ -56,6 +67,11 @@
     "tiktok": {
      "id": "6b33d06f2a68e87cc661d44f",
      "dueAt": "2026-12-30T17:00:00.000Z"
+    },
+    "youtube": {
+     "id": "lGhSoI5G--A",
+     "dueAt": "2027-01-01T11:30:00.000Z",
+     "via": "youtube"
     }
    },
    "asset": "6b33d06daefc9099d1cf40ef",
@@ -70,6 +86,11 @@
     "tiktok": {
      "id": "6b33d1042a68e87cc6621910",
      "dueAt": "2026-12-31T11:30:00.000Z"
+    },
+    "youtube": {
+     "id": "lTTOEtu2pjs",
+     "dueAt": "2027-01-02T11:30:00.000Z",
+     "via": "youtube"
     }
    },
    "asset": "6b33d10387c7f094fe863839",
@@ -174,7 +195,16 @@
    "built_at": "2026-12-29 17:30Z"
   },
   "015_violet_jessop": {
-   "posts": {},
+   "posts": {
+    "instagram": {
+     "id": "6b354bd3897ea29066a5572e",
+     "dueAt": "2027-01-04T17:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b354bd4bb0f54f22d70a8b6",
+     "dueAt": "2027-01-04T17:00:00.000Z"
+    }
+   },
    "asset": "6b34e9e887c7f094fe882f55",
    "built_at": "2026-12-30 11:24Z"
   },
@@ -234,18 +264,6 @@
   }
  },
  "log": [
-  "2026-12-29 23:22Z nothing to schedule (queue empty or all slots full)",
-  "2026-12-29 23:22Z run done, errors=0",
-  "2026-12-29 23:30Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_BEYOND_REASON to turn it on",
-  "2026-12-29 23:30Z nothing to schedule (queue empty or all slots full)",
-  "2026-12-29 23:30Z run done, errors=0",
-  "2026-12-30 05:14Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_BEYOND_REASON to turn it on",
-  "2026-12-30 05:14Z nothing to schedule (queue empty or all slots full)",
-  "2026-12-30 05:14Z run done, errors=0",
-  "2026-12-30 11:21Z ERROR 005_andes_571 youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
-  "2026-12-30 11:21Z ERROR 006_ada_blackjack youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
-  "2026-12-30 11:21Z ERROR 007_zamperini youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
-  "2026-12-30 11:21Z ERROR 008_uss_indianapolis youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
   "2026-12-30 11:21Z ERROR 009_vesna_vulovic youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
   "2026-12-30 11:21Z ERROR 010_poon_lim youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
   "2026-12-30 11:21Z ERROR 011_apollo_13 youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
@@ -293,8 +311,20 @@
   "2026-12-30 11:49Z run done, errors=26",
   "2026-12-30 11:51Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_BEYOND_REASON to turn it on",
   "2026-12-30 11:51Z nothing to schedule (queue empty or all slots full)",
-  "2026-12-30 11:51Z run done, errors=0"
+  "2026-12-30 11:51Z run done, errors=0",
+  "2026-12-30 18:16Z build 005_andes_571",
+  "2026-12-30 18:18Z video ok 005_andes_571 55.8s 8471 KB",
+  "2026-12-30 18:18Z scheduled 005_andes_571 youtube at 2026-12-31T11:30:00.000Z -> -WXfI1XKCUA",
+  "2026-12-30 18:18Z build 006_ada_blackjack",
+  "2026-12-30 18:20Z video ok 006_ada_blackjack 57.1s 25681 KB",
+  "2026-12-30 18:20Z scheduled 006_ada_blackjack youtube at 2027-01-01T11:30:00.000Z -> lGhSoI5G--A",
+  "2026-12-30 18:20Z build 007_zamperini",
+  "2026-12-30 18:22Z video ok 007_zamperini 52.5s 16542 KB",
+  "2026-12-30 18:22Z scheduled 007_zamperini youtube at 2027-01-02T11:30:00.000Z -> lTTOEtu2pjs",
+  "2026-12-30 18:22Z scheduled 015_violet_jessop instagram at 2027-01-04T17:00:00.000Z -> 6b354bd3897ea29066a5572e",
+  "2026-12-30 18:22Z scheduled 015_violet_jessop tiktok at 2027-01-04T17:00:00.000Z -> 6b354bd4bb0f54f22d70a8b6",
+  "2026-12-30 18:22Z run done, errors=0"
  ],
- "last_run": "2026-12-30 11:51Z",
+ "last_run": "2026-12-30 18:16Z",
  "last_errors": 0
 }
