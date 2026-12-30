@@ -159,8 +159,11 @@
   "2026-12-30 05:14Z run done, errors=0",
   "2026-12-30 11:21Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_DEADLY_RULES to turn it on",
   "2026-12-30 11:21Z nothing to schedule (queue empty or all slots full)",
-  "2026-12-30 11:21Z run done, errors=0"
+  "2026-12-30 11:21Z run done, errors=0",
+  "2026-12-30 11:51Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_DEADLY_RULES to turn it on",
+  "2026-12-30 11:51Z nothing to schedule (queue empty or all slots full)",
+  "2026-12-30 11:51Z run done, errors=0"
  ],
- "last_run": "2026-12-30 11:21Z",
+ "last_run": "2026-12-30 11:51Z",
  "last_errors": 0
 }
