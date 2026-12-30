@@ -331,6 +331,18 @@ def upcoming_slots(cfg, channel, used, now):
     return res
 
 
+def with_cta(text, ch):
+    """Add a follow / subscribe reminder if the text does not have one."""
+    low = text.lower()
+    if ch == "youtube":
+        if "subscribe" not in low:
+            text = text.rstrip() + "\n\nSubscribe for one true story every day."
+    else:
+        if "follow for" not in low:
+            text = text.rstrip() + "\n\nFollow for one true story every day."
+    return text
+
+
 def run_agent(agent_id):
     cfg = load_agent(agent_id)
     state = load_state(agent_id)
@@ -426,7 +438,7 @@ def run_agent(agent_id):
                     log(state, "scheduled %s youtube at %s -> %s" % (sid, iso, vid))
                     save_state(agent_id, state)
                     continue
-                text = st["caption"] if ch in ("instagram", "tiktok") else st["description"]
+                text = with_cta(st["caption"] if ch in ("instagram", "tiktok") else st["description"], ch)
                 if not text:
                     raise RuntimeError("story %s has no text for %s" % (sid, ch))
                 inp = buffer_api.post_input(cfg["buffer"][ch], asset, iso, text, ch, st, cfg.get("youtube", {}))

@@ -107,6 +107,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     # captions
     for a, b, txt in cues:
         L.append(f"Dialogue: 4,{ass_time(a)},{ass_time(b)},Sub,,0,0,0,,{{\\fad(60,40)}}{esc(txt)}\n")
+    # follow / subscribe reminder (middle of the video)
+    cta_a = min(max(D * 0.45, 6.0), max(vend - 2.8, 0.5))
+    cta_b = min(cta_a + 2.6, D)
+    if cta_b - cta_a > 1.0:
+        L.append(f"Dialogue: 7,{ass_time(cta_a)},{ass_time(cta_b)},Pill,,0,0,0,,{{\\pos(540,440)\\fad(150,150)}}FOLLOW & SUBSCRIBE\n")
     # end card (tail)
     if end:
         s = ass_time(vend + 0.10)
@@ -114,7 +119,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         L.append(f"Dialogue: 8,{s},{t_all1},E1,,0,0,0,,{{\\pos(540,700)\\fad(220,0)}}{esc(end[0])}\n")
         L.append(f"Dialogue: 8,{s},{t_all1},E2,,0,0,0,,{{\\pos(540,880)\\fad(220,0)}}BEYOND REASON\n")
         L.append(f"Dialogue: 8,{s},{t_all1},E3,,0,0,0,,{{\\pos(540,975)\\fad(220,0)}}ONE TRUE STORY EVERY DAY\n")
-        L.append(f"Dialogue: 8,{s},{t_all1},Pill,,0,0,0,,{{\\pos(540,1165)\\fad(220,0)}}FOLLOW FOR MORE\n")
+        L.append(f"Dialogue: 8,{s},{t_all1},Pill,,0,0,0,,{{\\pos(540,1165)\\fad(220,0)}}FOLLOW & SUBSCRIBE\n")
         L.append(f"Dialogue: 8,{s},{t_all1},E4,,0,0,0,,{{\\pos(540,1340)\\fad(220,0)}}{esc(end[1])}\n")
     with open(path, "w", encoding="utf-8") as f:
         f.write("".join(L))
