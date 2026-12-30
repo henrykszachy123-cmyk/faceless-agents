@@ -1,269 +1,300 @@
 {
-  "slots": {
-    "instagram": [
-      "2026-12-29T11:30:00.000Z",
-      "2026-12-29T17:00:00.000Z",
-      "2027-01-01T11:30:00.000Z",
-      "2026-12-30T11:30:00.000Z",
-      "2026-12-30T17:00:00.000Z",
-      "2026-12-31T11:30:00.000Z",
-      "2026-12-31T17:00:00.000Z",
-      "2027-01-01T17:00:00.000Z",
-      "2027-01-02T11:30:00.000Z",
-      "2027-01-02T17:00:00.000Z",
-      "2027-01-03T11:30:00.000Z",
-      "2027-01-03T17:00:00.000Z"
-    ],
-    "tiktok": [
-      "2026-12-29T11:30:00.000Z",
-      "2026-12-29T17:00:00.000Z",
-      "2027-01-01T11:30:00.000Z",
-      "2026-12-30T11:30:00.000Z",
-      "2026-12-30T17:00:00.000Z",
-      "2026-12-31T11:30:00.000Z",
-      "2026-12-31T17:00:00.000Z",
-      "2027-01-01T17:00:00.000Z",
-      "2027-01-02T11:30:00.000Z",
-      "2027-01-02T17:00:00.000Z",
-      "2027-01-03T11:30:00.000Z",
-      "2027-01-03T17:00:00.000Z"
-    ],
-    "youtube": []
-  },
-  "stories": {
-    "005_andes_571": {
-      "posts": {
-        "instagram": {
-          "id": "6b33cfccf825697b224ac347",
-          "dueAt": "2026-12-30T11:30:00.000Z"
-        },
-        "tiktok": {
-          "id": "6b33cfcd816c717eb7294a29",
-          "dueAt": "2026-12-30T11:30:00.000Z"
-        }
-      },
-      "asset": "6b33cfcb18d990040cb1e0e6",
-      "built_at": "2026-12-29 15:20Z"
-    },
-    "006_ada_blackjack": {
-      "posts": {
-        "instagram": {
-          "id": "6b33d06eee76f8b08e008c34",
-          "dueAt": "2026-12-30T17:00:00.000Z"
-        },
-        "tiktok": {
-          "id": "6b33d06f2a68e87cc661d44f",
-          "dueAt": "2026-12-30T17:00:00.000Z"
-        }
-      },
-      "asset": "6b33d06daefc9099d1cf40ef",
-      "built_at": "2026-12-29 15:23Z"
-    },
-    "007_zamperini": {
-      "posts": {
-        "instagram": {
-          "id": "6b33d1048c7ad6599fcf26b2",
-          "dueAt": "2026-12-31T11:30:00.000Z"
-        },
-        "tiktok": {
-          "id": "6b33d1042a68e87cc6621910",
-          "dueAt": "2026-12-31T11:30:00.000Z"
-        }
-      },
-      "asset": "6b33d10387c7f094fe863839",
-      "built_at": "2026-12-29 15:25Z"
-    },
-    "008_uss_indianapolis": {
-      "posts": {
-        "instagram": {
-          "id": "6b33d1b9ee76f8b08e0114c3",
-          "dueAt": "2026-12-31T17:00:00.000Z"
-        },
-        "tiktok": {
-          "id": "6b33d1b92a68e87cc6624e23",
-          "dueAt": "2026-12-31T17:00:00.000Z"
-        }
-      },
-      "asset": "6b33d1b787c7f094fe8639c0",
-      "built_at": "2026-12-29 15:28Z"
-    },
-    "009_vesna_vulovic": {
-      "posts": {
-        "instagram": {
-          "id": "6b33c02c816c717eb721edb8",
-          "dueAt": "2027-01-01T11:30:00.000Z"
-        },
-        "tiktok": {
-          "id": "6b33c02cee76f8b08ef94019",
-          "dueAt": "2027-01-01T11:30:00.000Z"
-        }
-      },
-      "asset": "6b33c02a18d990040cb1bc0e",
-      "built_at": "2026-12-29 14:14Z"
-    },
-    "010_poon_lim": {
-      "posts": {
-        "instagram": {
-          "id": "6b33d23fee76f8b08e0166be",
-          "dueAt": "2027-01-01T17:00:00.000Z"
-        },
-        "tiktok": {
-          "id": "6b33d240131484acae06f9d6",
-          "dueAt": "2027-01-01T17:00:00.000Z"
-        }
-      },
-      "asset": "6b33d23db7bc0dfc3102bbf0",
-      "built_at": "2026-12-29 15:31Z"
-    },
-    "011_apollo_13": {
-      "posts": {
-        "instagram": {
-          "id": "6b33ec3d816c717eb7367780",
-          "dueAt": "2027-01-02T11:30:00.000Z"
-        },
-        "tiktok": {
-          "id": "6b33ec3eee76f8b08e0d8630",
-          "dueAt": "2027-01-02T11:30:00.000Z"
-        }
-      },
-      "asset": "6b33ec3bc0386f9d132d2b53",
-      "built_at": "2026-12-29 17:22Z"
-    },
-    "012_endurance": {
-      "posts": {
-        "instagram": {
-          "id": "6b33ece983506ddaddd61d2f",
-          "dueAt": "2027-01-02T17:00:00.000Z"
-        },
-        "tiktok": {
-          "id": "6b33ecea83506ddaddd61d30",
-          "dueAt": "2027-01-02T17:00:00.000Z"
-        }
-      },
-      "asset": "6b33ece72a84d7a2711d28a2",
-      "built_at": "2026-12-29 17:24Z"
-    },
-    "013_pt109": {
-      "posts": {
-        "instagram": {
-          "id": "6b33ed82f825697b22584afe",
-          "dueAt": "2027-01-03T11:30:00.000Z"
-        },
-        "tiktok": {
-          "id": "6b33ed832a68e87cc66ed73a",
-          "dueAt": "2027-01-03T11:30:00.000Z"
-        }
-      },
-      "asset": "6b33ed8118d990040cb2268f",
-      "built_at": "2026-12-29 17:27Z"
-    },
-    "014_onoda": {
-      "posts": {
-        "instagram": {
-          "id": "6b33ee1e816c717eb73733ff",
-          "dueAt": "2027-01-03T17:00:00.000Z"
-        },
-        "tiktok": {
-          "id": "6b33ee222a68e87cc66f203c",
-          "dueAt": "2027-01-03T17:00:00.000Z"
-        }
-      },
-      "asset": "6b33ee1aaefc9099d1cf85d0",
-      "built_at": "2026-12-29 17:30Z"
-    },
-    "015_violet_jessop": {
-      "posts": {}
-    },
-    "016_yamaguchi": {
-      "posts": {}
-    },
-    "017_pilecki": {
-      "posts": {}
-    },
-    "018_mawson": {
-      "posts": {}
-    },
-    "019_bligh": {
-      "posts": {}
-    },
-    "020_roy_sullivan": {
-      "posts": {}
-    },
-    "021_aron_ralston": {
-      "posts": {}
-    },
-    "022_chilean_miners": {
-      "posts": {}
-    },
-    "023_kontiki": {
-      "posts": {}
-    },
-    "024_thamluang": {
-      "posts": {}
-    }
-  },
-  "log": [
-    "2026-12-29 14:38Z ERROR 005_andes_571: RuntimeError: voice failed for sentence: Then they saw a man on a horse. Nando shouted for help. | ting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md ",
-    "2026-12-29 14:38Z build 006_ada_blackjack",
-    "2026-12-29 14:46Z ERROR 006_ada_blackjack: RuntimeError: voice failed for sentence: After a year, the food ran out. | ting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md ",
-    "2026-12-29 14:46Z build 007_zamperini",
-    "2026-12-29 14:53Z ERROR 007_zamperini: RuntimeError: voice failed for sentence: They caught fish, and they drank rain. | ting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md ",
-    "2026-12-29 14:53Z build 008_uss_indianapolis",
-    "2026-12-29 15:00Z ERROR 008_uss_indianapolis: RuntimeError: voice failed for sentence: The other eight hundred and ninety floated in the open sea. | ting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md ",
-    "2026-12-29 15:00Z ERROR 009_vesna_vulovic youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
-    "2026-12-29 15:00Z build 010_poon_lim",
-    "2026-12-29 15:08Z ERROR 010_poon_lim: RuntimeError: voice failed for sentence: He caught fish with a hook made from a nail. | ting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md ",
-    "2026-12-29 15:08Z run done, errors=6",
-    "2026-12-29 15:17Z build 005_andes_571",
-    "2026-12-29 15:20Z video ok 005_andes_571 55.6s 8075 KB",
-    "2026-12-29 15:20Z scheduled 005_andes_571 instagram at 2026-12-30T11:30:00.000Z -> 6b33cfccf825697b224ac347",
-    "2026-12-29 15:20Z scheduled 005_andes_571 tiktok at 2026-12-30T11:30:00.000Z -> 6b33cfcd816c717eb7294a29",
-    "2026-12-29 15:20Z build 006_ada_blackjack",
-    "2026-12-29 15:23Z video ok 006_ada_blackjack 56.6s 24744 KB",
-    "2026-12-29 15:23Z scheduled 006_ada_blackjack instagram at 2026-12-30T17:00:00.000Z -> 6b33d06eee76f8b08e008c34",
-    "2026-12-29 15:23Z scheduled 006_ada_blackjack tiktok at 2026-12-30T17:00:00.000Z -> 6b33d06f2a68e87cc661d44f",
-    "2026-12-29 15:23Z build 007_zamperini",
-    "2026-12-29 15:25Z video ok 007_zamperini 52.3s 17292 KB",
-    "2026-12-29 15:25Z scheduled 007_zamperini instagram at 2026-12-31T11:30:00.000Z -> 6b33d1048c7ad6599fcf26b2",
-    "2026-12-29 15:25Z scheduled 007_zamperini tiktok at 2026-12-31T11:30:00.000Z -> 6b33d1042a68e87cc6621910",
-    "2026-12-29 15:25Z build 008_uss_indianapolis",
-    "2026-12-29 15:28Z video ok 008_uss_indianapolis 58.4s 7174 KB",
-    "2026-12-29 15:28Z scheduled 008_uss_indianapolis instagram at 2026-12-31T17:00:00.000Z -> 6b33d1b9ee76f8b08e0114c3",
-    "2026-12-29 15:28Z scheduled 008_uss_indianapolis tiktok at 2026-12-31T17:00:00.000Z -> 6b33d1b92a68e87cc6624e23",
-    "2026-12-29 15:28Z build 010_poon_lim",
-    "2026-12-29 15:31Z video ok 010_poon_lim 49.7s 5332 KB",
-    "2026-12-29 15:31Z scheduled 010_poon_lim instagram at 2027-01-01T17:00:00.000Z -> 6b33d23fee76f8b08e0166be",
-    "2026-12-29 15:31Z scheduled 010_poon_lim tiktok at 2027-01-01T17:00:00.000Z -> 6b33d240131484acae06f9d6",
-    "2026-12-29 15:31Z run done, errors=0",
-    "2026-12-29 17:19Z build 011_apollo_13",
-    "2026-12-29 17:22Z video ok 011_apollo_13 55.9s 10663 KB",
-    "2026-12-29 17:22Z scheduled 011_apollo_13 instagram at 2027-01-02T11:30:00.000Z -> 6b33ec3d816c717eb7367780",
-    "2026-12-29 17:22Z scheduled 011_apollo_13 tiktok at 2027-01-02T11:30:00.000Z -> 6b33ec3eee76f8b08e0d8630",
-    "2026-12-29 17:22Z build 012_endurance",
-    "2026-12-29 17:24Z video ok 012_endurance 55.0s 23528 KB",
-    "2026-12-29 17:24Z scheduled 012_endurance instagram at 2027-01-02T17:00:00.000Z -> 6b33ece983506ddaddd61d2f",
-    "2026-12-29 17:24Z scheduled 012_endurance tiktok at 2027-01-02T17:00:00.000Z -> 6b33ecea83506ddaddd61d30",
-    "2026-12-29 17:24Z build 013_pt109",
-    "2026-12-29 17:27Z video ok 013_pt109 53.7s 7984 KB",
-    "2026-12-29 17:27Z scheduled 013_pt109 instagram at 2027-01-03T11:30:00.000Z -> 6b33ed82f825697b22584afe",
-    "2026-12-29 17:27Z scheduled 013_pt109 tiktok at 2027-01-03T11:30:00.000Z -> 6b33ed832a68e87cc66ed73a",
-    "2026-12-29 17:27Z build 014_onoda",
-    "2026-12-29 17:30Z video ok 014_onoda 58.7s 12832 KB",
-    "2026-12-29 17:30Z scheduled 014_onoda instagram at 2027-01-03T17:00:00.000Z -> 6b33ee1e816c717eb73733ff",
-    "2026-12-29 17:30Z scheduled 014_onoda tiktok at 2027-01-03T17:00:00.000Z -> 6b33ee222a68e87cc66f203c",
-    "2026-12-29 17:30Z run done, errors=0",
-    "2026-12-29 22:47Z nothing to schedule (queue empty or all slots full)",
-    "2026-12-29 22:47Z run done, errors=0",
-    "2026-12-29 23:22Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_BEYOND_REASON to turn it on",
-    "2026-12-29 23:22Z nothing to schedule (queue empty or all slots full)",
-    "2026-12-29 23:22Z run done, errors=0",
-    "2026-12-29 23:30Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_BEYOND_REASON to turn it on",
-    "2026-12-29 23:30Z nothing to schedule (queue empty or all slots full)",
-    "2026-12-29 23:30Z run done, errors=0",
-    "2026-12-30 05:14Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_BEYOND_REASON to turn it on",
-    "2026-12-30 05:14Z nothing to schedule (queue empty or all slots full)",
-    "2026-12-30 05:14Z run done, errors=0"
+ "slots": {
+  "instagram": [
+   "2026-12-29T11:30:00.000Z",
+   "2026-12-29T17:00:00.000Z",
+   "2027-01-01T11:30:00.000Z",
+   "2026-12-30T11:30:00.000Z",
+   "2026-12-30T17:00:00.000Z",
+   "2026-12-31T11:30:00.000Z",
+   "2026-12-31T17:00:00.000Z",
+   "2027-01-01T17:00:00.000Z",
+   "2027-01-02T11:30:00.000Z",
+   "2027-01-02T17:00:00.000Z",
+   "2027-01-03T11:30:00.000Z",
+   "2027-01-03T17:00:00.000Z",
+   "2027-01-04T11:30:00.000Z"
   ],
-  "last_run": "2026-12-30 05:14Z",
-  "last_errors": 0
+  "tiktok": [
+   "2026-12-29T11:30:00.000Z",
+   "2026-12-29T17:00:00.000Z",
+   "2027-01-01T11:30:00.000Z",
+   "2026-12-30T11:30:00.000Z",
+   "2026-12-30T17:00:00.000Z",
+   "2026-12-31T11:30:00.000Z",
+   "2026-12-31T17:00:00.000Z",
+   "2027-01-01T17:00:00.000Z",
+   "2027-01-02T11:30:00.000Z",
+   "2027-01-02T17:00:00.000Z",
+   "2027-01-03T11:30:00.000Z",
+   "2027-01-03T17:00:00.000Z",
+   "2027-01-04T11:30:00.000Z"
+  ],
+  "youtube": []
+ },
+ "stories": {
+  "005_andes_571": {
+   "posts": {
+    "instagram": {
+     "id": "6b33cfccf825697b224ac347",
+     "dueAt": "2026-12-30T11:30:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33cfcd816c717eb7294a29",
+     "dueAt": "2026-12-30T11:30:00.000Z"
+    }
+   },
+   "asset": "6b33cfcb18d990040cb1e0e6",
+   "built_at": "2026-12-29 15:20Z"
+  },
+  "006_ada_blackjack": {
+   "posts": {
+    "instagram": {
+     "id": "6b33d06eee76f8b08e008c34",
+     "dueAt": "2026-12-30T17:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33d06f2a68e87cc661d44f",
+     "dueAt": "2026-12-30T17:00:00.000Z"
+    }
+   },
+   "asset": "6b33d06daefc9099d1cf40ef",
+   "built_at": "2026-12-29 15:23Z"
+  },
+  "007_zamperini": {
+   "posts": {
+    "instagram": {
+     "id": "6b33d1048c7ad6599fcf26b2",
+     "dueAt": "2026-12-31T11:30:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33d1042a68e87cc6621910",
+     "dueAt": "2026-12-31T11:30:00.000Z"
+    }
+   },
+   "asset": "6b33d10387c7f094fe863839",
+   "built_at": "2026-12-29 15:25Z"
+  },
+  "008_uss_indianapolis": {
+   "posts": {
+    "instagram": {
+     "id": "6b33d1b9ee76f8b08e0114c3",
+     "dueAt": "2026-12-31T17:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33d1b92a68e87cc6624e23",
+     "dueAt": "2026-12-31T17:00:00.000Z"
+    }
+   },
+   "asset": "6b33d1b787c7f094fe8639c0",
+   "built_at": "2026-12-29 15:28Z"
+  },
+  "009_vesna_vulovic": {
+   "posts": {
+    "instagram": {
+     "id": "6b33c02c816c717eb721edb8",
+     "dueAt": "2027-01-01T11:30:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33c02cee76f8b08ef94019",
+     "dueAt": "2027-01-01T11:30:00.000Z"
+    }
+   },
+   "asset": "6b33c02a18d990040cb1bc0e",
+   "built_at": "2026-12-29 14:14Z"
+  },
+  "010_poon_lim": {
+   "posts": {
+    "instagram": {
+     "id": "6b33d23fee76f8b08e0166be",
+     "dueAt": "2027-01-01T17:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33d240131484acae06f9d6",
+     "dueAt": "2027-01-01T17:00:00.000Z"
+    }
+   },
+   "asset": "6b33d23db7bc0dfc3102bbf0",
+   "built_at": "2026-12-29 15:31Z"
+  },
+  "011_apollo_13": {
+   "posts": {
+    "instagram": {
+     "id": "6b33ec3d816c717eb7367780",
+     "dueAt": "2027-01-02T11:30:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33ec3eee76f8b08e0d8630",
+     "dueAt": "2027-01-02T11:30:00.000Z"
+    }
+   },
+   "asset": "6b33ec3bc0386f9d132d2b53",
+   "built_at": "2026-12-29 17:22Z"
+  },
+  "012_endurance": {
+   "posts": {
+    "instagram": {
+     "id": "6b33ece983506ddaddd61d2f",
+     "dueAt": "2027-01-02T17:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33ecea83506ddaddd61d30",
+     "dueAt": "2027-01-02T17:00:00.000Z"
+    }
+   },
+   "asset": "6b33ece72a84d7a2711d28a2",
+   "built_at": "2026-12-29 17:24Z"
+  },
+  "013_pt109": {
+   "posts": {
+    "instagram": {
+     "id": "6b33ed82f825697b22584afe",
+     "dueAt": "2027-01-03T11:30:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33ed832a68e87cc66ed73a",
+     "dueAt": "2027-01-03T11:30:00.000Z"
+    }
+   },
+   "asset": "6b33ed8118d990040cb2268f",
+   "built_at": "2026-12-29 17:27Z"
+  },
+  "014_onoda": {
+   "posts": {
+    "instagram": {
+     "id": "6b33ee1e816c717eb73733ff",
+     "dueAt": "2027-01-03T17:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33ee222a68e87cc66f203c",
+     "dueAt": "2027-01-03T17:00:00.000Z"
+    }
+   },
+   "asset": "6b33ee1aaefc9099d1cf85d0",
+   "built_at": "2026-12-29 17:30Z"
+  },
+  "015_violet_jessop": {
+   "posts": {},
+   "asset": "6b34e9e887c7f094fe882f55",
+   "built_at": "2026-12-30 11:24Z"
+  },
+  "016_yamaguchi": {
+   "posts": {},
+   "asset": "6b34ea8c87c7f094fe88308b",
+   "built_at": "2026-12-30 11:27Z"
+  },
+  "017_pilecki": {
+   "posts": {},
+   "asset": "6b34eb2eb7bc0dfc3104b3c2",
+   "built_at": "2026-12-30 11:29Z"
+  },
+  "018_mawson": {
+   "posts": {
+    "instagram": {
+     "id": "6b34ebcb0ddb17bb3ed1a87a",
+     "dueAt": "2027-01-04T11:30:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b34ebcc897ea2906675bdbd",
+     "dueAt": "2027-01-04T11:30:00.000Z"
+    }
+   },
+   "asset": "6b34ebcaa2a17f8d0a81b46a",
+   "built_at": "2026-12-30 11:32Z"
+  },
+  "019_bligh": {
+   "posts": {},
+   "asset": "6b34ec6b2a84d7a2711ee48c",
+   "built_at": "2026-12-30 11:35Z"
+  },
+  "020_roy_sullivan": {
+   "posts": {},
+   "asset": "6b34ed27e91b07b2f62f342e",
+   "built_at": "2026-12-30 11:38Z"
+  },
+  "021_aron_ralston": {
+   "posts": {},
+   "asset": "6b34edc9c0386f9d132eeb09",
+   "built_at": "2026-12-30 11:40Z"
+  },
+  "022_chilean_miners": {
+   "posts": {},
+   "asset": "6b34ee71d4a4df948b039c7b",
+   "built_at": "2026-12-30 11:43Z"
+  },
+  "023_kontiki": {
+   "posts": {},
+   "asset": "6b34ef15b7bc0dfc3104baf0",
+   "built_at": "2026-12-30 11:46Z"
+  },
+  "024_thamluang": {
+   "posts": {},
+   "asset": "6b34efbcc661d1626835ce6e",
+   "built_at": "2026-12-30 11:49Z"
+  }
+ },
+ "log": [
+  "2026-12-29 22:47Z nothing to schedule (queue empty or all slots full)",
+  "2026-12-29 22:47Z run done, errors=0",
+  "2026-12-29 23:22Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_BEYOND_REASON to turn it on",
+  "2026-12-29 23:22Z nothing to schedule (queue empty or all slots full)",
+  "2026-12-29 23:22Z run done, errors=0",
+  "2026-12-29 23:30Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_BEYOND_REASON to turn it on",
+  "2026-12-29 23:30Z nothing to schedule (queue empty or all slots full)",
+  "2026-12-29 23:30Z run done, errors=0",
+  "2026-12-30 05:14Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_BEYOND_REASON to turn it on",
+  "2026-12-30 05:14Z nothing to schedule (queue empty or all slots full)",
+  "2026-12-30 05:14Z run done, errors=0",
+  "2026-12-30 11:21Z ERROR 005_andes_571 youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:21Z ERROR 006_ada_blackjack youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:21Z ERROR 007_zamperini youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:21Z ERROR 008_uss_indianapolis youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:21Z ERROR 009_vesna_vulovic youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:21Z ERROR 010_poon_lim youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:21Z ERROR 011_apollo_13 youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:21Z ERROR 012_endurance youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:21Z ERROR 013_pt109 youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:21Z ERROR 014_onoda youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:21Z build 015_violet_jessop",
+  "2026-12-30 11:24Z video ok 015_violet_jessop 55.0s 7257 KB",
+  "2026-12-30 11:24Z ERROR 015_violet_jessop instagram: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+  "2026-12-30 11:24Z ERROR 015_violet_jessop tiktok: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+  "2026-12-30 11:24Z ERROR 015_violet_jessop youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:24Z build 016_yamaguchi",
+  "2026-12-30 11:27Z video ok 016_yamaguchi 56.0s 9278 KB",
+  "2026-12-30 11:27Z ERROR 016_yamaguchi instagram: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+  "2026-12-30 11:27Z ERROR 016_yamaguchi tiktok: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+  "2026-12-30 11:27Z ERROR 016_yamaguchi youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:27Z build 017_pilecki",
+  "2026-12-30 11:29Z video ok 017_pilecki 56.1s 34567 KB",
+  "2026-12-30 11:29Z ERROR 017_pilecki instagram: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+  "2026-12-30 11:29Z ERROR 017_pilecki tiktok: Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+  "2026-12-30 11:29Z ERROR 017_pilecki youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:29Z build 018_mawson",
+  "2026-12-30 11:32Z video ok 018_mawson 55.5s 27249 KB",
+  "2026-12-30 11:32Z scheduled 018_mawson instagram at 2027-01-04T11:30:00.000Z -> 6b34ebcb0ddb17bb3ed1a87a",
+  "2026-12-30 11:32Z scheduled 018_mawson tiktok at 2027-01-04T11:30:00.000Z -> 6b34ebcc897ea2906675bdbd",
+  "2026-12-30 11:32Z ERROR 018_mawson youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:32Z build 019_bligh",
+  "2026-12-30 11:35Z video ok 019_bligh 55.4s 11211 KB",
+  "2026-12-30 11:35Z ERROR 019_bligh youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:35Z build 020_roy_sullivan",
+  "2026-12-30 11:38Z video ok 020_roy_sullivan 63.0s 22922 KB",
+  "2026-12-30 11:38Z ERROR 020_roy_sullivan youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:38Z build 021_aron_ralston",
+  "2026-12-30 11:40Z video ok 021_aron_ralston 53.9s 14399 KB",
+  "2026-12-30 11:40Z ERROR 021_aron_ralston youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:40Z build 022_chilean_miners",
+  "2026-12-30 11:43Z video ok 022_chilean_miners 57.4s 8302 KB",
+  "2026-12-30 11:43Z ERROR 022_chilean_miners youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:43Z build 023_kontiki",
+  "2026-12-30 11:46Z video ok 023_kontiki 58.6s 15125 KB",
+  "2026-12-30 11:46Z ERROR 023_kontiki youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:46Z build 024_thamluang",
+  "2026-12-30 11:49Z video ok 024_thamluang 57.0s 12119 KB",
+  "2026-12-30 11:49Z ERROR 024_thamluang youtube: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
+  "2026-12-30 11:49Z run done, errors=26"
+ ],
+ "last_run": "2026-12-30 11:21Z",
+ "last_errors": 26
 }
