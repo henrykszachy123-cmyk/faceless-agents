@@ -23,7 +23,7 @@
   "youtube": {
     "privacy": "public",
     "categoryId": "24",
-    "direct": false,
+    "direct": true,
     "synthetic": true
   },
   "buffer": {
@@ -31,6 +31,6 @@
     "organizationId": "6b31a216bd49fedec06f35af",
     "instagram": "6b3267a7ff36e1dda211bf65",
     "tiktok": "6b326773ff36e1dda211bd22",
-    "youtube": "6b31a23eff36e1dda205ede7"
+    "youtube": ""
   }
 }
