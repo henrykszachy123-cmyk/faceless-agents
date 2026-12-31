@@ -18,13 +18,7 @@
    "2027-01-01T17:00:00.000Z",
    "2027-01-02T11:30:00.000Z"
   ],
-  "youtube": [
-   "2026-12-31T11:30:00.000Z",
-   "2027-01-01T11:30:00.000Z",
-   "2027-01-02T11:30:00.000Z",
-   "2027-01-03T11:30:00.000Z",
-   "2027-01-04T11:30:00.000Z"
-  ]
+  "youtube": []
  },
  "stories": {
   "001_nicholas_alkemade": {
@@ -36,11 +30,6 @@
     "tiktok": {
      "id": "6b3438e2816c717eb7592e13",
      "dueAt": "2026-12-30T11:30:00.000Z"
-    },
-    "youtube": {
-     "id": "0_bYsR-m_lY",
-     "dueAt": "2026-12-31T11:30:00.000Z",
-     "via": "youtube"
     }
    },
    "asset": "6b3438e0c0386f9d132dcf38",
@@ -55,11 +44,6 @@
     "tiktok": {
      "id": "6b34396e131484acae35eb05",
      "dueAt": "2026-12-30T17:00:00.000Z"
-    },
-    "youtube": {
-     "id": "LY8rR0vwbzc",
-     "dueAt": "2027-01-01T11:30:00.000Z",
-     "via": "youtube"
     }
    },
    "asset": "6b34396ca2a17f8d0a809cd9",
@@ -74,11 +58,6 @@
     "tiktok": {
      "id": "6b3439e4929979eff77be987",
      "dueAt": "2026-12-31T11:30:00.000Z"
-    },
-    "youtube": {
-     "id": "eJ_sUglaHtg",
-     "dueAt": "2027-01-02T11:30:00.000Z",
-     "via": "youtube"
     }
    },
    "asset": "6b3439e3a2a17f8d0a809da6",
@@ -93,11 +72,6 @@
     "tiktok": {
      "id": "6b343a67929979eff77bfcfd",
      "dueAt": "2026-12-31T17:00:00.000Z"
-    },
-    "youtube": {
-     "id": "txW4A24-ZoM",
-     "dueAt": "2027-01-03T11:30:00.000Z",
-     "via": "youtube"
     }
    },
    "asset": "6b343a65c0386f9d132dd1a0",
@@ -112,11 +86,6 @@
     "tiktok": {
      "id": "6b343af4816c717eb759f1a9",
      "dueAt": "2027-01-01T11:30:00.000Z"
-    },
-    "youtube": {
-     "id": "XnBGTo0nhsU",
-     "dueAt": "2027-01-04T11:30:00.000Z",
-     "via": "youtube"
     }
    },
    "asset": "6b343af2e91b07b2f62e1dd6",
@@ -211,7 +180,8 @@
   "2026-12-31 05:19Z build 007_us_airways_1549",
   "2026-12-31 05:21Z video ok 007_us_airways_1549 53.8s 14416 KB",
   "2026-12-31 05:21Z ERROR 007_us_airways_1549: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 05:21Z run done, errors=2"
+  "2026-12-31 05:21Z run done, errors=2",
+  "2026-12-31 12:50Z reset youtube posts for 001-005 after wrong-channel upload; will re-upload"
  ],
  "last_run": "2026-12-31 05:13Z",
  "last_errors": 2
