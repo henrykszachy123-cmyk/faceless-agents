@@ -14,7 +14,8 @@
    "2027-01-03T11:30:00.000Z",
    "2027-01-03T17:00:00.000Z",
    "2027-01-04T11:30:00.000Z",
-   "2027-01-04T17:00:00.000Z"
+   "2027-01-04T17:00:00.000Z",
+   "2027-01-05T11:30:00.000Z"
   ],
   "tiktok": [
    "2026-12-29T11:30:00.000Z",
@@ -30,14 +31,16 @@
    "2027-01-03T11:30:00.000Z",
    "2027-01-03T17:00:00.000Z",
    "2027-01-04T11:30:00.000Z",
-   "2027-01-04T17:00:00.000Z"
+   "2027-01-04T17:00:00.000Z",
+   "2027-01-05T11:30:00.000Z"
   ],
   "youtube": [
    "2026-12-31T11:30:00.000Z",
    "2027-01-01T11:30:00.000Z",
    "2027-01-02T11:30:00.000Z",
    "2027-01-03T11:30:00.000Z",
-   "2027-01-04T11:30:00.000Z"
+   "2027-01-04T11:30:00.000Z",
+   "2027-01-05T11:30:00.000Z"
   ]
  },
  "stories": {
@@ -221,7 +224,16 @@
    "built_at": "2026-12-30 11:24Z"
   },
   "016_yamaguchi": {
-   "posts": {},
+   "posts": {
+    "instagram": {
+     "id": "6b3661d4bb0f54f22de607db",
+     "dueAt": "2027-01-05T11:30:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b3661d5897ea290661905eb",
+     "dueAt": "2027-01-05T11:30:00.000Z"
+    }
+   },
    "asset": "6b34ea8c87c7f094fe88308b",
    "built_at": "2026-12-30 11:27Z"
   },
@@ -255,7 +267,13 @@
    "built_at": "2026-12-30 11:38Z"
   },
   "021_aron_ralston": {
-   "posts": {},
+   "posts": {
+    "youtube": {
+     "id": "OlAcx5sM8zM",
+     "dueAt": "2027-01-05T11:30:00.000Z",
+     "via": "youtube"
+    }
+   },
    "asset": "6b34edc9c0386f9d132eeb09",
    "built_at": "2026-12-30 11:40Z"
   },
@@ -276,67 +294,67 @@
   }
  },
  "log": [
-  "2026-12-31 05:13Z build 008_uss_indianapolis",
-  "2026-12-31 05:16Z video ok 008_uss_indianapolis 57.7s 6934 KB",
-  "2026-12-31 05:16Z scheduled 008_uss_indianapolis youtube at 2027-01-03T11:30:00.000Z -> xDDWVa8NUmA",
-  "2026-12-31 05:16Z build 009_vesna_vulovic",
-  "2026-12-31 05:19Z video ok 009_vesna_vulovic 58.1s 24179 KB",
-  "2026-12-31 05:19Z scheduled 009_vesna_vulovic youtube at 2027-01-04T11:30:00.000Z -> 38jqwaDoQHg",
-  "2026-12-31 05:19Z build 010_poon_lim",
-  "2026-12-31 05:20Z video ok 010_poon_lim 49.9s 5364 KB",
-  "2026-12-31 05:20Z ERROR 010_poon_lim: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 05:20Z build 011_apollo_13",
-  "2026-12-31 05:23Z video ok 011_apollo_13 55.9s 10682 KB",
-  "2026-12-31 05:23Z ERROR 011_apollo_13: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 05:23Z build 012_endurance",
-  "2026-12-31 05:26Z video ok 012_endurance 54.7s 22778 KB",
-  "2026-12-31 05:26Z ERROR 012_endurance: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 05:26Z build 013_pt109",
-  "2026-12-31 05:28Z video ok 013_pt109 53.1s 7766 KB",
-  "2026-12-31 05:28Z ERROR 013_pt109: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 05:28Z build 014_onoda",
-  "2026-12-31 05:40Z video ok 014_onoda 58.6s 13473 KB",
-  "2026-12-31 05:40Z ERROR 014_onoda: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 05:40Z hook pick 015_violet_jessop: THE TITANIC SANK|SHE LIVED. THEN 2 MORE. (57.0)",
-  "2026-12-31 05:40Z build 015_violet_jessop",
-  "2026-12-31 05:42Z video ok 015_violet_jessop 55.0s 7180 KB",
-  "2026-12-31 05:42Z ERROR 015_violet_jessop: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 05:42Z hook pick 016_yamaguchi: 2 ATOMIC BOMBS|HE LIVED THROUGH BOTH (52.0)",
-  "2026-12-31 05:42Z build 016_yamaguchi",
-  "2026-12-31 05:45Z video ok 016_yamaguchi 56.7s 9930 KB",
-  "2026-12-31 05:45Z ERROR 016_yamaguchi: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 05:45Z hook pick 017_pilecki: HE ENTERED AUSCHWITZ|ON PURPOSE (37.0)",
-  "2026-12-31 05:45Z build 017_pilecki",
-  "2026-12-31 05:47Z video ok 017_pilecki 55.4s 34918 KB",
-  "2026-12-31 05:47Z ERROR 017_pilecki: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 05:47Z build 018_mawson",
-  "2026-12-31 05:49Z video ok 018_mawson 55.2s 26933 KB",
-  "2026-12-31 05:49Z ERROR 018_mawson: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 05:49Z hook pick 019_bligh: SAILORS SET HIM ADRIFT|HE SAILED 6,700 KM (55.0)",
-  "2026-12-31 05:49Z build 019_bligh",
-  "2026-12-31 05:52Z video ok 019_bligh 55.2s 11529 KB",
-  "2026-12-31 05:52Z ERROR 019_bligh: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 05:52Z hook pick 020_roy_sullivan: STRUCK BY LIGHTNING 7 TIMES|AND LIVED (63.0)",
-  "2026-12-31 05:52Z build 020_roy_sullivan",
-  "2026-12-31 05:55Z video ok 020_roy_sullivan 62.6s 25055 KB",
-  "2026-12-31 05:55Z ERROR 020_roy_sullivan: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 05:55Z build 021_aron_ralston",
-  "2026-12-31 05:57Z video ok 021_aron_ralston 54.7s 14314 KB",
-  "2026-12-31 05:57Z ERROR 021_aron_ralston: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 05:57Z hook pick 022_chilean_miners: 33 MEN BURIED ALIVE|69 DAYS LATER ALL CAME UP (63.0)",
-  "2026-12-31 05:57Z build 022_chilean_miners",
-  "2026-12-31 05:59Z video ok 022_chilean_miners 57.7s 8298 KB",
-  "2026-12-31 05:59Z ERROR 022_chilean_miners: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 05:59Z hook pick 023_kontiki: 6 MEN SAILED 7,000 KM|ON A WOODEN RAFT (47.0)",
-  "2026-12-31 05:59Z build 023_kontiki",
-  "2026-12-31 06:02Z video ok 023_kontiki 57.9s 14995 KB",
-  "2026-12-31 06:02Z ERROR 023_kontiki: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 06:02Z hook pick 024_thamluang: 13 TRAPPED IN A CAVE|18 DAYS. ALL 13 LIVED. (67.0)",
   "2026-12-31 06:02Z build 024_thamluang",
   "2026-12-31 06:04Z video ok 024_thamluang 56.9s 12196 KB",
   "2026-12-31 06:04Z ERROR 024_thamluang: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 06:04Z run done, errors=15"
+  "2026-12-31 06:04Z run done, errors=15",
+  "2026-12-31 13:52Z build 010_poon_lim",
+  "2026-12-31 13:54Z video ok 010_poon_lim 50.1s 5389 KB",
+  "2026-12-31 13:54Z ERROR 010_poon_lim: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
+  "2026-12-31 13:54Z build 011_apollo_13",
+  "2026-12-31 13:56Z video ok 011_apollo_13 56.4s 10653 KB",
+  "2026-12-31 13:56Z ERROR 011_apollo_13: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
+  "2026-12-31 13:56Z build 012_endurance",
+  "2026-12-31 13:59Z video ok 012_endurance 55.9s 23491 KB",
+  "2026-12-31 13:59Z ERROR 012_endurance: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
+  "2026-12-31 13:59Z build 013_pt109",
+  "2026-12-31 14:01Z video ok 013_pt109 53.7s 7983 KB",
+  "2026-12-31 14:01Z ERROR 013_pt109: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
+  "2026-12-31 14:01Z build 014_onoda",
+  "2026-12-31 14:03Z video ok 014_onoda 58.8s 12975 KB",
+  "2026-12-31 14:03Z ERROR 014_onoda: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
+  "2026-12-31 14:03Z hook pick 015_violet_jessop: THE TITANIC SANK|SHE LIVED. THEN 2 MORE. (57.0)",
+  "2026-12-31 14:03Z build 015_violet_jessop",
+  "2026-12-31 14:05Z video ok 015_violet_jessop 54.9s 7168 KB",
+  "2026-12-31 14:05Z ERROR 015_violet_jessop: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
+  "2026-12-31 14:05Z hook pick 016_yamaguchi: 2 ATOMIC BOMBS|HE LIVED THROUGH BOTH (52.0)",
+  "2026-12-31 14:05Z build 016_yamaguchi",
+  "2026-12-31 14:08Z video ok 016_yamaguchi 56.0s 9489 KB",
+  "2026-12-31 14:08Z scheduled 016_yamaguchi instagram at 2027-01-05T11:30:00.000Z -> 6b3661d4bb0f54f22de607db",
+  "2026-12-31 14:08Z scheduled 016_yamaguchi tiktok at 2027-01-05T11:30:00.000Z -> 6b3661d5897ea290661905eb",
+  "2026-12-31 14:08Z ERROR 016_yamaguchi: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
+  "2026-12-31 14:08Z hook pick 017_pilecki: HE ENTERED AUSCHWITZ|ON PURPOSE (37.0)",
+  "2026-12-31 14:08Z build 017_pilecki",
+  "2026-12-31 14:20Z video ok 017_pilecki 56.0s 35015 KB",
+  "2026-12-31 14:20Z ERROR 017_pilecki: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
+  "2026-12-31 14:20Z build 018_mawson",
+  "2026-12-31 14:23Z video ok 018_mawson 56.1s 26718 KB",
+  "2026-12-31 14:23Z ERROR 018_mawson: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
+  "2026-12-31 14:23Z hook pick 019_bligh: SAILORS SET HIM ADRIFT|HE SAILED 6,700 KM (55.0)",
+  "2026-12-31 14:23Z build 019_bligh",
+  "2026-12-31 14:25Z video ok 019_bligh 55.8s 11092 KB",
+  "2026-12-31 14:25Z ERROR 019_bligh: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
+  "2026-12-31 14:25Z hook pick 020_roy_sullivan: STRUCK BY LIGHTNING 7 TIMES|AND LIVED (63.0)",
+  "2026-12-31 14:25Z build 020_roy_sullivan",
+  "2026-12-31 14:38Z video ok 020_roy_sullivan 62.5s 23610 KB",
+  "2026-12-31 14:38Z ERROR 020_roy_sullivan: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
+  "2026-12-31 14:38Z build 021_aron_ralston",
+  "2026-12-31 14:40Z video ok 021_aron_ralston 54.2s 13817 KB",
+  "2026-12-31 14:40Z scheduled 021_aron_ralston youtube at 2027-01-05T11:30:00.000Z -> OlAcx5sM8zM",
+  "2026-12-31 14:40Z hook pick 022_chilean_miners: 33 MEN BURIED ALIVE|69 DAYS LATER ALL CAME UP (63.0)",
+  "2026-12-31 14:40Z build 022_chilean_miners",
+  "2026-12-31 14:42Z video ok 022_chilean_miners 57.8s 8227 KB",
+  "2026-12-31 14:42Z ERROR 022_chilean_miners: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
+  "2026-12-31 14:42Z hook pick 023_kontiki: 6 MEN SAILED 7,000 KM|ON A WOODEN RAFT (47.0)",
+  "2026-12-31 14:42Z build 023_kontiki",
+  "2026-12-31 14:44Z video ok 023_kontiki 58.8s 15457 KB",
+  "2026-12-31 14:44Z ERROR 023_kontiki: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
+  "2026-12-31 14:44Z hook pick 024_thamluang: 13 TRAPPED IN A CAVE|18 DAYS. ALL 13 LIVED. (67.0)",
+  "2026-12-31 14:44Z build 024_thamluang",
+  "2026-12-31 14:46Z video ok 024_thamluang 56.6s 12217 KB",
+  "2026-12-31 14:46Z ERROR 024_thamluang: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
+  "2026-12-31 14:46Z run done, errors=14"
  ],
- "last_run": "2026-12-31 05:13Z",
- "last_errors": 15
+ "last_run": "2026-12-31 13:52Z",
+ "last_errors": 14
 }

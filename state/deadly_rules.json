@@ -18,7 +18,11 @@
    "2027-01-01T17:00:00.000Z",
    "2027-01-02T11:30:00.000Z"
   ],
-  "youtube": []
+  "youtube": [
+   "2027-01-01T11:30:00.000Z",
+   "2027-01-02T11:30:00.000Z",
+   "2027-01-03T11:30:00.000Z"
+  ]
  },
  "stories": {
   "001_nicholas_alkemade": {
@@ -30,6 +34,11 @@
     "tiktok": {
      "id": "6b3438e2816c717eb7592e13",
      "dueAt": "2026-12-30T11:30:00.000Z"
+    },
+    "youtube": {
+     "id": "M5KsaZpaTLs",
+     "dueAt": "2027-01-01T11:30:00.000Z",
+     "via": "youtube"
     }
    },
    "asset": "6b3438e0c0386f9d132dcf38",
@@ -44,6 +53,11 @@
     "tiktok": {
      "id": "6b34396e131484acae35eb05",
      "dueAt": "2026-12-30T17:00:00.000Z"
+    },
+    "youtube": {
+     "id": "kongHaYUMfg",
+     "dueAt": "2027-01-02T11:30:00.000Z",
+     "via": "youtube"
     }
    },
    "asset": "6b34396ca2a17f8d0a809cd9",
@@ -58,6 +72,11 @@
     "tiktok": {
      "id": "6b3439e4929979eff77be987",
      "dueAt": "2026-12-31T11:30:00.000Z"
+    },
+    "youtube": {
+     "id": "iQoOG2y_MG0",
+     "dueAt": "2027-01-03T11:30:00.000Z",
+     "via": "youtube"
     }
    },
    "asset": "6b3439e3a2a17f8d0a809da6",
@@ -121,17 +140,6 @@
   }
  },
  "log": [
-  "2026-12-29 22:51Z scheduled 002_annie_taylor instagram at 2026-12-30T17:00:00.000Z -> 6b34396dee76f8b08e2f9dce",
-  "2026-12-29 22:51Z scheduled 002_annie_taylor tiktok at 2026-12-30T17:00:00.000Z -> 6b34396e131484acae35eb05",
-  "2026-12-29 22:51Z build 003_anatoli_bugorski",
-  "2026-12-29 22:53Z video ok 003_anatoli_bugorski 51.2s 6237 KB",
-  "2026-12-29 22:53Z scheduled 003_anatoli_bugorski instagram at 2026-12-31T11:30:00.000Z -> 6b3439e483506ddaddf8339a",
-  "2026-12-29 22:53Z scheduled 003_anatoli_bugorski tiktok at 2026-12-31T11:30:00.000Z -> 6b3439e4929979eff77be987",
-  "2026-12-29 22:53Z build 004_beck_weathers",
-  "2026-12-29 22:55Z video ok 004_beck_weathers 51.0s 12001 KB",
-  "2026-12-29 22:55Z scheduled 004_beck_weathers instagram at 2026-12-31T17:00:00.000Z -> 6b343a6683506ddaddf85f93",
-  "2026-12-29 22:55Z scheduled 004_beck_weathers tiktok at 2026-12-31T17:00:00.000Z -> 6b343a67929979eff77bfcfd",
-  "2026-12-29 22:55Z build 005_tilly_smith",
   "2026-12-29 22:57Z video ok 005_tilly_smith 51.1s 18461 KB",
   "2026-12-29 22:57Z scheduled 005_tilly_smith instagram at 2027-01-01T11:30:00.000Z -> 6b343af483506ddaddf885a7",
   "2026-12-29 22:57Z scheduled 005_tilly_smith tiktok at 2027-01-01T11:30:00.000Z -> 6b343af4816c717eb759f1a9",
@@ -181,8 +189,18 @@
   "2026-12-31 05:21Z video ok 007_us_airways_1549 53.8s 14416 KB",
   "2026-12-31 05:21Z ERROR 007_us_airways_1549: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
   "2026-12-31 05:21Z run done, errors=2",
-  "2026-12-31 12:50Z reset youtube posts for 001-005 after wrong-channel upload; will re-upload"
+  "2026-12-31 12:50Z reset youtube posts for 001-005 after wrong-channel upload; will re-upload",
+  "2026-12-31 13:52Z build 001_nicholas_alkemade",
+  "2026-12-31 13:54Z video ok 001_nicholas_alkemade 53.3s 5648 KB",
+  "2026-12-31 13:54Z scheduled 001_nicholas_alkemade youtube at 2027-01-01T11:30:00.000Z -> M5KsaZpaTLs",
+  "2026-12-31 13:54Z build 002_annie_taylor",
+  "2026-12-31 13:56Z video ok 002_annie_taylor 52.0s 12335 KB",
+  "2026-12-31 13:56Z scheduled 002_annie_taylor youtube at 2027-01-02T11:30:00.000Z -> kongHaYUMfg",
+  "2026-12-31 13:56Z build 003_anatoli_bugorski",
+  "2026-12-31 13:58Z video ok 003_anatoli_bugorski 51.6s 6393 KB",
+  "2026-12-31 13:58Z scheduled 003_anatoli_bugorski youtube at 2027-01-03T11:30:00.000Z -> iQoOG2y_MG0",
+  "2026-12-31 13:58Z run done, errors=0"
  ],
- "last_run": "2026-12-31 05:13Z",
- "last_errors": 2
+ "last_run": "2026-12-31 13:52Z",
+ "last_errors": 0
 }
