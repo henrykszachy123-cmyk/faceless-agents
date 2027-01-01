@@ -21,7 +21,10 @@
   "youtube": [
    "2027-01-01T11:30:00.000Z",
    "2027-01-02T11:30:00.000Z",
-   "2027-01-03T11:30:00.000Z"
+   "2027-01-03T11:30:00.000Z",
+   "2027-01-04T11:30:00.000Z",
+   "2027-01-05T11:30:00.000Z",
+   "2027-01-06T11:30:00.000Z"
   ]
  },
  "stories": {
@@ -91,6 +94,11 @@
     "tiktok": {
      "id": "6b343a67929979eff77bfcfd",
      "dueAt": "2026-12-31T17:00:00.000Z"
+    },
+    "youtube": {
+     "id": "BQVl3ilSxv8",
+     "dueAt": "2027-01-04T11:30:00.000Z",
+     "via": "youtube"
     }
    },
    "asset": "6b343a65c0386f9d132dd1a0",
@@ -105,6 +113,11 @@
     "tiktok": {
      "id": "6b343af4816c717eb759f1a9",
      "dueAt": "2027-01-01T11:30:00.000Z"
+    },
+    "youtube": {
+     "id": "ZFkQUhwLrVE",
+     "dueAt": "2027-01-05T11:30:00.000Z",
+     "via": "youtube"
     }
    },
    "asset": "6b343af2e91b07b2f62e1dd6",
@@ -119,6 +132,11 @@
     "tiktok": {
      "id": "6b343b8b929979eff77c7f6b",
      "dueAt": "2027-01-01T17:00:00.000Z"
+    },
+    "youtube": {
+     "id": "r3a67nWOzx4",
+     "dueAt": "2027-01-06T11:30:00.000Z",
+     "via": "youtube"
     }
    },
    "asset": "6b343b85c0386f9d132dd3ab",
@@ -140,16 +158,6 @@
   }
  },
  "log": [
-  "2026-12-29 22:57Z video ok 005_tilly_smith 51.1s 18461 KB",
-  "2026-12-29 22:57Z scheduled 005_tilly_smith instagram at 2027-01-01T11:30:00.000Z -> 6b343af483506ddaddf885a7",
-  "2026-12-29 22:57Z scheduled 005_tilly_smith tiktok at 2027-01-01T11:30:00.000Z -> 6b343af4816c717eb759f1a9",
-  "2026-12-29 22:57Z build 006_chernobyl_divers",
-  "2026-12-29 23:00Z video ok 006_chernobyl_divers 54.4s 14626 KB",
-  "2026-12-29 23:00Z scheduled 006_chernobyl_divers instagram at 2027-01-01T17:00:00.000Z -> 6b343b87131484acae36c34d",
-  "2026-12-29 23:00Z scheduled 006_chernobyl_divers tiktok at 2027-01-01T17:00:00.000Z -> 6b343b8b929979eff77c7f6b",
-  "2026-12-29 23:00Z run done, errors=0",
-  "2026-12-29 23:22Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_DEADLY_RULES to turn it on",
-  "2026-12-29 23:22Z build 007_us_airways_1549",
   "2026-12-29 23:24Z video ok 007_us_airways_1549 54.7s 14257 KB",
   "2026-12-29 23:24Z scheduled 007_us_airways_1549 instagram at 2027-01-02T11:30:00.000Z -> 6b344134929979eff77f27aa",
   "2026-12-29 23:24Z scheduled 007_us_airways_1549 tiktok at 2027-01-02T11:30:00.000Z -> 6b344135ee76f8b08e32a843",
@@ -199,8 +207,18 @@
   "2026-12-31 13:56Z build 003_anatoli_bugorski",
   "2026-12-31 13:58Z video ok 003_anatoli_bugorski 51.6s 6393 KB",
   "2026-12-31 13:58Z scheduled 003_anatoli_bugorski youtube at 2027-01-03T11:30:00.000Z -> iQoOG2y_MG0",
-  "2026-12-31 13:58Z run done, errors=0"
+  "2026-12-31 13:58Z run done, errors=0",
+  "2027-01-01 05:16Z build 004_beck_weathers",
+  "2027-01-01 05:18Z video ok 004_beck_weathers 52.0s 11709 KB",
+  "2027-01-01 05:18Z scheduled 004_beck_weathers youtube at 2027-01-04T11:30:00.000Z -> BQVl3ilSxv8",
+  "2027-01-01 05:18Z build 005_tilly_smith",
+  "2027-01-01 05:21Z video ok 005_tilly_smith 50.6s 18336 KB",
+  "2027-01-01 05:21Z scheduled 005_tilly_smith youtube at 2027-01-05T11:30:00.000Z -> ZFkQUhwLrVE",
+  "2027-01-01 05:21Z build 006_chernobyl_divers",
+  "2027-01-01 05:23Z video ok 006_chernobyl_divers 54.3s 14396 KB",
+  "2027-01-01 05:23Z scheduled 006_chernobyl_divers youtube at 2027-01-06T11:30:00.000Z -> r3a67nWOzx4",
+  "2027-01-01 05:23Z run done, errors=0"
  ],
- "last_run": "2026-12-31 13:52Z",
+ "last_run": "2027-01-01 05:16Z",
  "last_errors": 0
 }
