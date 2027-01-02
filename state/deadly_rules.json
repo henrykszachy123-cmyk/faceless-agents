@@ -24,7 +24,8 @@
    "2027-01-03T11:30:00.000Z",
    "2027-01-04T11:30:00.000Z",
    "2027-01-05T11:30:00.000Z",
-   "2027-01-06T11:30:00.000Z"
+   "2027-01-06T11:30:00.000Z",
+   "2027-01-07T11:30:00.000Z"
   ]
  },
  "stories": {
@@ -151,6 +152,11 @@
     "tiktok": {
      "id": "6b344135ee76f8b08e32a843",
      "dueAt": "2027-01-02T11:30:00.000Z"
+    },
+    "youtube": {
+     "id": "cOn6qroste4",
+     "dueAt": "2027-01-07T11:30:00.000Z",
+     "via": "youtube"
     }
    },
    "asset": "6b344133c0386f9d132dddc4",
@@ -158,10 +164,6 @@
   }
  },
  "log": [
-  "2026-12-29 23:24Z video ok 007_us_airways_1549 54.7s 14257 KB",
-  "2026-12-29 23:24Z scheduled 007_us_airways_1549 instagram at 2027-01-02T11:30:00.000Z -> 6b344134929979eff77f27aa",
-  "2026-12-29 23:24Z scheduled 007_us_airways_1549 tiktok at 2027-01-02T11:30:00.000Z -> 6b344135ee76f8b08e32a843",
-  "2026-12-29 23:24Z run done, errors=0",
   "2026-12-29 23:30Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_DEADLY_RULES to turn it on",
   "2026-12-29 23:30Z nothing to schedule (queue empty or all slots full)",
   "2026-12-29 23:30Z run done, errors=0",
@@ -217,8 +219,12 @@
   "2027-01-01 05:21Z build 006_chernobyl_divers",
   "2027-01-01 05:23Z video ok 006_chernobyl_divers 54.3s 14396 KB",
   "2027-01-01 05:23Z scheduled 006_chernobyl_divers youtube at 2027-01-06T11:30:00.000Z -> r3a67nWOzx4",
-  "2027-01-01 05:23Z run done, errors=0"
+  "2027-01-01 05:23Z run done, errors=0",
+  "2027-01-02 05:00Z build 007_us_airways_1549",
+  "2027-01-02 05:03Z video ok 007_us_airways_1549 54.3s 14507 KB",
+  "2027-01-02 05:03Z scheduled 007_us_airways_1549 youtube at 2027-01-07T11:30:00.000Z -> cOn6qroste4",
+  "2027-01-02 05:03Z run done, errors=0"
  ],
- "last_run": "2027-01-01 05:16Z",
+ "last_run": "2027-01-02 05:00Z",
  "last_errors": 0
 }

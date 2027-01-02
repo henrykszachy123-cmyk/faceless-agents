@@ -16,7 +16,9 @@
    "2027-01-04T11:30:00.000Z",
    "2027-01-04T17:00:00.000Z",
    "2027-01-05T11:30:00.000Z",
-   "2027-01-05T17:00:00.000Z"
+   "2027-01-05T17:00:00.000Z",
+   "2027-01-06T11:30:00.000Z",
+   "2027-01-06T17:00:00.000Z"
   ],
   "tiktok": [
    "2026-12-29T11:30:00.000Z",
@@ -34,7 +36,9 @@
    "2027-01-04T11:30:00.000Z",
    "2027-01-04T17:00:00.000Z",
    "2027-01-05T11:30:00.000Z",
-   "2027-01-05T17:00:00.000Z"
+   "2027-01-05T17:00:00.000Z",
+   "2027-01-06T11:30:00.000Z",
+   "2027-01-06T17:00:00.000Z"
   ],
   "youtube": [
    "2026-12-31T11:30:00.000Z",
@@ -45,7 +49,10 @@
    "2027-01-05T11:30:00.000Z",
    "2027-01-06T11:30:00.000Z",
    "2027-01-07T11:30:00.000Z",
-   "2027-01-08T11:30:00.000Z"
+   "2027-01-08T11:30:00.000Z",
+   "2027-01-09T11:30:00.000Z",
+   "2027-01-10T11:30:00.000Z",
+   "2027-01-11T11:30:00.000Z"
   ]
  },
  "stories": {
@@ -210,6 +217,11 @@
     "tiktok": {
      "id": "6b33ed832a68e87cc66ed73a",
      "dueAt": "2027-01-03T11:30:00.000Z"
+    },
+    "youtube": {
+     "id": "R7nqGDDBftk",
+     "dueAt": "2027-01-09T11:30:00.000Z",
+     "via": "youtube"
     }
    },
    "asset": "6b33ed8118d990040cb2268f",
@@ -224,6 +236,11 @@
     "tiktok": {
      "id": "6b33ee222a68e87cc66f203c",
      "dueAt": "2027-01-03T17:00:00.000Z"
+    },
+    "youtube": {
+     "id": "Gj3Cce0v9YY",
+     "dueAt": "2027-01-10T11:30:00.000Z",
+     "via": "youtube"
     }
    },
    "asset": "6b33ee1aaefc9099d1cf85d0",
@@ -238,6 +255,11 @@
     "tiktok": {
      "id": "6b354bd4bb0f54f22d70a8b6",
      "dueAt": "2027-01-04T17:00:00.000Z"
+    },
+    "youtube": {
+     "id": "brnsnEDzsqE",
+     "dueAt": "2027-01-11T11:30:00.000Z",
+     "via": "youtube"
     }
    },
    "asset": "6b34e9e887c7f094fe882f55",
@@ -286,12 +308,30 @@
    "built_at": "2026-12-30 11:32Z"
   },
   "019_bligh": {
-   "posts": {},
+   "posts": {
+    "instagram": {
+     "id": "6b38861657624d7ef7240c86",
+     "dueAt": "2027-01-06T11:30:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b38861657624d7ef7240c87",
+     "dueAt": "2027-01-06T11:30:00.000Z"
+    }
+   },
    "asset": "6b34ec6b2a84d7a2711ee48c",
    "built_at": "2026-12-30 11:35Z"
   },
   "020_roy_sullivan": {
-   "posts": {},
+   "posts": {
+    "instagram": {
+     "id": "6b38861757624d7ef7240e81",
+     "dueAt": "2027-01-06T17:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b3886174ded4d9c9155bc10",
+     "dueAt": "2027-01-06T17:00:00.000Z"
+    }
+   },
    "asset": "6b34ed27e91b07b2f62f342e",
    "built_at": "2026-12-30 11:38Z"
   },
@@ -323,21 +363,6 @@
   }
  },
  "log": [
-  "2026-12-31 13:59Z ERROR 012_endurance: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 13:59Z build 013_pt109",
-  "2026-12-31 14:01Z video ok 013_pt109 53.7s 7983 KB",
-  "2026-12-31 14:01Z ERROR 013_pt109: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 14:01Z build 014_onoda",
-  "2026-12-31 14:03Z video ok 014_onoda 58.8s 12975 KB",
-  "2026-12-31 14:03Z ERROR 014_onoda: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 14:03Z hook pick 015_violet_jessop: THE TITANIC SANK|SHE LIVED. THEN 2 MORE. (57.0)",
-  "2026-12-31 14:03Z build 015_violet_jessop",
-  "2026-12-31 14:05Z video ok 015_violet_jessop 54.9s 7168 KB",
-  "2026-12-31 14:05Z ERROR 015_violet_jessop: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
-  "2026-12-31 14:05Z hook pick 016_yamaguchi: 2 ATOMIC BOMBS|HE LIVED THROUGH BOTH (52.0)",
-  "2026-12-31 14:05Z build 016_yamaguchi",
-  "2026-12-31 14:08Z video ok 016_yamaguchi 56.0s 9489 KB",
-  "2026-12-31 14:08Z scheduled 016_yamaguchi instagram at 2027-01-05T11:30:00.000Z -> 6b3661d4bb0f54f22de607db",
   "2026-12-31 14:08Z scheduled 016_yamaguchi tiktok at 2027-01-05T11:30:00.000Z -> 6b3661d5897ea290661905eb",
   "2026-12-31 14:08Z ERROR 016_yamaguchi: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
   "2026-12-31 14:08Z hook pick 017_pilecki: HE ENTERED AUSCHWITZ|ON PURPOSE (37.0)",
@@ -382,8 +407,23 @@
   "2027-01-01 05:24Z scheduled 012_endurance youtube at 2027-01-08T11:30:00.000Z -> 65RXPvFj-8A",
   "2027-01-01 05:24Z scheduled 017_pilecki instagram at 2027-01-05T17:00:00.000Z -> 6b3738711ce30ac4b7daa7ed",
   "2027-01-01 05:24Z scheduled 017_pilecki tiktok at 2027-01-05T17:00:00.000Z -> 6b3738724ded4d9c91c5f02b",
-  "2027-01-01 05:24Z run done, errors=0"
+  "2027-01-01 05:24Z run done, errors=0",
+  "2027-01-02 05:00Z build 013_pt109",
+  "2027-01-02 05:03Z video ok 013_pt109 53.5s 7886 KB",
+  "2027-01-02 05:03Z scheduled 013_pt109 youtube at 2027-01-09T11:30:00.000Z -> R7nqGDDBftk",
+  "2027-01-02 05:03Z build 014_onoda",
+  "2027-01-02 05:05Z video ok 014_onoda 59.1s 12875 KB",
+  "2027-01-02 05:05Z scheduled 014_onoda youtube at 2027-01-10T11:30:00.000Z -> Gj3Cce0v9YY",
+  "2027-01-02 05:05Z hook pick 015_violet_jessop: THE TITANIC SANK|SHE LIVED. THEN 2 MORE. (57.0)",
+  "2027-01-02 05:05Z build 015_violet_jessop",
+  "2027-01-02 05:07Z video ok 015_violet_jessop 55.2s 7361 KB",
+  "2027-01-02 05:07Z scheduled 015_violet_jessop youtube at 2027-01-11T11:30:00.000Z -> brnsnEDzsqE",
+  "2027-01-02 05:07Z scheduled 019_bligh instagram at 2027-01-06T11:30:00.000Z -> 6b38861657624d7ef7240c86",
+  "2027-01-02 05:07Z scheduled 019_bligh tiktok at 2027-01-06T11:30:00.000Z -> 6b38861657624d7ef7240c87",
+  "2027-01-02 05:07Z scheduled 020_roy_sullivan instagram at 2027-01-06T17:00:00.000Z -> 6b38861757624d7ef7240e81",
+  "2027-01-02 05:07Z scheduled 020_roy_sullivan tiktok at 2027-01-06T17:00:00.000Z -> 6b3886174ded4d9c9155bc10",
+  "2027-01-02 05:07Z run done, errors=0"
  ],
- "last_run": "2027-01-01 05:17Z",
+ "last_run": "2027-01-02 05:00Z",
  "last_errors": 0
 }
