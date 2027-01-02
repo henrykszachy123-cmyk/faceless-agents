@@ -13,7 +13,7 @@ Every day at 05:20 Warsaw (GitHub Actions, free):
 4. Make the voice with Piper, a free local voice (no online service) and the video with ffmpeg.
 5. Upload the video to Buffer and schedule the posts at the agent's slots.
    - Instagram + TikTok: 12:30 and 18:00 Warsaw
-   - YouTube: turned off for now (Buffer's free plan no longer allows automatic YouTube posts)
+   - YouTube: 12:30 and 18:00 Warsaw (direct upload, not Buffer)
 6. Update the dashboard (`docs/index.html`) and save the state.
 
 State (what is scheduled, what is posted) is kept in `state/<agent>.json`.
@@ -86,7 +86,10 @@ Setup, once per Google account (channel):
 8. Repeat steps 5-7 with the other channel's Google account to get its own
    refresh token.
 
-Each agent uploads one Short per day at the `youtube` slot (12:30 Warsaw).
+Each agent uploads two Shorts per day at the `youtube` slots (12:30 and 18:00
+Warsaw). `youtube.maxPerRun` (2) caps uploads per daily run, because Google
+gives 10,000 free API units a day per project and one upload costs 1,600
+(= 6 uploads a day for both channels together; 2 + 2 = 4 is safe).
 A future slot is uploaded as private with a publish time, so YouTube makes it
 public by itself. The video is marked as AI-made content (`synthetic` in
 `agent.json`).
@@ -122,8 +125,8 @@ agent 1". Without the token I give you the files, and you upload them.
   channel. The runner keeps at most `buffer.maxScheduled` (10) scheduled
   posts per channel; extra queue stories are scheduled by later daily runs
   as slots free up.
-- YouTube: one scheduled post per channel per day. That is why YouTube gets
-  1 video per day while Instagram and TikTok get 2.
+- YouTube: 2 uploads per channel per day (4 for both channels). More would
+  pass Google's free daily API limit of 6 uploads per project.
 - GitHub disables a scheduled workflow after ~60 days without repository
   activity. The daily dashboard commit keeps it active; a new story batch
   also resets the counter.

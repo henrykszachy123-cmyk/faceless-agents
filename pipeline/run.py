@@ -379,6 +379,11 @@ def run_agent(agent_id):
             if dt > now + datetime.timedelta(minutes=15):
                 future += 1
         room = max(0, max_scheduled - future)  # leave the rest of the queue for later daily runs
+        if ch == "youtube" and direct_yt:
+            # YouTube Data API gives 10,000 free units a day per Google project,
+            # and one upload costs 1,600. Cap uploads per run so both channels
+            # stay inside the daily limit (2 + 2 uploads = 6,400 units).
+            room = min(room, int(yt_cfg.get("maxPerRun", 2)))
         free[ch] = [iso for _dt, iso in upcoming_slots(cfg, ch, used, now)][:room]
 
     any_work = False

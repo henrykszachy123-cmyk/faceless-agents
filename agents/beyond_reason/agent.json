@@ -17,14 +17,16 @@
       "18:00"
     ],
     "youtube": [
-      "12:30"
+      "12:30",
+      "18:00"
     ]
   },
   "youtube": {
     "privacy": "public",
     "categoryId": "24",
     "direct": true,
-    "synthetic": true
+    "synthetic": true,
+    "maxPerRun": 2
   },
   "buffer": {
     "maxScheduled": 10,
