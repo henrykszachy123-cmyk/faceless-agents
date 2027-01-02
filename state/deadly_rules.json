@@ -7,7 +7,13 @@
    "2026-12-31T17:00:00.000Z",
    "2027-01-01T11:30:00.000Z",
    "2027-01-01T17:00:00.000Z",
-   "2027-01-02T11:30:00.000Z"
+   "2027-01-02T11:30:00.000Z",
+   "2027-01-03T11:30:00.000Z",
+   "2027-01-03T17:00:00.000Z",
+   "2027-01-04T11:30:00.000Z",
+   "2027-01-04T17:00:00.000Z",
+   "2027-01-05T11:30:00.000Z",
+   "2027-01-05T17:00:00.000Z"
   ],
   "tiktok": [
    "2026-12-30T11:30:00.000Z",
@@ -16,7 +22,13 @@
    "2026-12-31T17:00:00.000Z",
    "2027-01-01T11:30:00.000Z",
    "2027-01-01T17:00:00.000Z",
-   "2027-01-02T11:30:00.000Z"
+   "2027-01-02T11:30:00.000Z",
+   "2027-01-03T11:30:00.000Z",
+   "2027-01-03T17:00:00.000Z",
+   "2027-01-04T11:30:00.000Z",
+   "2027-01-04T17:00:00.000Z",
+   "2027-01-05T11:30:00.000Z",
+   "2027-01-05T17:00:00.000Z"
   ],
   "youtube": [
    "2027-01-01T11:30:00.000Z",
@@ -25,7 +37,8 @@
    "2027-01-04T11:30:00.000Z",
    "2027-01-05T11:30:00.000Z",
    "2027-01-06T11:30:00.000Z",
-   "2027-01-07T11:30:00.000Z"
+   "2027-01-07T11:30:00.000Z",
+   "2027-01-03T17:00:00.000Z"
   ]
  },
  "stories": {
@@ -161,37 +174,104 @@
    },
    "asset": "6b344133c0386f9d132dddc4",
    "built_at": "2026-12-29 23:24Z"
+  },
+  "008_british_airways_9": {
+   "posts": {
+    "instagram": {
+     "id": "6b3933d885d68a419ce903ab",
+     "dueAt": "2027-01-03T11:30:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b3933d84ded4d9c91a61d20",
+     "dueAt": "2027-01-03T11:30:00.000Z"
+    },
+    "youtube": {
+     "id": "nlH43pHkCbU",
+     "dueAt": "2027-01-03T17:00:00.000Z",
+     "via": "youtube"
+    }
+   },
+   "asset": "6b3933d728e81da6694e7db1",
+   "built_at": "2027-01-02 17:28Z"
+  },
+  "009_gimli_glider": {
+   "posts": {
+    "instagram": {
+     "id": "6b393469392b2fb2d36886c9",
+     "dueAt": "2027-01-03T17:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b3934694ded4d9c91a67c11",
+     "dueAt": "2027-01-03T17:00:00.000Z"
+    }
+   },
+   "asset": "6b39346828e81da6694e7f30",
+   "built_at": "2027-01-02 17:31Z"
+  },
+  "010_john_stapp": {
+   "posts": {
+    "instagram": {
+     "id": "6b3934de6f411e80c72fcba8",
+     "dueAt": "2027-01-04T11:30:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b3934de5871fb99d51f512c",
+     "dueAt": "2027-01-04T11:30:00.000Z"
+    }
+   },
+   "asset": "6b3934dd4d8747557a1e7f61",
+   "built_at": "2027-01-02 17:33Z"
+  },
+  "011_taca_110": {
+   "posts": {
+    "instagram": {
+     "id": "6b39355c392b2fb2d368e6d3",
+     "dueAt": "2027-01-04T17:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b39355c85d68a419ce9d5fa",
+     "dueAt": "2027-01-04T17:00:00.000Z"
+    }
+   },
+   "asset": "6b39355b6e8ec2f4b15659a5",
+   "built_at": "2027-01-02 17:35Z"
+  },
+  "012_qantas_32": {
+   "posts": {
+    "instagram": {
+     "id": "6b3935dc392b2fb2d369260e",
+     "dueAt": "2027-01-05T11:30:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b3935dc392b2fb2d369260f",
+     "dueAt": "2027-01-05T11:30:00.000Z"
+    }
+   },
+   "asset": "6b3935db5f09f26543edcb9b",
+   "built_at": "2027-01-02 17:37Z"
+  },
+  "013_british_airways_5390": {
+   "posts": {
+    "instagram": {
+     "id": "6b39365e5491fab350da8341",
+     "dueAt": "2027-01-05T17:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b39365f7dc5efb273f03765",
+     "dueAt": "2027-01-05T17:00:00.000Z"
+    }
+   },
+   "asset": "6b39365d28e81da6694e83c1",
+   "built_at": "2027-01-02 17:39Z"
+  },
+  "014_british_airways_38": {
+   "posts": {}
+  },
+  "015_apollo_12": {
+   "posts": {}
   }
  },
  "log": [
-  "2026-12-29 23:30Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_DEADLY_RULES to turn it on",
-  "2026-12-29 23:30Z nothing to schedule (queue empty or all slots full)",
-  "2026-12-29 23:30Z run done, errors=0",
-  "2026-12-30 05:14Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_DEADLY_RULES to turn it on",
-  "2026-12-30 05:14Z nothing to schedule (queue empty or all slots full)",
-  "2026-12-30 05:14Z run done, errors=0",
-  "2026-12-30 11:21Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_DEADLY_RULES to turn it on",
-  "2026-12-30 11:21Z nothing to schedule (queue empty or all slots full)",
-  "2026-12-30 11:21Z run done, errors=0",
-  "2026-12-30 11:51Z youtube direct upload is off: set YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH_TOKEN_DEADLY_RULES to turn it on",
-  "2026-12-30 11:51Z nothing to schedule (queue empty or all slots full)",
-  "2026-12-30 11:51Z run done, errors=0",
-  "2026-12-30 18:16Z build 001_nicholas_alkemade",
-  "2026-12-30 18:18Z video ok 001_nicholas_alkemade 52.5s 5588 KB",
-  "2026-12-30 18:18Z scheduled 001_nicholas_alkemade youtube at 2026-12-31T11:30:00.000Z -> 0_bYsR-m_lY",
-  "2026-12-30 18:18Z build 002_annie_taylor",
-  "2026-12-30 18:21Z video ok 002_annie_taylor 52.1s 12906 KB",
-  "2026-12-30 18:21Z scheduled 002_annie_taylor youtube at 2027-01-01T11:30:00.000Z -> LY8rR0vwbzc",
-  "2026-12-30 18:21Z build 003_anatoli_bugorski",
-  "2026-12-30 18:22Z video ok 003_anatoli_bugorski 51.2s 6259 KB",
-  "2026-12-30 18:22Z scheduled 003_anatoli_bugorski youtube at 2027-01-02T11:30:00.000Z -> eJ_sUglaHtg",
-  "2026-12-30 18:22Z run done, errors=0",
-  "2026-12-31 05:13Z build 004_beck_weathers",
-  "2026-12-31 05:15Z video ok 004_beck_weathers 51.6s 11816 KB",
-  "2026-12-31 05:15Z scheduled 004_beck_weathers youtube at 2027-01-03T11:30:00.000Z -> txW4A24-ZoM",
-  "2026-12-31 05:15Z build 005_tilly_smith",
-  "2026-12-31 05:17Z video ok 005_tilly_smith 51.1s 17979 KB",
-  "2026-12-31 05:17Z scheduled 005_tilly_smith youtube at 2027-01-04T11:30:00.000Z -> XnBGTo0nhsU",
   "2026-12-31 05:17Z build 006_chernobyl_divers",
   "2026-12-31 05:19Z video ok 006_chernobyl_divers 54.1s 14655 KB",
   "2026-12-31 05:19Z ERROR 006_chernobyl_divers: RuntimeError: youtube upload start failed, http 400: The user has exceeded the number of videos they may upload.",
@@ -223,8 +303,36 @@
   "2027-01-02 05:00Z build 007_us_airways_1549",
   "2027-01-02 05:03Z video ok 007_us_airways_1549 54.3s 14507 KB",
   "2027-01-02 05:03Z scheduled 007_us_airways_1549 youtube at 2027-01-07T11:30:00.000Z -> cOn6qroste4",
-  "2027-01-02 05:03Z run done, errors=0"
+  "2027-01-02 05:03Z run done, errors=0",
+  "2027-01-02 17:26Z build 008_british_airways_9",
+  "2027-01-02 17:28Z video ok 008_british_airways_9 52.6s 7379 KB",
+  "2027-01-02 17:28Z scheduled 008_british_airways_9 instagram at 2027-01-03T11:30:00.000Z -> 6b3933d885d68a419ce903ab",
+  "2027-01-02 17:28Z scheduled 008_british_airways_9 tiktok at 2027-01-03T11:30:00.000Z -> 6b3933d84ded4d9c91a61d20",
+  "2027-01-02 17:28Z scheduled 008_british_airways_9 youtube at 2027-01-03T17:00:00.000Z -> nlH43pHkCbU",
+  "2027-01-02 17:28Z hook pick 009_gimli_glider: BOTH ENGINES DIED|69 PEOPLE STILL LANDED (61.0)",
+  "2027-01-02 17:28Z build 009_gimli_glider",
+  "2027-01-02 17:31Z video ok 009_gimli_glider 52.0s 5194 KB",
+  "2027-01-02 17:31Z scheduled 009_gimli_glider instagram at 2027-01-03T17:00:00.000Z -> 6b393469392b2fb2d36886c9",
+  "2027-01-02 17:31Z scheduled 009_gimli_glider tiktok at 2027-01-03T17:00:00.000Z -> 6b3934694ded4d9c91a67c11",
+  "2027-01-02 17:31Z build 010_john_stapp",
+  "2027-01-02 17:33Z video ok 010_john_stapp 48.4s 18401 KB",
+  "2027-01-02 17:33Z scheduled 010_john_stapp instagram at 2027-01-04T11:30:00.000Z -> 6b3934de6f411e80c72fcba8",
+  "2027-01-02 17:33Z scheduled 010_john_stapp tiktok at 2027-01-04T11:30:00.000Z -> 6b3934de5871fb99d51f512c",
+  "2027-01-02 17:33Z hook pick 011_taca_110: BOTH ENGINES DIED IN HAIL|45 PEOPLE STILL LANDED (61.0)",
+  "2027-01-02 17:33Z build 011_taca_110",
+  "2027-01-02 17:35Z video ok 011_taca_110 50.8s 4892 KB",
+  "2027-01-02 17:35Z scheduled 011_taca_110 instagram at 2027-01-04T17:00:00.000Z -> 6b39355c392b2fb2d368e6d3",
+  "2027-01-02 17:35Z scheduled 011_taca_110 tiktok at 2027-01-04T17:00:00.000Z -> 6b39355c85d68a419ce9d5fa",
+  "2027-01-02 17:35Z build 012_qantas_32",
+  "2027-01-02 17:37Z video ok 012_qantas_32 53.6s 5778 KB",
+  "2027-01-02 17:37Z scheduled 012_qantas_32 instagram at 2027-01-05T11:30:00.000Z -> 6b3935dc392b2fb2d369260e",
+  "2027-01-02 17:37Z scheduled 012_qantas_32 tiktok at 2027-01-05T11:30:00.000Z -> 6b3935dc392b2fb2d369260f",
+  "2027-01-02 17:37Z build 013_british_airways_5390",
+  "2027-01-02 17:39Z video ok 013_british_airways_5390 53.2s 6109 KB",
+  "2027-01-02 17:39Z scheduled 013_british_airways_5390 instagram at 2027-01-05T17:00:00.000Z -> 6b39365e5491fab350da8341",
+  "2027-01-02 17:39Z scheduled 013_british_airways_5390 tiktok at 2027-01-05T17:00:00.000Z -> 6b39365f7dc5efb273f03765",
+  "2027-01-02 17:39Z run done, errors=0"
  ],
- "last_run": "2027-01-02 05:00Z",
+ "last_run": "2027-01-02 17:26Z",
  "last_errors": 0
 }
