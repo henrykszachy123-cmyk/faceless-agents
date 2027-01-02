@@ -1,0 +1,48 @@
+{
+  "id": "011_taca_110",
+  "title": "Both Engines Failed in a Hailstorm — He Landed a 737 on a Grass Bank",
+  "hook": "BOTH ENGINES FAILED IN HAIL|45 PEOPLE STILL LANDED",
+  "hooks": [
+    "BOTH ENGINES FAILED IN HAIL|45 PEOPLE STILL LANDED",
+    "BOTH ENGINES DIED IN HAIL|45 PEOPLE STILL LANDED",
+    "BOTH ENGINES STOPPED IN A STORM|45 STILL LANDED"
+  ],
+  "chip": "TRUE STORY · 1988",
+  "endcard": ["ALL 45 WALKED AWAY.", "Real archive photos · AI voice · Sources in description"],
+  "script": [
+    "The rule is simple: never fly a jet into a thunderstorm.",
+    "On 24 May 1988, TACA flight 110 flew into a huge storm near New Orleans.",
+    "Hail and heavy rain poured into both engines.",
+    "Both engines stopped, and the plane lost all power.",
+    "The 737 was about 5,000 metres above the ground.",
+    "Captain Carlos Dardano could not reach the airport.",
+    "He and first officer Dionisio Lopez looked for any flat place.",
+    "First, they planned to land in a water canal.",
+    "Then Lopez saw a narrow grass bank beside the canal.",
+    "The bank was part of the NASA Michoud factory grounds.",
+    "Dardano turned the plane and slowed it with a slide.",
+    "He landed the 737 on the grass.",
+    "The plane stopped in one piece.",
+    "All 45 people on board walked away.",
+    "The plane was repaired, and later flew again."
+  ],
+  "photos": [
+    "View of TACA Flight 110 as it came to rest (trim).jpg",
+    "TACA 110 levee landing site.jpg",
+    "TACA 110 hail damage.jpg",
+    "TACA 110 turbine damage overview.jpg",
+    "N75356 Boeing 737-300 TACA International Airlines, Miami, FL, June 1989 (cropped).jpg",
+    "Aerial View of Michould Assembly Facility (MAF) - GPN-2000-000046.jpg"
+  ],
+  "scenes": [
+    [4, 1, 2],
+    [3, 3, 4],
+    [4, 5, 6],
+    [1, 7, 9],
+    [5, 10, 10],
+    [0, 11, 13],
+    [4, 14, 15]
+  ],
+  "caption": "In 1988, a TACA 737 lost both engines in a hailstorm near New Orleans. 🌩️\nCaptain Dardano landed it on a grass bank. All 45 people on board walked away.\n#truestories #history #facts #aviation #neworleans #shorts",
+  "description": "On 24 May 1988, TACA International Airlines Flight 110 was descending toward New Orleans in a Boeing 737-300 when it flew into a severe thunderstorm. Heavy rain and hail caused both engines to flame out, and the aircraft lost all electrical power. Captain Carlos Dardano and First Officer Dionisio López glided the plane, first aiming for a water canal, until López spotted a narrow grass levee on the grounds of NASA's Michoud Assembly Facility. Dardano landed the 737 on the levee. All 45 people on board — 38 passengers and seven crew — survived, with no injuries reported. The aircraft was repaired and returned to service.\n\nSources: NTSB report FTW88IA109; FAA; Wikipedia (TACA Flight 110).\n\nPhotos: public domain: NTSB, NASA; CC BY-SA 2.0: Howard J Nash. Reconstruction, AI voice. Music: generated.\n\n#shorts #history #facts #aviation #neworleans #truestories"
+}

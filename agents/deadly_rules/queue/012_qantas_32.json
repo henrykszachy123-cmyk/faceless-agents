@@ -1,0 +1,49 @@
+{
+  "id": "012_qantas_32",
+  "title": "An Engine Exploded on the World's Largest Jet — All 469 People Lived",
+  "hook": "AN ENGINE EXPLODED|469 PEOPLE STILL LANDED",
+  "hooks": [
+    "AN ENGINE EXPLODED|469 PEOPLE STILL LANDED",
+    "AN ENGINE BLEW UP AT TAKEOFF|469 PEOPLE STILL LANDED",
+    "AN ENGINE EXPLODED|469 STILL LANDED"
+  ],
+  "chip": "TRUE STORY · 2010",
+  "endcard": ["ALL 469 WERE SAFE.", "Real archive photos · AI voice · Sources in description"],
+  "script": [
+    "The rule is simple: never fly a jet with a broken engine.",
+    "On 4 November 2010, a Qantas A380 left Singapore.",
+    "This was the largest passenger plane in the world.",
+    "Four minutes after takeoff, engine number two exploded.",
+    "Pieces of the engine cut through the wing and the fuel tanks.",
+    "A fuel tank caught fire.",
+    "The plane had 469 people on board.",
+    "Captain Richard de Crespigny stayed calm.",
+    "Many warning messages filled the cockpit screens.",
+    "Some controls were damaged, and the landing gear would not open by itself.",
+    "For almost two hours, the crew checked every system.",
+    "Then they used a special handle to drop the landing gear.",
+    "The A380 landed fast, and four tyres burst.",
+    "Fire crews sprayed foam on one engine that would not stop.",
+    "All 469 people on board were safe.",
+    "The investigation found a broken oil pipe inside the engine."
+  ],
+  "photos": [
+    "Qantas Flight 32 engine damage - 4 Nov 2010.jpg",
+    "VH-OQA (31989367656).jpg",
+    "Qantas A380-800 VH-OQC Trent 900 nacelle.jpg",
+    "Aerial view of Singapore Changi Airport and Changi Air Base - 20110523.jpg"
+  ],
+  "scenes": [
+    [1, 1, 3],
+    [2, 4, 5],
+    [0, 6, 6],
+    [1, 7, 8],
+    [0, 9, 10],
+    [1, 11, 12],
+    [3, 13, 13],
+    [0, 14, 14],
+    [1, 15, 16]
+  ],
+  "caption": "In 2010, an engine exploded on a Qantas A380 four minutes after takeoff. ✈️\nCaptain de Crespigny and his crew landed it safely. All 469 people on board lived.\n#truestories #history #facts #aviation #qantas #shorts",
+  "description": "On 4 November 2010, Qantas Flight 32, an Airbus A380 registered VH-OQA, took off from Singapore Changi Airport for Sydney with 440 passengers and 29 crew. Four minutes after takeoff, the number two Rolls-Royce Trent 900 engine failed. Debris cut through the wing, fuel system and landing gear doors, and a fuel tank caught fire. Captain Richard Champion de Crespigny and his crew spent almost two hours assessing more than 100 warning messages before landing back at Changi. The landing gear had to be extended by a gravity-drop system, four tyres burst, and one engine could not be shut down normally. All 469 people on board were safe. The investigation traced the failure to a badly made oil pipe.\n\nSources: Australian Transport Safety Bureau (ATSB) report AO-2010-089; Wikipedia (Qantas Flight 32).\n\nPhotos: CC BY-SA 3.0 au: Australian Transport Safety Bureau; CC BY-SA 2.0: Mike Burdett; CC BY 2.0: emmett anderson; CC BY 3.0: Pulkitsangal. Reconstruction, AI voice. Music: generated.\n\n#shorts #history #facts #aviation #qantas #truestories"
+}

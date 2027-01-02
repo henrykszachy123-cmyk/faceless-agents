@@ -1,0 +1,53 @@
+{
+  "id": "008_british_airways_9",
+  "title": "All Four Engines Stopped at 37,000 Feet — And All 263 People Lived",
+  "hook": "ALL 4 ENGINES DIED|263 PEOPLE STILL LANDED",
+  "hooks": [
+    "ALL 4 ENGINES DIED|263 PEOPLE STILL LANDED",
+    "ALL 4 ENGINES STOPPED|263 STILL LANDED",
+    "4 ENGINES FAILED AT NIGHT|263 STILL LANDED"
+  ],
+  "chip": "TRUE STORY · 1982",
+  "endcard": ["ALL 263 SURVIVED.", "Real archive photos · AI voice · Sources in description"],
+  "script": [
+    "The rule is simple: never fly a jet into a cloud of volcanic ash.",
+    "On 24 June 1982, a British Airways 747 flew into one at night.",
+    "The ash came from Mount Galunggung in Indonesia.",
+    "It was invisible on the weather radar.",
+    "First, the engines began to glow bright blue.",
+    "Then all four engines stopped, one by one.",
+    "The jumbo jet became a glider, 37,000 feet above the ground.",
+    "Captain Eric Moody spoke to the passengers.",
+    "He said: we have a small problem. All four engines have failed.",
+    "The crew turned the plane toward Jakarta and glided.",
+    "At 13,500 feet, they tried to start the engines again.",
+    "Three engines came back to life.",
+    "Ash had sandblasted the windscreen almost blind.",
+    "The crew landed the 747 at Jakarta, using instruments only.",
+    "All 263 people on board survived."
+  ],
+  "photos": [
+    "G-BDXH B747-236B European Air Chtr(blue c-s) MAN 09AUG03 (10559427266).jpg",
+    "BA 747-200 G-BDXH at LHR (16748337441).jpg",
+    "British-Airways-Flight-9 turbine and compressor blades.JPG",
+    "Galunggung eruption 1982.jpeg",
+    "Galunggung Mountain Beautiful Morning.jpg",
+    "Halim Perdanakusuma International Airport.jpg",
+    "Bandara Halim Perdanakusuma.jpg",
+    "1975-7-24 Jakarta - airport.jpg"
+  ],
+  "scenes": [
+    [3, 1, 1],
+    [4, 2, 3],
+    [0, 4, 5],
+    [2, 6, 7],
+    [1, 8, 9],
+    [5, 10, 10],
+    [6, 11, 12],
+    [2, 13, 13],
+    [7, 14, 14],
+    [5, 15, 15]
+  ],
+  "caption": "In 1982, a British Airways 747 lost all four engines over Indonesia. 🌋\nCaptain Moody and his crew landed it in Jakarta. All 263 people on board lived.\n#truestories #history #facts #aviation #survival #shorts",
+  "description": "On 24 June 1982, British Airways Flight 9 was flying from Kuala Lumpur to Perth at 37,000 feet when it entered a cloud of volcanic ash from Mount Galunggung, Indonesia. The ash was invisible on the weather radar. All four engines of the Boeing 747-236B City of Edinburgh failed. Captain Eric Moody, Senior First Officer Roger Greaves and Senior Flight Engineer Barry Townley-Freeman glided the aircraft toward Jakarta. At 13,500 feet they restarted three engines, and landed safely at Halim Perdanakusuma Airport. All 263 people on board survived. The incident changed how aviation watches for volcanic ash.\n\nSources: UK Air Accidents Investigation Branch (AAIB) report; Wikipedia (British Airways Flight 9); BBC.\n\nPhotos: CC BY-SA 2.0: G B_NZ, Ya, saya inBaliTimur; CC BY-SA 3.0: Ken Fielding, Nova13; CC BY-SA 4.0: Ocyid X, Erlyndita Setyawardani, Guus Gorter; public domain: Galunggung eruption 1982. Reconstruction, AI voice. Music: generated.\n\n#shorts #history #facts #aviation #truestories"
+}

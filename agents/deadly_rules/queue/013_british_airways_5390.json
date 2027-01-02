@@ -1,0 +1,50 @@
+{
+  "id": "013_british_airways_5390",
+  "title": "The Cockpit Window Blew Out at 17,000 Feet — The Captain Lived",
+  "hook": "THE WINDOW BLEW OUT|CREW HELD HIM 20 MIN",
+  "hooks": [
+    "THE WINDOW BLEW OUT|CREW HELD HIM 20 MIN",
+    "THE WINDOW BLEW OUT|THEY HELD HIM 20 MIN"
+  ],
+  "chip": "TRUE STORY · 1990",
+  "endcard": ["ALL 87 SURVIVED.", "Real archive photos · AI voice · Sources in description"],
+  "script": [
+    "The rule is simple: never fly a plane with a loose windscreen.",
+    "On 10 June 1990, a British Airways One-Eleven left Birmingham.",
+    "Twenty-seven hours before, a new windscreen had been put in.",
+    "The screws were the wrong size.",
+    "At 17,000 feet, the left windscreen blew out.",
+    "Captain Tim Lancaster was pulled out of his seat.",
+    "His upper body went out of the window.",
+    "Crew member Nigel Ogden grabbed his legs.",
+    "The first officer, Alastair Aitchison, took the controls.",
+    "The plane was falling fast, and the door had blocked the throttle.",
+    "Ogden held on, but he was getting tired.",
+    "Two other crew members took over and held the captain.",
+    "Lancaster's head hit the side of the plane.",
+    "The crew thought he was dead, but they did not let go.",
+    "Aitchison landed the plane at Southampton.",
+    "Captain Lancaster lived. He had frostbite and broken bones.",
+    "All 87 people on board survived."
+  ],
+  "photos": [
+    "G-BJRT BAC1-11 B.A. BHX 15-07-89 (25566356266).jpg",
+    "BAC 111-510ED 'G-AVMU' (24980480106).jpg",
+    "British Aircraft Corporation BAC 1-11 Series 523FJ, European Aviation (EAL) JP6105232.jpg",
+    "Southampton, the main airport terminal - geograph.org.uk - 3887291.jpg",
+    "G-ASJI 1 One-Eleven 201 British United LGW 14MAY66 (6785552209).jpg"
+  ],
+  "scenes": [
+    [4, 1, 2],
+    [0, 3, 4],
+    [2, 5, 7],
+    [1, 8, 8],
+    [0, 9, 10],
+    [1, 11, 12],
+    [2, 13, 14],
+    [3, 15, 15],
+    [1, 16, 17]
+  ],
+  "caption": "In 1990, a cockpit window blew out at 17,000 feet. ✈️\nThe crew held the captain for 20 minutes. All 87 people on board survived.\n#truestories #history #facts #aviation #survival #shorts",
+  "description": "On 10 June 1990, British Airways Flight 5390 took off from Birmingham for Málaga in a BAC One-Eleven (registration G-BJRT). Twenty-seven hours earlier, the left windscreen panel had been replaced using screws of the wrong size. At about 17,300 feet, the windscreen blew out and Captain Tim Lancaster was pulled from his seat, with his upper body outside the aircraft. Flight attendant Nigel Ogden grabbed him and held on; Chief Steward John Heward and flight attendant Simon Rogers later took over. First Officer Alastair Aitchison flew the plane and landed at Southampton. The crew believed the captain was dead, but he survived with frostbite and fractures, and all 87 people on board lived. Investigators found 84 screws were too small and the other 6 were too short.\n\nSources: UK Air Accidents Investigation Branch (AAIB) report; Wikipedia (British Airways Flight 5390).\n\nPhotos: CC BY-SA 2.0: Rob Hodgkins, Alan Wilson, Chris Downer; CC BY-SA 3.0: Ken Fielding, Pedro Aragão. Reconstruction, AI voice. Music: generated.\n\n#shorts #history #facts #aviation #truestories"
+}

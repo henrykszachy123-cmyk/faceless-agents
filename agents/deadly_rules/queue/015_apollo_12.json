@@ -1,0 +1,49 @@
+{
+  "id": "015_apollo_12",
+  "title": "Lightning Struck Apollo 12 Twice at Launch — And All 3 Came Home",
+  "hook": "STRUCK TWICE BY LIGHTNING|ALL 3 MEN STILL LANDED",
+  "hooks": [
+    "STRUCK TWICE BY LIGHTNING|ALL 3 MEN STILL LANDED",
+    "TWO LIGHTNING STRIKES AT LAUNCH|ALL 3 STILL LANDED",
+    "TWO LIGHTNING STRIKES|3 MEN STILL LANDED"
+  ],
+  "chip": "TRUE STORY · 1969",
+  "endcard": ["ALL 3 CAME HOME.", "Real archive photos · AI voice · Sources in description"],
+  "script": [
+    "The rule is simple: never launch a rocket into a thunderstorm.",
+    "On 14 November 1969, Apollo 12 lifted off in the rain.",
+    "Its crew was Pete Conrad, Dick Gordon and Alan Bean.",
+    "The rocket flew up into a cloud.",
+    "At 36 seconds, lightning struck the rocket.",
+    "At 52 seconds, lightning struck again.",
+    "Dials in the cabin went dark, and the power failed.",
+    "In Houston, flight controller John Aaron saw the strange data.",
+    "He remembered the same pattern from a test.",
+    "He told the crew: try SCE to AUX.",
+    "Alan Bean knew where that switch was, and he moved it.",
+    "The power came back, and the mission went on.",
+    "The crew reached the Moon and walked on it.",
+    "They landed safely in the Pacific Ocean, with all three men safe.",
+    "The rule was broken. But one calm engineer saved the day."
+  ],
+  "photos": [
+    "Apollo 12 launches from Kennedy Space Center.jpg",
+    "Apollo 12 crew.jpg",
+    "Apollo 12 Commander Charles \"Pete\" Conrad and Lunar Module Pilot Alan Bean rehearse lunar surface activities.jpg",
+    "Astronaut Alan L. Bean is about to step off the ladder of the Lunar Module (flopped horizontally).jpg",
+    "A view of one-third of Earth, with Australia on the horizon, as photographed by the three-man crew of Apollo 12.jpg",
+    "Lunar module AS12-51-7507.jpg"
+  ],
+  "scenes": [
+    [0, 1, 2],
+    [1, 3, 3],
+    [0, 4, 6],
+    [1, 7, 8],
+    [2, 9, 11],
+    [3, 12, 13],
+    [4, 14, 14],
+    [5, 15, 15]
+  ],
+  "caption": "In 1969, lightning struck Apollo 12 twice in the first minute of flight. 🚀\nOne engineer said three words, and the crew still reached the Moon.\n#truestories #history #facts #space #nasa #shorts",
+  "description": "On 14 November 1969, Apollo 12 launched from Kennedy Space Center in Florida in wet weather with astronauts Pete Conrad, Dick Gordon and Alan Bean. At 36.5 seconds after liftoff, lightning struck the Saturn V rocket; a second strike followed at 52 seconds. The spacecraft lost power and its guidance platform, and data in Mission Control became garbled. Flight controller John Aaron recognised the pattern from an earlier test and called 'Try SCE to AUX.' Alan Bean flipped the signal conditioning equipment switch to auxiliary, and power and data came back. The crew went on to land on the Moon in the Ocean of Storms and returned safely to Earth on 24 November 1969.\n\nSources: NASA Apollo 12 Mission Report; NASA History; Wikipedia (Apollo 12).\n\nPhotos: public domain: NASA. Reconstruction, AI voice. Music: generated.\n\n#shorts #history #facts #space #nasa #truestories"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "010_john_stapp",
+  "title": "He Rode a Rocket Sled at 1,017 km/h — And Lived to 89",
+  "hook": "46 G ON ONE MAN|HE STILL LIVED",
+  "hooks": [
+    "46 G ON ONE MAN|HE STILL LIVED",
+    "46 G ON HIS BODY|HE STILL LIVED",
+    "A ROCKET SLED HIT 46 G|HE STILL LIVED"
+  ],
+  "chip": "TRUE STORY · 1954",
+  "endcard": ["HE LIVED TO 89.", "Real archive photos · AI voice · Sources in description"],
+  "script": [
+    "The rule said the human body cannot survive 40 G.",
+    "On 10 December 1954, Air Force doctor John Stapp broke that rule.",
+    "He sat on a rocket sled in the New Mexico desert.",
+    "The sled raced along a track at 1,017 kilometres per hour.",
+    "That was faster than any car or train on Earth.",
+    "Then the sled hit the brakes.",
+    "Stapp's body felt a force of 46 times gravity.",
+    "His body pressed hard into the harness.",
+    "His eyes filled with blood, and he could not see.",
+    "In earlier runs, he broke ribs and lost teeth fillings.",
+    "But he lived.",
+    "He died at 89, many years later.",
+    "His tests helped make ejection seats and harnesses safer for pilots.",
+    "Those seats have saved thousands of lives.",
+    "One man rode a rocket sled, so others could walk away."
+  ],
+  "photos": [
+    "John Stapp.triddle.jpg",
+    "Rocket sled track.jpg",
+    "Female driver buckling seatbelt.jpg"
+  ],
+  "scenes": [
+    [0, 1, 2],
+    [1, 3, 5],
+    [2, 6, 8],
+    [0, 9, 12],
+    [2, 13, 14],
+    [1, 15, 15]
+  ],
+  "caption": "In 1954, Air Force doctor John Stapp hit 1,017 km/h on a rocket sled. 🚀\nThen he stopped in seconds, with 46 G on his body. He lived to 89.\n#truestories #history #facts #science #shorts",
+  "description": "Doctor John Paul Stapp was a U.S. Air Force flight surgeon who studied what high speed and sudden braking do to the human body. On 10 December 1954, at Holloman Air Force Base in New Mexico, he rode the rocket sled Sonic Wind No. 1 to 632 mph (1,017 km/h), then braked to a stop. He survived a force of 46.2 G — more than anyone thought a person could take. He had already broken ribs and wrists and lost teeth fillings in earlier runs. His tests proved that with a good harness and a rear-facing seat, a person can survive a crash. He died at 89. His work helped make aircraft seats, harnesses and ejection seats safer.\n\nSources: U.S. Air Force; Wikipedia (John Stapp); Air Force Medical Service.\n\nPhotos: public domain: U.S. Air Force; CC BY 2.0: State Farm. Reconstruction, AI voice. Music: generated.\n\n#shorts #history #facts #science #truestories"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "014_british_airways_38",
+  "title": "A 777 Lost Power 200 Metres From the Runway — All 152 People Lived",
+  "hook": "NO POWER AT 200 M|152 PEOPLE STILL LIVED",
+  "hooks": [
+    "NO POWER AT 200 M|152 PEOPLE STILL LIVED",
+    "NO POWER 200 M ABOVE LONDON|152 STILL LIVED",
+    "NO POWER JUST BEFORE THE RUNWAY|152 STILL LIVED"
+  ],
+  "chip": "TRUE STORY · 2008",
+  "endcard": ["ALL 152 SURVIVED.", "Real archive photos · AI voice · Sources in description"],
+  "script": [
+    "The rule is simple: never fly a jet into the coldest air over Siberia.",
+    "On 17 January 2008, a British Airways 777 flew from Beijing to London.",
+    "High above Siberia, the fuel was nearly minus 70 degrees.",
+    "Tiny ice crystals formed in the fuel.",
+    "They blocked the fuel system.",
+    "Two miles from Heathrow, the engines stopped answering.",
+    "The plane was too low and too slow.",
+    "Captain Peter Burkill and his crew could not reach the runway.",
+    "The 777 hit the grass 270 metres short of the runway.",
+    "The landing gear broke, and the plane slid into the runway area.",
+    "There was 6,750 kg of fuel on board that could have burned.",
+    "But no fire started.",
+    "All 152 people on board got out.",
+    "One man was badly hurt, and 46 more had small injuries.",
+    "After this flight, Rolls-Royce changed the engine design."
+  ],
+  "photos": [
+    "British Airways - Boeing 777-200ER - G-YMMM - London Heathrow crash of flight BAW038.jpg",
+    "British Airways Flight 38 wreckage 2.jpg",
+    "Heathrow Airport 010.jpg"
+  ],
+  "scenes": [
+    [2, 1, 2],
+    [0, 3, 5],
+    [1, 6, 8],
+    [0, 9, 10],
+    [1, 11, 12],
+    [0, 13, 14],
+    [2, 15, 15]
+  ],
+  "caption": "In 2008, a British Airways 777 lost engine power just before Heathrow. ✈️\nIt landed on the grass short of the runway. All 152 people on board lived.\n#truestories #history #facts #aviation #london #shorts",
+  "description": "On 17 January 2008, British Airways Flight 38, a Boeing 777-200ER (registration G-YMMM) from Beijing, crashed short of runway 27L at Heathrow Airport in London. During the flight over Siberia at altitudes up to 40,000 feet, fuel temperatures fell to between −74 °C and −65 °C. Ice crystals formed in the fuel and restricted fuel flow through the engine heat exchangers. On final approach, the engines did not respond when more thrust was needed. The aircraft landed on the grass about 270 metres short of the runway. Of the 152 people on board, 47 were injured and one man was seriously hurt; no one died. Rolls-Royce modified the fuel-oil heat exchanger, and the European Aviation Safety Agency required the fix.\n\nSources: UK Air Accidents Investigation Branch (AAIB) report; Wikipedia (British Airways Flight 38); BBC.\n\nPhotos: CC BY 2.0: Dennis HKG; CC BY-SA 4.0: Richard Vandervord; CC BY 2.5: Panhard. Reconstruction, AI voice. Music: generated.\n\n#shorts #history #facts #aviation #london #truestories"
+}

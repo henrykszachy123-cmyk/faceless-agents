@@ -21,11 +21,13 @@ and the people who broke it or followed it and lived.
 
 ## Output (what the agent does every day)
 
-- 12:30 Warsaw: video 1 -> Instagram + TikTok
-- 18:00 Warsaw: video 2 -> Instagram + TikTok
+- 12:30 Warsaw: video 1 -> Instagram + TikTok + YouTube
+- 18:00 Warsaw: video 2 -> Instagram + TikTok + YouTube
 - Voice: Piper local voice `en_US-ryan-high`, rate `-2%` (free, runs on the runner).
-- YouTube is off in `agent.json`: Buffer's free plan blocks automatic YouTube posts.
-- Caption is used for IG/TikTok; description is ready for YouTube if it is turned on again.
+- YouTube: direct upload with the YouTube Data API at 12:30 and 18:00 Warsaw.
+  `youtube.maxPerRun` (2) caps uploads per daily run, so both channels stay
+  inside Google's free daily API limit.
+- Caption is used for IG/TikTok; description is used for YouTube.
 
 ## How to add stories
 

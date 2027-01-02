@@ -1,0 +1,48 @@
+{
+  "id": "009_gimli_glider",
+  "title": "Both Engines Died at 41,000 Feet — And All 69 People Lived",
+  "hook": "NO FUEL AT 12,000 M|69 PEOPLE STILL LANDED",
+  "hooks": [
+    "BOTH ENGINES DIED|69 PEOPLE STILL LANDED",
+    "NO FUEL AT 41,000 FT|69 PEOPLE STILL LANDED"
+  ],
+  "chip": "TRUE STORY · 1983",
+  "endcard": ["ALL 69 SURVIVED.", "Real archive photos · AI voice · Sources in description"],
+  "script": [
+    "The rule is simple: never let a jet run out of fuel.",
+    "On 23 July 1983, an Air Canada 767 broke that rule.",
+    "A fuel gauge was broken, and the crew used a wrong number.",
+    "The plane took off with much less fuel than it needed.",
+    "At 41,000 feet, the first engine stopped.",
+    "Seconds later, the second engine stopped too.",
+    "Captain Bob Pearson was a glider pilot.",
+    "He flew the 767 like a glider, with no power.",
+    "First officer Maurice Quintal knew a place nearby: Gimli.",
+    "Gimli was an old air base, now used as a race track.",
+    "On that day, cars and people were on the strip.",
+    "The plane was too high and too fast.",
+    "Pearson used a steep slide to lose height.",
+    "The plane landed, and the nose wheel broke.",
+    "All 69 people on board survived.",
+    "The plane was repaired and flew for 25 more years."
+  ],
+  "photos": [
+    "Air Canada Flight 143 after emergency landing 2.jpg",
+    "Aca-767-C-GAUN-604-080201-01-8.jpg",
+    "C-GAUN Aircraft (cropped).jpg",
+    "Gimli fishing vessels.jpg"
+  ],
+  "scenes": [
+    [1, 1, 2],
+    [2, 3, 4],
+    [1, 5, 6],
+    [2, 7, 8],
+    [3, 9, 9],
+    [0, 10, 11],
+    [2, 12, 13],
+    [0, 14, 15],
+    [1, 16, 16]
+  ],
+  "caption": "In 1983, an Air Canada 767 ran out of fuel at 41,000 feet. ✈️\nIt glided to an old air base called Gimli. All 69 people on board survived.\n#truestories #history #facts #aviation #canada #shorts",
+  "description": "On 23 July 1983, Air Canada Flight 143 flew from Montreal to Edmonton in a Boeing 767 (registration C-GAUN). A broken fuel gauge and a pounds-to-kilograms conversion error meant the crew believed they had more fuel than they did. At 41,000 feet, both engines stopped. Captain Bob Pearson, an experienced glider pilot, and First Officer Maurice Quintal glided the aircraft for about 17 minutes to Gimli, Manitoba, a former Royal Canadian Air Force base that was then used as a race track. The plane landed with no serious injuries to the 69 people on board. It was repaired and stayed in service until 2008.\n\nSources: Canadian Aviation Safety Board; Wikipedia (Gimli Glider); Aviation Safety Network.\n\nPhotos: public domain: FAA; CC BY-SA 3.0: Akradecki; CC BY-SA 4.0: Pierre Langlois, Krazytea. Reconstruction, AI voice. Music: generated.\n\n#shorts #history #facts #aviation #canada #truestories"
+}
