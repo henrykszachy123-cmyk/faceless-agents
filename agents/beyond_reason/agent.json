@@ -26,7 +26,7 @@
     "categoryId": "24",
     "direct": true,
     "synthetic": true,
-    "maxPerRun": 2
+    "maxPerRun": 1
   },
   "buffer": {
     "maxScheduled": 10,
